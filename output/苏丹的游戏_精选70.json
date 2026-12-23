@@ -1,0 +1,2126 @@
+{
+  "game": {
+    "name": "苏丹的游戏",
+    "appid": 3117820
+  },
+  "generated_at": "2026-12-24 02:25:16",
+  "workshop_total": 1437,
+  "scanned": 360,
+  "target": 70,
+  "count": 70,
+  "category_stat": {
+    "修复优化": 8,
+    "剧情扩展": 28,
+    "玩法机制": 13,
+    "前置框架": 1,
+    "工具修改器": 7,
+    "美术立绘": 9,
+    "音效音乐": 3,
+    "整合包": 1
+  },
+  "how_it_works": [
+    "先按热度抓工坊列表，再批量拉详情（订阅数/标签/体积/更新时间/完整描述）。",
+    "按「改动目标」分桶：同一目标（如同一剧情线、同一个修改器）只保留分数最高的一个。",
+    "按类别配额分配名额，配额未满时从落选池补足。",
+    "冲突结论只基于公开信息（描述声明 + 改动目标重叠），实机仍需逐组验证。"
+  ],
+  "mods": [
+    {
+      "id": "3489067376",
+      "title": "未来视",
+      "brief": "请大家不要在别的作者的mod下抱怨不兼容的问题，尊重其他作者的劳动成果 这只是一个方便大家的mod，玩游戏开心最重要，祝大家快快乐乐，每天开心 2026.10.14更新： 同步官方热更 2026.10.6更新： 新增命运商店开关自动俺寻思功能 修复了上次官方更新带来的若干bug Mod功能： 对事件和仪式做补充说明，奖励，使用条件 每回合自动俺寻思金币、情报（命运商店开关） 对能做食材的物品增加【可烹饪】后缀 对天象卡增加【具体使用的效果】说明后缀 功能选择： 你可以选择自己想要什么功能，删除不想要的文件即",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489067376",
+      "category": "修复优化",
+      "bucket": "修复优化/未来视",
+      "subscriptions": 151818,
+      "lifetime_subscriptions": 162814,
+      "views": 219102,
+      "favorited": 3253,
+      "file_size_mb": 5.24,
+      "updated_ts": 1791908552,
+      "updated": "2026-10-14",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [],
+        "resource": [
+          "config",
+          "json"
+        ]
+      },
+      "score": 132.7,
+      "conflict_note": "作者声明存在不兼容：不兼容、冲突",
+      "compatibility": "有声明冲突",
+      "rank": 1
+    },
+    {
+      "id": "3489138165",
+      "title": "色鬼阿尔图",
+      "brief": "骗色鬼参军？不存在的。色鬼就是色鬼啊！ 当前版本为5.1。 攻略文档请看游戏开头的事件弹窗（小红书也有图片版）。 ooc警告！能屈能伸可0可1警告！小众性癖警告！代码苦手警告！ N网（尾号79，暂停更新）、创意工坊（mod名称为“色鬼阿尔图”）、小红书（ID为5317949859）留言我都会看的。 当前mod包含的内容： 1. 新增雄风、媚名、瘙痒、硬挺等属性（其他涉及剧透） 2. 新增十余种特殊道具，均可在色鬼老家购买，具体效果可以参看游戏内的说明 3. 修改治理家业、书店及浴场内容（主角前往会触发特殊剧",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489138165",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/色鬼阿尔图",
+      "subscriptions": 29399,
+      "lifetime_subscriptions": 35434,
+      "views": 84937,
+      "favorited": 1612,
+      "file_size_mb": 7.89,
+      "updated_ts": 1797093278,
+      "updated": "2026-12-13",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Equipment",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 122.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 2
+    },
+    {
+      "id": "3489424957",
+      "title": "幸福美满家庭",
+      "brief": "当前版本 v 0.8.6 【简介】顾名思义，幸福美满代表尽量能够多的使得原本不能一起走的线现在可以一起，同时增加更丰富的功能性事件和仪式。除此之外增加更美满的结局，例如猫猫世界，嘶嘶作响的蒸汽等。以及一些比较快乐的仪式，例如阿鲁米娜的宴会，法里斯的动物乐园，以及制作者的两只小猫咪(popcorn和luna, mod中是贝姬的好伙伴。 【版本更新说明】 已经适配最新版游戏，将冲突卡牌，时间，和命运商店修改 兼容未来视 v2.10.0，共同覆盖的仪式已合并并校正结果提示 安苏亚偷完戒指不会死，可以体验新道具 欢",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489424957",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/幸福美满家庭",
+      "subscriptions": 17460,
+      "lifetime_subscriptions": 21575,
+      "views": 57520,
+      "favorited": 849,
+      "file_size_mb": 22.52,
+      "updated_ts": 1794895866,
+      "updated": "2026-11-17",
+      "tags": [
+        "Alternative Storyline",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content",
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 117.1,
+      "conflict_note": "作者声明存在不兼容：不兼容、冲突",
+      "compatibility": "有声明冲突",
+      "rank": 3
+    },
+    {
+      "id": "3489088562",
+      "title": "Pen的开局选项全都要",
+      "brief": "↑如果喜欢本mod请帮我点点大拇指，这将鼓励我创作更多mod 一个简单的mod，在开局增加新的选项，允许获得所有的开局加成 你是一名世代侍奉苏丹的贵族，请选择你家族出身： 苏丹宠臣：获得+5金币、+3权势、家传铠甲 选择你引以为傲的个人能力： 只有最优秀的人才有资格待在苏丹身边：阿尔图获得+1战斗、+1体魄、+1社交、+1魅力、+2智慧 保守的旧贵族热衷于蓄奴以彰显权威，而激进的新思想也促使着年轻贵族们在宫廷外结交朋党……你是哪一类呢？ 圆滑：获得三名奴隶和1名贵族追随者 你的妻子，一直陪伴你的人，你最爱她",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489088562",
+      "category": "玩法机制",
+      "bucket": "玩法机制/pen的开局选项全都",
+      "subscriptions": 88749,
+      "lifetime_subscriptions": 97205,
+      "views": 132448,
+      "favorited": 1704,
+      "file_size_mb": 0.1,
+      "updated_ts": 1756438213,
+      "updated": "2025-08-29",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 114.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 4
+    },
+    {
+      "id": "3489489481",
+      "title": "Pen的人定胜天",
+      "brief": "↑如果喜欢本mod请帮我点点大拇指，这将鼓励我创作更多mod 我一直在想，在苏丹这样一款剧情推动的游戏里，存在如此多的随机掉落，这真的合理吗？ 因此这款mod诞生了！！！ 取消随机！人定胜天！目标是把游戏内大部分随机掉落都变成可供选择的事件！ 允许玩家通过自己的意志主导游戏进程，而不是被随机掉落折磨！（并不改变骰子掉落的结果） 包含内容 取消浴场、书店、各种事件获得情报种类随机 默认不启用，可在Steam\\\\steamapps\\\\workshop\\\\content\\\\3117820\\\\3489489481\\\\下手动",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489489481",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/pen的人定胜天",
+      "subscriptions": 41446,
+      "lifetime_subscriptions": 46625,
+      "views": 98651,
+      "favorited": 987,
+      "file_size_mb": 0.4,
+      "updated_ts": 1764300650,
+      "updated": "2025-11-28",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 112.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 5
+    },
+    {
+      "id": "3673120675",
+      "title": "真·流民领袖·拉伊德",
+      "brief": "已经兼容新版本！ 你是否觉得原作流民机制太过单薄？或者拉伊德线有些遗憾？ 抑或是你只是玩累了原版游戏？ 本mod体量庞大，贯穿整个剧情线，可以从头玩到尾。新增四个流民npc，三个结局，157个仪式，游戏本体所有角色均有戏份，文案量大管饱！ 不过本作有一定G向内容，请介意人群谨慎游玩！ 新增独特机制： 拉伊德双形态系统 ——你可以随时让拉伊德切换形态，通过拉伊德娜或拉伊德的手段解决问题 真正的大敌 ——森德里家族是苏丹的宠臣，他们侵犯你的流民营，并将会不遗余力地对你展开猛攻，带来更多挑战与折卡机会。苏丹乐见你",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673120675",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/真流民领袖拉伊德",
+      "subscriptions": 8969,
+      "lifetime_subscriptions": 10198,
+      "views": 23747,
+      "favorited": 359,
+      "file_size_mb": 17.76,
+      "updated_ts": 1793483966,
+      "updated": "2026-11-01",
+      "tags": [
+        "Alternative Storyline",
+        "CHARACTERS",
+        "Equipment"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 110.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 6
+    },
+    {
+      "id": "3677910657",
+      "title": "更多情感路线",
+      "brief": "写了和更多角色的浪漫故事，允许你后宫有更多人。 剧情大更新！又新增了两万字文本，目前完成了剧情线的有拉伊德，拜铃耶，鲁梅拉，夏玛，阿鲁米娜，阿迪莱，莎姬，玛希尔，安苏亚，朱娜，阿图娜尔，热娜，扎齐伊，马尔基娜。还增加了一些新的婚后故事，等待你的发掘！请注意：1.因为我觉得相对纯爱一些的故事官方基本都写了，所以本mod中有几条线路是恶线。 2.有部分线路要完美完成可能对其他角色故事线有依赖，如果无法完成，可以查看 mod攻略 。3.阿图娜尔线是在最新更新没出来前就写了更新了的，为了使剧情流畅把新剧情关闭了。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3677910657",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/更多情感路线",
+      "subscriptions": 6596,
+      "lifetime_subscriptions": 7372,
+      "views": 17169,
+      "favorited": 242,
+      "file_size_mb": 5.3,
+      "updated_ts": 1794408496,
+      "updated": "2026-11-11",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "依赖"
+        ],
+        "resource": []
+      },
+      "score": 108.3,
+      "conflict_note": "需要前置/搭配：依赖",
+      "compatibility": "需前置",
+      "rank": 7
+    },
+    {
+      "id": "3522677467",
+      "title": "【all图】恶人自有恶人嬷",
+      "brief": "前排预警：本mod中的剧情涉及各种非常低俗黄暴的恶俗play，未来也将更多地涉及这些内容，制作者品味恶俗，且角色ooc严重，文笔不好，下载本mod前请做好充分的心理准备。 盖斯线（身体改造系列后续）已实装！ 在游玩过程中遇到任何问题都可以进qq群：1061588767里找我，也会在群里更新恶人嬷cp32本子的更多进度~ 梗概： 这是一个由FFFFFFs制作的all图向mod，主要围绕主角的恶名线展开。随着主角恶名的升高，会触发一些仪式，这些仪式的成功与失败都是有剧情的，不同的选项也会触发不同的剧情。 攻略文",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522677467",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/all图恶人自有恶人",
+      "subscriptions": 14545,
+      "lifetime_subscriptions": 15957,
+      "views": 27687,
+      "favorited": 1055,
+      "file_size_mb": 14.15,
+      "updated_ts": 1777652779,
+      "updated": "2026-05-02",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Romantic Content",
+        "Utilities",
+        "Numerical Tuning",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 108.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 8
+    },
+    {
+      "id": "3492157565",
+      "title": "《永远的长安》",
+      "brief": "Eternal Chang'an 这盛世的美梦永远不醒来 The dreams of a prosperous era will never come true. 此MOD为全新独立剧情，自制了原创人物立绘和其他美术资源。 基于遥远中国唐朝的半虚构故事，不代表完全真实的历史人物和事件。 当前为可用性测试。 版本0.02 命运商店加入人物大全包，可直接购买获得6个角色：李龟年，杜甫，吴道子，公孙妙，王维，李白。 作者小红书：华胤",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3492157565",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/《永远的长安》",
+      "subscriptions": 12708,
+      "lifetime_subscriptions": 14840,
+      "views": 39563,
+      "favorited": 1080,
+      "file_size_mb": 22.44,
+      "updated_ts": 1779622007,
+      "updated": "2026-05-24",
+      "tags": [
+        "CHARACTERS",
+        "Equipment",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 106.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 9
+    },
+    {
+      "id": "3492535668",
+      "title": "来自异世界的狼女孩·小一查",
+      "brief": "一只从未知世界，通过传送门来到这里的狼女孩，听说可怜的你被选中玩这个荒诞的游戏，她决定用吊儿郎当的可靠帮助你。在命运商店生成一个新人物，会让你的游戏变得轻松惬意，亦或是更有挑战性。 【v1.2.5 更新·芮尔线 · 四章】 本体里的芮尔只在结局时才会成为你的追随者。这条线把这件事提前了：先把她收进队，再一章一章往下走。 触发条件： · 芮尔在你的卡池里，并且还不是你的追随者。 把她弄进卡池的两条原版路径：① 奴隶市场出钱买下她；② 那个雨夜她闯进你院子的时候帮过她（给伤药或者给钱都算）。 · 一查在卡池里，",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3492535668",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/来自异世界的狼女孩小",
+      "subscriptions": 6212,
+      "lifetime_subscriptions": 7763,
+      "views": 19049,
+      "favorited": 245,
+      "file_size_mb": 4.24,
+      "updated_ts": 1791128106,
+      "updated": "2026-10-04",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 106.9,
+      "conflict_note": "需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 10
+    },
+    {
+      "id": "3489198496",
+      "title": "“我全都要”系列MOD前置MOD",
+      "brief": "1.效果： ①允许主角引导哈桑作诗的方向（也可以依旧让他随机作诗）、寻思乞儿的时候自主决定其未来 ②命运商店增加迫牌大师（偶遇刘谦）、开局金奢靡的选项 ③“秘密双胞胎”的设定调整为“二重身”，品质为青铜且不会切换立绘 ④贝姬夫人品质上调1 ⑤命运商店增加善人卡、恶人卡、布衣卡、怂人卡、常人卡的选项 ⑥命运商店增加“你”，设定为玩家——一个打破第四面墙的常人，品质为岩石且不会切换立绘，但可以无数次重投 ⑦原版必须高恶名才能触发玛希尔研究科学怪人的系列事件，现在改为高侠名即可触发 ⑧全部随机事件（例如黄金鸟、背",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198496",
+      "category": "前置框架",
+      "bucket": "前置框架/“我全都要”系列mo",
+      "subscriptions": 11833,
+      "lifetime_subscriptions": 16410,
+      "views": 26519,
+      "favorited": 319,
+      "file_size_mb": 2.34,
+      "updated_ts": 1778059825,
+      "updated": "2026-05-06",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 106.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 11
+    },
+    {
+      "id": "3489090828",
+      "title": "撅所有人",
+      "brief": "尝试补全大部分角色在“在家行淫”事件中的个人剧情。可能会存在一些令人不适或与公序良俗相冲突的内容。 目前已经完成（或者大体完成）的角色有： 鲁梅拉，娜依拉，哈桑，热娜，马尔基娜，古利斯，拉伊德，奈卜哈尼，阿迪莱，马希尔，杰莫尔，哲瓦德，哲巴尔，哈马尔，赛里曼，阿鲁米娜，法里斯，法尔达克，铁头，快脚，小圆，小薇，小留，恋爱的白犀牛，阿尔图，各种头颅，石之心傀儡。 现在，“在家行淫”仪式首次出现时，会成为常驻仪式。 调整了“饥不择食”事件的触发条件。 部分剧情需要其他mod为前置才能触发（目前的联动mod：迷魂",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489090828",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/撅所有人",
+      "subscriptions": 12214,
+      "lifetime_subscriptions": 14719,
+      "views": 30805,
+      "favorited": 555,
+      "file_size_mb": 0.3,
+      "updated_ts": 1776435782,
+      "updated": "2026-04-17",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 106.6,
+      "conflict_note": "作者声明存在不兼容：冲突；需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 12
+    },
+    {
+      "id": "3593431476",
+      "title": "不再分身乏术！",
+      "brief": "部分必须由阿尔图亲自前往的事件改为0回合！不许忙了！给我享受生活！ 适用人群： 1，像我一样不爱用双胞胎兄弟的玩家。 2，装了其他浪漫mod和剧情mod导致阿尔图行程过满的玩家。 3，前期热爱练级的种田玩家。 4，以上全都是我本人哈哈（ 详细内容如下： 灵视1开启【初梦】 所有【心灵之战】 阿卜德第二次【丞相的召见】 梅姬【武装娇妻】【妻子的忧虑】 法图娜【城外的骚乱】【袭击者的巢穴】【未亡人的造访】 芮尔【肝胆相照】 鲁梅拉【古语教学】【星灵咒文残卷】【复仇】 哲瓦德【无名的暗杀】 法里斯【唯一的答案】",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3593431476",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/不再分身乏术",
+      "subscriptions": 18405,
+      "lifetime_subscriptions": 21309,
+      "views": 36542,
+      "favorited": 401,
+      "file_size_mb": 0.84,
+      "updated_ts": 1765698525,
+      "updated": "2025-12-14",
+      "tags": [
+        "Balance",
+        "Utilities",
+        "Alternative Storyline",
+        "Original Creation",
+        "Numerical Tuning"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 105.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 13
+    },
+    {
+      "id": "3489450884",
+      "title": "更多的分身：葫芦七兄弟",
+      "brief": "保留原秘密双胞胎，新增彩虹色的七个分身,更容易区分彼此，且角色数值有所不同。可在命运商店选择是否启用。 新增ID： cards: 2100861, 2200861, ...2700861; 2100861_1, 2200861_1, ...2700861_1 upgrade: 3310036, 3320036, ...3370036 2025/06/01更新 考虑到9个主角培养成本巨大以及苏丹游戏的随机性和残酷性…… 现在这7个分身的死亡不会造成游戏结束了。 2025/06/03更新 更新了分身的“宰相”卡",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489450884",
+      "category": "玩法机制",
+      "bucket": "玩法机制/更多的分身葫芦七兄弟",
+      "subscriptions": 32925,
+      "lifetime_subscriptions": 36803,
+      "views": 73977,
+      "favorited": 1074,
+      "file_size_mb": 8.93,
+      "updated_ts": 1750461727,
+      "updated": "2025-06-21",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 104.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 14
+    },
+    {
+      "id": "3735624734",
+      "title": "蜂群意识",
+      "brief": "在俺寻思中读完书籍或诗稿后，阅读所得的属性、标签与装备槽位加成将静默分享给主角与全体追随者（含妻子）。 · 覆盖俺寻思中可读的全部书籍与诗稿：凡阅读后带来属性、标签或装备槽位加成的，均会自动纳入 · 阅读完成后自动触发，无需再放入槽位 · 静默结算，不弹窗、不额外占用回合 · 共享范围不含负面效果、卡牌、灵视与额外事件 · 仅触发灵视、卡牌、事件等特殊收益而无上述加成的读物不在覆盖范围内",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3735624734",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/蜂群意识",
+      "subscriptions": 9004,
+      "lifetime_subscriptions": 9558,
+      "views": 17054,
+      "favorited": 192,
+      "file_size_mb": 0.19,
+      "updated_ts": 1786208585,
+      "updated": "2026-08-09",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 104.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 15
+    },
+    {
+      "id": "3493820327",
+      "title": "赫拉修改器",
+      "brief": "支援新增手牌 編輯 刪除 屬性修改 蘇丹卡池 編輯 儀式新增 刪除 調整時間 部分儀式新增 其他設定 6/27已更新，請重新訂閱 請到文件夾 \\\\Steam\\\\steamapps\\\\workshop\\\\content\\\\3117820\\\\3493820327 打開exe 請到文件夾 \\\\Steam\\\\steamapps\\\\workshop\\\\content\\\\3117820\\\\3493820327 打開exe 請到文件夾 \\\\Steam\\\\steamapps\\\\workshop\\\\content\\\\3117820\\",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3493820327",
+      "category": "工具修改器",
+      "bucket": "工具修改器/赫拉",
+      "subscriptions": 15608,
+      "lifetime_subscriptions": 19499,
+      "views": 38940,
+      "favorited": 550,
+      "file_size_mb": 42.32,
+      "updated_ts": 1763734236,
+      "updated": "2025-11-21",
+      "tags": [
+        "Balance",
+        "Numerical Tuning",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 104.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 16
+    },
+    {
+      "id": "3702706289",
+      "title": "Mod Merge Manager (Tool Description)",
+      "brief": "【这不是一个游戏内容 Mod，而是一个外部工具的说明】 你是不是也遇到过这种情况：下了好几个 Mod，结果游戏告诉你有冲突，不让同时开？明明是八竿子打不着的两类mod，这冲突完全没有道理呀。其实大部分时候，这些 Mod 根本没有真正冲突，只是碰巧改了同一个文件，但其真正涉及的内容并不相同。正常来说能够完美运行。 「Mod 合并管理器」就是来解决这个问题的！ 它会把多个 Mod 的修改内容在字段级别深度合并，生成一个全新的合成 Mod，让所有 Mod 的改动完美共存。什么“未来视”、“衣橱”、“剧情扩展”这些",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3702706289",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/modmergema",
+      "subscriptions": 9621,
+      "lifetime_subscriptions": 11499,
+      "views": 24069,
+      "favorited": 421,
+      "file_size_mb": 0.32,
+      "updated_ts": 1775673445,
+      "updated": "2026-04-09",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突",
+          "conflict"
+        ],
+        "depends": [],
+        "resource": [
+          "json"
+        ]
+      },
+      "score": 104.3,
+      "conflict_note": "作者声明存在不兼容：冲突、conflict",
+      "compatibility": "有声明冲突",
+      "rank": 17
+    },
+    {
+      "id": "3492175769",
+      "title": "艾德的all图向拓展包",
+      "brief": "❗注意：all主角向，all主角向，all主角向，请自行避雷！！ 模组交流群（qq）：964461561 ❗游玩前请详细阅读本篇使用说明！！ 艾德的all阿尔图向R18拓展模组 修改部分原版事件并增添了新的内容，兼容目前创意工坊所有图右mod （但是阿飘和蓝睡莲之间是不兼容的请注意，可以艾德+阿飘或艾德+蓝睡莲但不能艾德+阿飘+蓝睡莲） 6.7小更新： 1.修复书斋奈费勒部分对话无法正常触发，以及角斗比赛没有出现的问题 2.命运商店新增《中之人的自我修养》，阅读后+隐匿战斗体魄，可以无痛培养火焰大王的中之人",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3492175769",
+      "category": "修复优化",
+      "bucket": "修复优化/艾德的all图向拓展",
+      "subscriptions": 30027,
+      "lifetime_subscriptions": 33593,
+      "views": 69249,
+      "favorited": 2254,
+      "file_size_mb": 0.84,
+      "updated_ts": 1749401248,
+      "updated": "2025-06-09",
+      "tags": [
+        "Characters",
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 103.7,
+      "conflict_note": "作者声明存在不兼容：不兼容、冲突",
+      "compatibility": "有声明冲突",
+      "rank": 18
+    },
+    {
+      "id": "3711474884",
+      "title": "金乌之约：伽蓝卡",
+      "brief": "0811~0825．更新 \\u0026 维护 更新． 08/25：开始更新随机事件。 08/20：【命运商店】分身有术 阿图亚——受过坦纳家主恩惠，前来报恩之人。 由于样貌与某位权臣相似，即将面临不知阴晴的未来。 https://i.ibb.co/Mkh9LHHV/atu.png 08/19：【长袖善舞】 在【权力的游戏】中指派伽蓝卡上朝， 根据苏丹所携妃子，可分别追加1点【权/恶/侠/善】声名。 https://i.ibb.co/mFtG711B/image.png 维护． 09/11：【沙龙】不再吸附带有主角标",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3711474884",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/金乌之约伽蓝卡",
+      "subscriptions": 3300,
+      "lifetime_subscriptions": 3669,
+      "views": 10878,
+      "favorited": 122,
+      "file_size_mb": 13.02,
+      "updated_ts": 1795356360,
+      "updated": "2026-11-22",
+      "tags": [
+        "Original Creation",
+        "CHARACTERS",
+        "Romantic Content",
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 103.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 19
+    },
+    {
+      "id": "3490030430",
+      "title": "蓝睡莲",
+      "brief": "【蓝睡莲MOD小组】all图向剧情扩展MODV4.0 包含角色纯爱向长线剧情、角色约会剧情、治理家业剧情扩展，部分功能优化。 （！腐向！！CP向！！主角受向！！不能接受请不要下载） 蓝睡莲V4.0 角色纯爱向长线剧情 新个人长线剧情：法拉杰——《翠绿色的回忆》 一封远道而来的家书，一颗翠绿的弹珠，唤回了曾经的记忆；小小的男孩拽住你的衣角，你们一起走过时间的长河，从何时起，他眼中只剩下你模糊的背影？ “法拉杰，在你眼中的我是谁？” 目前已有个人线补全剧情一览： 奈布哈尼——《浪漫与自由》 盖斯——《爱和勇气》",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490030430",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/蓝睡莲",
+      "subscriptions": 19950,
+      "lifetime_subscriptions": 22527,
+      "views": 41070,
+      "favorited": 1715,
+      "file_size_mb": 4.4,
+      "updated_ts": 1756629419,
+      "updated": "2025-08-31",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Equipment",
+        "Romantic Content",
+        "Upgrade",
+        "R18"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 102.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 20
+    },
+    {
+      "id": "3713608770",
+      "title": "金吉儿-剧情",
+      "brief": "12/6:修了点bug 7/16更新：修改了使用纵欲卡和杀戮卡和一些其他事件的条件，现在和其他部分mod不会再冲突了 7/13更新：现在你可以在游戏画廊-卡牌里找到金吉儿了（需要手动替换文件） 7/3更新：修改了后期大部分事件，改为新增的大敌事件。 6/29更新：增加了拥有命运羁绊的情况下，不晋升金吉儿的后续事件 “她的父亲是苏丹倚重的重臣。一场蹊跷的变故——父亲在府邸暴毙，于是她接替了父亲所有的工作。朝臣们很快发现，她有着不逊于任何谋士的智慧，更具备令人胆寒的狠辣手段。” 初始属性： 体魄：2 魅力：5",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3713608770",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/金吉儿剧情",
+      "subscriptions": 2811,
+      "lifetime_subscriptions": 3223,
+      "views": 11927,
+      "favorited": 103,
+      "file_size_mb": 23.73,
+      "updated_ts": 1796571722,
+      "updated": "2026-12-06",
+      "tags": [
+        "Alternative Storyline",
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 102.8,
+      "conflict_note": "作者声明存在不兼容：冲突",
+      "compatibility": "有声明冲突",
+      "rank": 21
+    },
+    {
+      "id": "3532410790",
+      "title": "怼出万物之诸神黄昏第二章前奏：来自异界的赋予",
+      "brief": "目前为5.9.0版本：原创立绘与剧情连载中....；已上架的内容：神线剧情第一章剧情已完成53%，第二章5%。纵欲文本已完成73%（物品道具立绘：5/67，人物立绘：11/33） 注：有多种性癖警告，但是可以自主选择规避掉！ 下面两排是使用操作流程，可能会涉及少量的剧透： Mod食用指南请戳： MDO百科详细说明全书 省流极速版视频演示请戳： 在家行淫及Mod支线视频教程 关于mod的主题——纵欲：不断的去收集人物，然后放回家中去纵欲吧！在部分热门人物剧情中增加了纵欲路线剧情。在做剧情过程中享受纵欲线带来的",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3532410790",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/怼出万物之诸神黄昏第",
+      "subscriptions": 6178,
+      "lifetime_subscriptions": 7754,
+      "views": 17249,
+      "favorited": 384,
+      "file_size_mb": 71.24,
+      "updated_ts": 1778176097,
+      "updated": "2026-05-08",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 101.8,
+      "conflict_note": "作者声明存在不兼容：冲突",
+      "compatibility": "有声明冲突",
+      "rank": 22
+    },
+    {
+      "id": "3489949405",
+      "title": "未来视精简版",
+      "brief": "未来视的精简版本：去掉除裁缝铺外的仪式说明；保留事件预告、卡牌标注，以及命运商店「自动俺寻思」开关（第2天起每回合自动处理金币与情报）。完整版：https://steamcommunity.com/sharedfiles/filedetails/?id=3489067376",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489949405",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/未来视精简",
+      "subscriptions": 5756,
+      "lifetime_subscriptions": 8262,
+      "views": 16464,
+      "favorited": 175,
+      "file_size_mb": 1.17,
+      "updated_ts": 1791908557,
+      "updated": "2026-10-14",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 101.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 23
+    },
+    {
+      "id": "3485191385",
+      "title": "内容拓展（含少量剧情拓展及各功能性仪式）",
+      "brief": "1.作者：兰随之 2.最近更新版本：2026年4月5日v2.4.0 3.兼容：全部为新增文件，与其他Mod兼容 4.注意：含有R向与G向内容，但尺度基本与原作看齐，无过于露骨的描写。存在原作不含有的感情关系发展，但以主角为中心向，无具体公嬷倾向，体位自由心证 *新增部分事件奈费勒线差分* 一、开局全都要 【出身】名门显贵：同时获得5金钱、3权势和家传铠甲 【能力】全才：主角属性+1社交+1魅力+1战斗+1体魄+2智慧 【追随者】我不能既保守又激进吗？：同时获得三名奴隶和法拉杰 【妻子】选择在我眼里她没有缺点",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485191385",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/内容拓展含少量剧情拓",
+      "subscriptions": 6592,
+      "lifetime_subscriptions": 8059,
+      "views": 16808,
+      "favorited": 392,
+      "file_size_mb": 0.47,
+      "updated_ts": 1775339505,
+      "updated": "2026-04-05",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Utilities",
+        "Original Creation",
+        "Equipment",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 101.1,
+      "conflict_note": "需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 24
+    },
+    {
+      "id": "3560531168",
+      "title": "看书优化：量子速读，阅后不焚",
+      "brief": "书看完之后不会消失，但是每个人只能看一次。 读书不需要时间。 任务线中看了会触发剧情的书，可以重复看加属性，剧情只会在第一次看的时候触发。 冒险书没有修改，因为冒险书卡是在冒险仪式中消除的，改冒险仪式的话会和未来视冲突。 “聚众读书”功能： 当手牌中至少有一本读物，三名追随者时，开启仪式“聚众读书”，最多支持9个人同时看一本书。 每本书看过的人不能再看。 参与者对应属性总和要大于等于书籍要求才能阅读。 如果参与者中有爱读书的少女则无视属性要求。 聚众读书不会增加灵视。 如果想看不同角色读书的反应差分，请用原",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3560531168",
+      "category": "修复优化",
+      "bucket": "修复优化/看书优化量子速读阅后",
+      "subscriptions": 11358,
+      "lifetime_subscriptions": 13194,
+      "views": 18419,
+      "favorited": 283,
+      "file_size_mb": 1.07,
+      "updated_ts": 1765111076,
+      "updated": "2025-12-07",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [],
+        "resource": [
+          "json"
+        ]
+      },
+      "score": 100.9,
+      "conflict_note": "作者声明存在不兼容：不兼容、冲突",
+      "compatibility": "有声明冲突",
+      "rank": 25
+    },
+    {
+      "id": "3632577301",
+      "title": "中东毛茸茸",
+      "brief": "将卡面替换为毛茸茸小动物！ 目前还不完善，后续会持续更新补全更多角色！ 画师：@楚缙（Bilibili） 程序：@眠羊敏克（Bilibili, X） 2026.03.10a 更新内容： · 新增了阿穆尔的角色立绘 · 新增了不死的生灵的角色立绘 2026.02.22a 更新内容： · 新增了铁头的角色立绘 · 新增了小圆的角色立绘 · 新增了蛮人社团的角色立绘 2026.01.05a 更新内容： · 新增了哈桑的角色立绘 · 新增了孤儿的角色立绘 · 新增了被石之天平复活的角色立绘 · 新增了苗圃美德的卡图",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3632577301",
+      "category": "美术立绘",
+      "bucket": "美术立绘/中东毛茸茸",
+      "subscriptions": 5748,
+      "lifetime_subscriptions": 6578,
+      "views": 31202,
+      "favorited": 515,
+      "file_size_mb": 35.41,
+      "updated_ts": 1773143077,
+      "updated": "2026-03-10",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 100.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 26
+    },
+    {
+      "id": "3489754492",
+      "title": "更强的崇拜者",
+      "brief": "法拉杰为了为你助威，掏出了自己压箱底的衣服。 法拉杰穿上新衣服，魅力+2，社交+1。 绘图：野獭yetta mod制作：鸽子 mod上传：千溟 非常感谢！ 订阅本MOD后，在游戏中左下角小扫帚处打开mod管理，启用本MOD。 前置条件：解锁【更强的崇拜者】 由于创意工坊的限制，本mod出现了金小法音效和头像不可兼得的问题。 - 使用新增新立绘卡牌的普通版本: 新头像 新立绘 新简介 无音效 - 使用给原小法换立绘的兼容版本: 旧头像 新立绘 旧简介 原音效 二者已做不可并存处理！关闭mod新增卡牌会消失，建",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489754492",
+      "category": "美术立绘",
+      "bucket": "美术立绘/更强的崇拜者",
+      "subscriptions": 18050,
+      "lifetime_subscriptions": 20752,
+      "views": 38726,
+      "favorited": 523,
+      "file_size_mb": 1.74,
+      "updated_ts": 1751296627,
+      "updated": "2025-06-30",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 100.1,
+      "conflict_note": "需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 27
+    },
+    {
+      "id": "3490260236",
+      "title": "命运商店扩建计划",
+      "brief": "目前已在命运商店增加了： 物品：无尽的财富金币（开局+1000金币）、冒险四书、秘传黄金箱（开局+35金币）； 珍奇：小鳄鱼、黄金鸟、火龙鳞片（4片）、生命权杖、生命权杖安装仪式图纸； 装备：通过燃烧黄金苏丹卡获得的三件装备、奇巧双头龙； 新增：无敌的戒指、支持护符（戴上加3支持）、一支初始部队； 苏丹卡：金银铜岩苏丹卡各一套。 2025/06/02更新 新增：火龙鳞片（一次性购买4片）、金银铜岩苏丹卡各一套。 2025/06/24更新 新增： 生命权杖（已经被取下来的，放入我寻思可造承阳剑）、 生命权杖安",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490260236",
+      "category": "玩法机制",
+      "bucket": "玩法机制/命运商店扩建计划",
+      "subscriptions": 19060,
+      "lifetime_subscriptions": 21535,
+      "views": 33050,
+      "favorited": 490,
+      "file_size_mb": 1.2,
+      "updated_ts": 1750727122,
+      "updated": "2025-06-24",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 99.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 28
+    },
+    {
+      "id": "3564255032",
+      "title": "主角立绘替换",
+      "brief": "试做的先行小MOD，只修改了主角卡面立绘。后续大型MOD更新计划：地图常驻一个服装店，可购买变更角色卡面立绘的服装。新增换装衣柜自由更换已获得的服装。主角与双胞胎新衣服+5件、梅姬新衣服+2件、游戏原版追随者新衣服各+1件、部分高级服装与装备新增专属的冒险书。新增角色：服装店老板娘(可婚）、苏丹的妹妹（可婚）、娘化苏丹（可婚）、服装店侍女、恶魔美食家、战斗恶魔、贪吃九虫、女仆魅魔。新增独立冒险书：《神所未至之地》、《大深渊》、《诅咒之眼》......所有资源都已经画完了，正在加班加点构建完整流程，预计十月推",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3564255032",
+      "category": "美术立绘",
+      "bucket": "美术立绘/主角立绘替换",
+      "subscriptions": 11717,
+      "lifetime_subscriptions": 14148,
+      "views": 36428,
+      "favorited": 429,
+      "file_size_mb": 1.44,
+      "updated_ts": 1757283495,
+      "updated": "2025-09-08",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 99.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 29
+    },
+    {
+      "id": "3647472948",
+      "title": "诸神于黎明震怒：Of Gods and Wrathful Dawn",
+      "brief": "你当然知道，你的追随者中绝无平庸之辈，尤其是能护佑人间之王周全的四位近卫。而你的选择，将决定他们显现神圣本质，抑或是……坠入无尽深渊。本mod新增四近卫飞升线原创立绘、剧情、专属结局及后日谈。2.0版本新增堕神线原创立绘、剧情、专属结局及后日谈。具体演示请搜索b站@八艘飛び。剧情开启条件：飞升线：1.奈布哈尼：摘近卫签后隔一天开启事件“集市拍卖”；2.法里斯：获得新月后开启事件“知恩图报”；3.哲巴尔：①书店或淘书获得《奇景险境之子》②事件“婚礼献歌”后让哲巴尔/阿迪莱读该书；4.赛里曼：蒙面战士去忏悔。堕",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3647472948",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/诸神于黎明震怒ofg",
+      "subscriptions": 2579,
+      "lifetime_subscriptions": 3091,
+      "views": 12922,
+      "favorited": 155,
+      "file_size_mb": 164.57,
+      "updated_ts": 1788329414,
+      "updated": "2026-09-02",
+      "tags": [
+        "Alternative Storyline",
+        "Appearance",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 99.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 30
+    },
+    {
+      "id": "3485620752",
+      "title": "苏丹臣服mod",
+      "brief": "包含造反活捉苏丹在内的主苏向剧情与结局拓展。目前mod内有约4w字修改文本，新结局14种：征服线10个新结局，屠龙线2个新结局，折卡线2个新结局（不包括死亡结局） 并且集成了亘誓戒补充包mod，以及其他都要功能性小mod。主要是从原作分支衍生，如果不刻意选择，和原作区别不大。 理论上所有阿尔图×苏丹内容都不触发也可以走征服卡活捉苏丹部分（这部分是优先完成的） v1.0版本增加了过程中两条主苏感情线，苏丹达到3青睐3激情（并且倾向是主苏，需要你事实上攻一次苏丹）后开启，有额外事件拓展，选择影响结局。 目前为v",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485620752",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/苏丹臣服mod",
+      "subscriptions": 5190,
+      "lifetime_subscriptions": 5996,
+      "views": 11951,
+      "favorited": 455,
+      "file_size_mb": 4.89,
+      "updated_ts": 1775468812,
+      "updated": "2026-04-06",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content",
+        "ArzuxSultan"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 98.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 31
+    },
+    {
+      "id": "3611999837",
+      "title": "更衣室",
+      "brief": "更衣室 回合开始自动开启更衣室。 可自选更换角色立绘，都是官方图。不涉及属性和品级修改。 目前可更换立绘的角色有： 阿尔图、双胞胎、梅姬、鲁梅拉、阿图娜尔、小圆、快脚、贝姬夫人、奈费勒、娜依拉、阿迪莱、古利斯、阿里木、芮尔、盖斯、拉伊德、哲瓦德、阿鲁米娜、夏玛、索拉薇儿、赛里曼、小筹、小薇、小安、小留 （名单不代表都可以收作追随者） 另有4个专属衣橱，主角、梅姬、小筹、贝姬夫人。用于开启了其他mod导致手上有多个重复角色，避免放入更衣室会全部一起换立绘。 相关mod： 【葫芦七兄弟】 【花中四君子】 【梅姬",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3611999837",
+      "category": "美术立绘",
+      "bucket": "美术立绘/更衣室",
+      "subscriptions": 4662,
+      "lifetime_subscriptions": 5558,
+      "views": 11807,
+      "favorited": 157,
+      "file_size_mb": 0.27,
+      "updated_ts": 1776938170,
+      "updated": "2026-04-23",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 98.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 32
+    },
+    {
+      "id": "3573204219",
+      "title": "天马的立绘娘化",
+      "brief": "娘化了大多男性角色，已更新苏丹大图，为了创意工坊不冲突只改了立绘，没有改人称和描述什么的。 尽量保持了原版画风和角色特征，不喜轻喷） 夏玛的立绘暂时禁用了，因为会和创意工坊里的另一个立绘mod冲突。如果还是想用我这版夏玛可以去源文件里手动启用，删掉中文就可以。 修改了哈桑背景问题。 不知道酥油什么时候出mod管理器那种可以覆盖mod的功能，会方便很多…… 另最近可能没时间做其他立绘了，希望工坊里的大佬能做出其他涩涩的mod笑死 然后我发现官方创意工坊的文档 “如何修改苏丹大图” 写错了，写的是suan_fu",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3573204219",
+      "category": "美术立绘",
+      "bucket": "美术立绘/天马的立绘娘化",
+      "subscriptions": 7177,
+      "lifetime_subscriptions": 9156,
+      "views": 18499,
+      "favorited": 390,
+      "file_size_mb": 22.69,
+      "updated_ts": 1766184029,
+      "updated": "2025-12-20",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 98.3,
+      "conflict_note": "作者声明存在不兼容：冲突",
+      "compatibility": "有声明冲突",
+      "rank": 33
+    },
+    {
+      "id": "3489137095",
+      "title": "当铺",
+      "brief": "允许出售闲置的书籍和装备，虽然价格可能不是特别划算。还能卖掉一些奇奇怪怪的东西。 装备售价为原本价值的一半，金银色品级的书籍的售价为2金币，铜、石品质的书籍售价为1金币。典当的物品无法再回购 特殊物品： 借书证：10金币（请确保书店已经搬空，没有后悔药） 罪证：除了金钱外，捉贼人还在和不在时各有差分，欢迎探索。 →Bilibili视频演示点这里←",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489137095",
+      "category": "玩法机制",
+      "bucket": "玩法机制/当铺",
+      "subscriptions": 5523,
+      "lifetime_subscriptions": 7102,
+      "views": 10450,
+      "favorited": 186,
+      "file_size_mb": 0.5,
+      "updated_ts": 1780847955,
+      "updated": "2026-06-07",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 34
+    },
+    {
+      "id": "3490499264",
+      "title": "神秘的援助常驻加强版",
+      "brief": "【影响游戏平衡警告】此模组为新增事件“隐秘的山洞”，效果与游戏中“神秘的援助”效果相近，但改为常驻事件且效果略有加强。游戏中原“神秘的援助”事件仍会正常触发。 该事件刷新在【野外】地点。 无触发条件限制，从第一天开始常驻，不占用天数且每天使用次数不限。 新增ID： event: 5700011; rite: 5700001 效果说明： 放入妻子的不满：消除不满，幸福感+1； 放入疯狂：消除疯狂，理智+1； 放入罪证：消除罪证，侠名+1； 放入苏丹的猜忌：消除猜忌，金币+20； 放入苏丹卡：重置苏丹卡处决时间",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490499264",
+      "category": "玩法机制",
+      "bucket": "玩法机制/神秘的援助常驻加强",
+      "subscriptions": 15448,
+      "lifetime_subscriptions": 17122,
+      "views": 21742,
+      "favorited": 491,
+      "file_size_mb": 0.17,
+      "updated_ts": 1750727800,
+      "updated": "2025-06-24",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 35
+    },
+    {
+      "id": "3492491208",
+      "title": "换卡小铺",
+      "brief": "可以将手里的苏丹卡换成你需要的那张！ 每天各有一次指定更换苏丹卡的品级和种类的机会，附带刷新处决倒计时。 开启mod后桌面会出现一个换卡小铺和一个换卡小店。 换卡小铺可以更换苏丹卡的种类，换卡小店可以更换苏丹卡的品级，局内会有详细提示。 常见问题Q\\u0026A： 1.：更换苏丹卡会影响牌盒里的其他卡吗？比如我抽到金征服，换成了金奢靡，折卡后会记录在牌盒里吗？记录的是金征服还是金奢靡？ A：不会。更换时牌盒里会显示金征服折卡，将金奢靡折卡后，牌盒里的卡不会减少，继续更换金奢靡，牌盒里也不会显示金奢靡被折卡。也就是一",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3492491208",
+      "category": "玩法机制",
+      "bucket": "玩法机制/换卡小铺",
+      "subscriptions": 15403,
+      "lifetime_subscriptions": 17544,
+      "views": 24842,
+      "favorited": 371,
+      "file_size_mb": 0.22,
+      "updated_ts": 1749045747,
+      "updated": "2025-06-04",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 36
+    },
+    {
+      "id": "3489662975",
+      "title": "招兵买马",
+      "brief": "By: Cowboy 前期会有一支金军队前来投奔你，准备好20金币吧。 这下讨伐大领主就不怕没军队了^^",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489662975",
+      "category": "玩法机制",
+      "bucket": "玩法机制/招兵买马",
+      "subscriptions": 42620,
+      "lifetime_subscriptions": 46333,
+      "views": 58178,
+      "favorited": 800,
+      "file_size_mb": 0.02,
+      "updated_ts": 1748523572,
+      "updated": "2025-05-29",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 37
+    },
+    {
+      "id": "3496642885",
+      "title": "色鬼阿尔图（兼容未来视）",
+      "brief": "骗色鬼参军？不存在的。色鬼就是色鬼啊！ 当前版本为4.3(兼容未来视版，安装此mod后，两个原mod都不需要安装)。 攻略文档请看游戏开头的事件弹窗（小红书也有图片版）。 原mod链接： https://steamcommunity.com/sharedfiles/filedetails/?id=3489138165（色鬼阿尔图） https://steamcommunity.com/sharedfiles/filedetails/?id=3489067376（未来视）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496642885",
+      "category": "修复优化",
+      "bucket": "修复优化/色鬼阿尔图兼容未来视",
+      "subscriptions": 9564,
+      "lifetime_subscriptions": 12225,
+      "views": 28575,
+      "favorited": 479,
+      "file_size_mb": 10.3,
+      "updated_ts": 1758030008,
+      "updated": "2025-09-16",
+      "tags": [
+        "Alternative Storyline",
+        "Equipment",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 38
+    },
+    {
+      "id": "3774344980",
+      "title": "挑战序列",
+      "brief": "简要说明: 此MOD的开发目的是方便玩家实现对游戏的调控和自由度优化，随着官方的更新臃肿以及越来越多其他MOD的问世，平衡性和可玩性将难以自洽。 打开此MOD后，随心所欲的调整会帮您解决这些问题。 本MOD更新受阻，日常只会进行小更新，主要更新节点通常接近寒假或者暑假这种长假。 为了不再成为玩家的负担，本MOD极力保证兼容性，且所有的内容都会做成可自由打开的商店项目，玩家可自由开关来调整会在局内出现的内容。存在有借助AI辅助的仪式背景，我觉得AI某方面做的挺好。 此MOD极度重视平衡，超模收益仪式和降维打击",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774344980",
+      "category": "修复优化",
+      "bucket": "修复优化/挑战序列",
+      "subscriptions": 1131,
+      "lifetime_subscriptions": 1323,
+      "views": 8067,
+      "favorited": 47,
+      "file_size_mb": 55.41,
+      "updated_ts": 1797939019,
+      "updated": "2026-12-22",
+      "tags": [
+        "Original Creation",
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 39
+    },
+    {
+      "id": "3560531192",
+      "title": "看书优化：阅后不焚",
+      "brief": "书看完之后不会消失，但是每个人只能看一次。 任务线中看了会触发剧情的书，可以重复看加属性，剧情只会在第一次看的时候触发。 冒险书没有修改，因为冒险书卡是在冒险仪式中消除的，改冒险仪式的话会和未来视冲突。 “聚众读书”功能： 当手牌中至少有一本读物，三名追随者时，开启仪式“聚众读书”，最多支持9个人同时看一本书。 每本书看过的人不能再看。 参与者对应属性总和要大于等于书籍要求才能阅读。 如果参与者中有爱读书的少女则无视属性要求。 聚众读书不会增加灵视。 如果想看不同角色读书的反应差分，请用原版读书。 冒险书、",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3560531192",
+      "category": "修复优化",
+      "bucket": "修复优化/看书优化阅后不焚",
+      "subscriptions": 5423,
+      "lifetime_subscriptions": 7249,
+      "views": 12617,
+      "favorited": 174,
+      "file_size_mb": 1.09,
+      "updated_ts": 1765111081,
+      "updated": "2025-12-07",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [],
+        "resource": [
+          "json"
+        ]
+      },
+      "score": 95.4,
+      "conflict_note": "作者声明存在不兼容：不兼容、冲突",
+      "compatibility": "有声明冲突",
+      "rank": 40
+    },
+    {
+      "id": "3490904897",
+      "title": "可选择哈桑写什么诗2.0",
+      "brief": "现在哈桑写诗会问你的意见了，你可以自由决定他写什么诗（兼容性拉满的v2.0）。 作为使用本mod的代价，羊妈会在你们选择的时候偷偷咬烂你们的衣角！羊妈好，偷懒的图图坏。 订阅后记得在主菜单左下角启用模组。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490904897",
+      "category": "修复优化",
+      "bucket": "修复优化/可选择哈桑写什么诗2",
+      "subscriptions": 24471,
+      "lifetime_subscriptions": 28654,
+      "views": 35945,
+      "favorited": 532,
+      "file_size_mb": 0.51,
+      "updated_ts": 1748708404,
+      "updated": "2025-06-01",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 41
+    },
+    {
+      "id": "3815570212",
+      "title": "苏丹的密语（AI互动）Windows版",
+      "brief": "接入AI模型，为卡牌里的人物赋予思想和灵魂。你可以随时掀开帐帘，找梅姬吐露心事，和小圆密谋下一步，或者去试探那位高高在上的苏丹，甚至是取而代之？他们清楚你当前的处境，记得街头巷尾对你的流言蜚语，甚至能在你走投无路时，真正伸手拉你一把或直接把你推入深渊。 【本Mod是代码 Mod，需要先装前置】 必须先安装「小圆的工具箱 - Harmony+MelonLoader」（创意工坊 3778151687）。只订阅是不够的，请按工具箱作者的说明进行安装。 Mac 玩家请订阅「苏丹的密语（AI互动）Mac版」，它自带",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3815570212",
+      "category": "工具修改器",
+      "bucket": "工具修改器/苏丹的密语ai互动w",
+      "subscriptions": 1044,
+      "lifetime_subscriptions": 1216,
+      "views": 5988,
+      "favorited": 84,
+      "file_size_mb": 27.37,
+      "updated_ts": 1795367900,
+      "updated": "2026-11-23",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "需要先",
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 94.6,
+      "conflict_note": "需要前置/搭配：需要先、前置",
+      "compatibility": "需前置",
+      "rank": 42
+    },
+    {
+      "id": "3491919120",
+      "title": "养老局（新）",
+      "brief": "更多帮手、更多租金、更快研究、更快读书、更长的猜忌时限、更快刷新的装备商人。 内容更新： 修改了部分文件，目前可以兼容更多mod了 ————25.6.11 增加了更多当天结算的书籍和诗歌。 ————25.6.8 增加了部分当天结算的书籍。 ————25.6.6 内容介绍： 1.梅姬和哈桑难度增加300金骰子和300次回档，开局选择三奴隶时附赠法拉杰； 2.读书当天结算，哈比卜的美食当天结算； 3.玛希尔的研究时长缩短为1天，哈比卜的宴会时长缩短为1天； 4.治理家业获得的金币增加10倍； 5.出租房屋获得的",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3491919120",
+      "category": "玩法机制",
+      "bucket": "玩法机制/养老局新",
+      "subscriptions": 10125,
+      "lifetime_subscriptions": 11886,
+      "views": 21552,
+      "favorited": 463,
+      "file_size_mb": 0.86,
+      "updated_ts": 1749640098,
+      "updated": "2025-06-11",
+      "tags": [
+        "Numerical Tuning",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 43
+    },
+    {
+      "id": "3489448079",
+      "title": "更好的精灵帮手",
+      "brief": "以直接在命运商店同时购买到三只精灵，并且精灵的数值有所提高。 已将三只精灵修改为新增卡牌，不会再影响游戏中原有精灵的剧情。 可与未来视兼容。 新增ID： cards: 2100432, 2100433, 2100434; upgrade: 3310006, 3320006, 3330006 2025/06/21更新： 补全了三只精灵对应头像。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489448079",
+      "category": "玩法机制",
+      "bucket": "玩法机制/更好的精灵帮手",
+      "subscriptions": 13648,
+      "lifetime_subscriptions": 16533,
+      "views": 33228,
+      "favorited": 354,
+      "file_size_mb": 0.71,
+      "updated_ts": 1750461109,
+      "updated": "2025-06-21",
+      "tags": [
+        "Utilities",
+        "Numerical Tuning"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 44
+    },
+    {
+      "id": "3584162041",
+      "title": "勾引男人",
+      "brief": "1，开局增加新仪式【勾引男人】，可放入主角与任意【男性】追随者，内容如仪式名称，检定成功可以为追随者增加【激情】以及其他属性，可重复触发。 2，当其【激情】达到6点时，开启仪式【你的专属】，可为追随者加上【命运的羁绊】并【升阶】。 3，图嬷向，成人向！！阴间嬷警告！主要目的是提供给追随者增加【激情】的途径，顺便欣赏图图勾引男人的经历。 详细介绍如下。 1，【勾引男人】需要图图【体魄】+【魅力】大于20点才能置入。（不是绝世美男怎么勾引男人！) 2，仪式大成功需要骰出6点以上，成功需要1点以上，0点即为勾引失",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3584162041",
+      "category": "玩法机制",
+      "bucket": "玩法机制/勾引男人",
+      "subscriptions": 6173,
+      "lifetime_subscriptions": 7016,
+      "views": 11428,
+      "favorited": 263,
+      "file_size_mb": 0.06,
+      "updated_ts": 1760202427,
+      "updated": "2025-10-12",
+      "tags": [
+        "Alternative Storyline",
+        "Utilities",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 45
+    },
+    {
+      "id": "3713186747",
+      "title": "来自挚爱的援助",
+      "brief": "你拖着一身的疲惫站在家宅的大门口，手指无意识地摩挲着怀里的苏丹卡，低头凝望着地面，目光的焦点却深入地面。良久，你哂笑一声，两只手在自己的脸颊上揉弄了一阵，随后牵动嘴角露出了一个独属于你而且颇具辨识度的微笑，推开了院门。你抬眼望向妻子平日经常等你回家的地方，在舌头上酝酿的故作轻松的话题卡在了喉咙处，变成了一声无意识地呢喃。因为你发现院子里有两个梅姬在茶桌旁轻声交谈，你揉了揉眼睛，确认自己看的没错。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3713186747",
+      "category": "玩法机制",
+      "bucket": "玩法机制/来自挚爱的援助",
+      "subscriptions": 2603,
+      "lifetime_subscriptions": 2933,
+      "views": 17379,
+      "favorited": 74,
+      "file_size_mb": 0.61,
+      "updated_ts": 1777040385,
+      "updated": "2026-04-24",
+      "tags": [
+        "CHARACTERS",
+        "Utilities",
+        "Equipment",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 46
+    },
+    {
+      "id": "3821479396",
+      "title": "赫拉修改器的傳承",
+      "brief": "【版本】1.0（2026-10-17 更新） 【非官方社群更新版】本 MOD 是「赫拉修改器」的延續更新版本。原作者：Hlathguth，原 MOD：https://steamcommunity.com/sharedfiles/filedetails/?id=3493820327 原作者已長期未更新，為了讓大家能繼續使用而接手更新，修改器的核心功能皆出自原作者。已在原 MOD 留言告知，原作者如有任何異議將立即下架。 【更新內容】 1. 補上遊戲更新後新增的 9 張卡片與 116 個儀式，可以正常搜尋與新增",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3821479396",
+      "category": "工具修改器",
+      "bucket": "工具修改器/赫拉修改器的傳承",
+      "subscriptions": 1167,
+      "lifetime_subscriptions": 1309,
+      "views": 3192,
+      "favorited": 34,
+      "file_size_mb": 40.67,
+      "updated_ts": 1792242367,
+      "updated": "2026-10-17",
+      "tags": [
+        "Balance",
+        "Numerical Tuning",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "json",
+          "savedata"
+        ]
+      },
+      "score": 93.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 47
+    },
+    {
+      "id": "3485345924",
+      "title": "Sr的命运商店修改-开局额外金奢靡和一沓纵欲卡，以及金卡阿图娜尔",
+      "brief": "增加两个选项：1.开局额外获得一张金奢靡。这张金奢靡是额外的，一样会参与倒计时，等于开局有两张苏丹卡，请慎重使用 2.苏丹卡卡池里增加一沓纵欲卡（金银铜石各一张）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485345924",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sr的命运商店修改开",
+      "subscriptions": 17377,
+      "lifetime_subscriptions": 20835,
+      "views": 35088,
+      "favorited": 377,
+      "file_size_mb": 0.13,
+      "updated_ts": 1751989302,
+      "updated": "2025-07-08",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 48
+    },
+    {
+      "id": "3778151687",
+      "title": "小圆的工具箱 - Harmony+MelonLoader",
+      "brief": "小圆在集市上采买食材时，淘到了一个新奇的盒子，那盒子的材质就连苏丹的权臣都从未见过。那位老妇人摊主只收了小圆一枚铜币，但当她抱起盒子回头时，老妇人与摊位都已消失，只剩盒子沉甸甸地抱在怀里。 从此，无论是坏掉的锁、失灵的机关，还是某些不合心意的规矩，只要小圆伸手进去，总能替主人摸出一件好用的工具。 这是给《苏丹的游戏》安装 Harmony、MelonLoader 与代码 Mod 支持的一次性工具。它本身不会显示在游戏的模组列表中；安装完成后，代码 Mod 才能正常使用。该模组不会提供任何功能变化，这是一个用于",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778151687",
+      "category": "工具修改器",
+      "bucket": "工具修改器/小圆的工具箱harm",
+      "subscriptions": 1441,
+      "lifetime_subscriptions": 1686,
+      "views": 4946,
+      "favorited": 45,
+      "file_size_mb": 216.6,
+      "updated_ts": 1786200285,
+      "updated": "2026-08-08",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 92.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 49
+    },
+    {
+      "id": "3590932270",
+      "title": "真正的裁女佳人",
+      "brief": "从中国进修回来的绣娘如今拥有了更强大的力量，迅速装扮，化妆后升阶+1，特殊顾客兴许还会拥有更吸引人的容貌，绣娘时装周正式开业。 ———— 快脚、马尔基娜立绘更换（开局默认触发） 裁缝店特殊顾客立绘更换： 娜依拉：升金+花嫁 鲁梅拉：升级+婚后立绘（无需结婚或飞升也能无痛替换立绘） 夏玛：大领主还是奴隶？随缘的事情谁知道呢 立刻装扮：裁缝铺装扮不再占用时间，0回合换装 ———— 更强的绣娘自然裁剪了更华丽的服饰，【命运商店】解锁两件新装备： 一件来自某位贵族小姐提供的昂贵头纱； 一件是含有茉莉花香味道的...",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3590932270",
+      "category": "美术立绘",
+      "bucket": "美术立绘/真正的裁女佳人",
+      "subscriptions": 4494,
+      "lifetime_subscriptions": 5733,
+      "views": 13712,
+      "favorited": 114,
+      "file_size_mb": 0.19,
+      "updated_ts": 1761045425,
+      "updated": "2025-10-21",
+      "tags": [
+        "Utilities",
+        "Numerical Tuning",
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 50
+    },
+    {
+      "id": "3489338399",
+      "title": "Main menu BGM Replace",
+      "brief": "将主菜单BGM替换为DEMO版的BGM",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489338399",
+      "category": "音效音乐",
+      "bucket": "音效音乐/mainmenubg",
+      "subscriptions": 26912,
+      "lifetime_subscriptions": 30517,
+      "views": 41730,
+      "favorited": 679,
+      "file_size_mb": 34.04,
+      "updated_ts": 1748463471,
+      "updated": "2025-05-29",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 51
+    },
+    {
+      "id": "3489655098",
+      "title": "【不察】更强的绣娘",
+      "brief": "马尔基娜化妆不再占用天数，鲁梅拉和梅姬进行化妆后立绘将变更为贵族立绘。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489655098",
+      "category": "美术立绘",
+      "bucket": "美术立绘/不察更强的绣娘",
+      "subscriptions": 13308,
+      "lifetime_subscriptions": 17706,
+      "views": 27048,
+      "favorited": 277,
+      "file_size_mb": 0.05,
+      "updated_ts": 1751780596,
+      "updated": "2025-07-06",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 52
+    },
+    {
+      "id": "3711499487",
+      "title": "女性伊曼",
+      "brief": "该MOD只针对伊曼进行了性转。伊曼有相当比例的重要剧情，而其他角色都不用搞LGBT就可以入队，唯独伊曼需要搞男同才能入队，作为普通男性有点难以接受这种入队方式，因此针对伊曼进行性转，避免男同行为。该模板修改了伊曼的立绘和剧情描述中的称谓，将他改成了她。（仅改了称谓，实际剧情没动，涉及娜依拉的剧情里也仅是改变了称谓。）备注：伊曼立绘的画风与游戏其他角色画风格格不入，是由于个人喜好问题，不接受者可以自行调整。因为个人感官，当前的立绘无法激起使用纵欲卡的欲望，所以对所有女性角色的立绘均有修改，但这样对原画师太过于",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3711499487",
+      "category": "美术立绘",
+      "bucket": "美术立绘/女性伊曼",
+      "subscriptions": 1319,
+      "lifetime_subscriptions": 1597,
+      "views": 5013,
+      "favorited": 32,
+      "file_size_mb": 2.23,
+      "updated_ts": 1776786676,
+      "updated": "2026-04-21",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 53
+    },
+    {
+      "id": "3490328555",
+      "title": "Bgm重置：更多的背景音乐和结算音乐，包括替换主菜单Bgm",
+      "brief": "替换了主菜单的bgm为Demo的Bgm。 替换了游戏背景音乐（困难5日，普通简单7日）每一日的背景音乐与结算音乐，以历史曲和P社曲目为主，不带歌词，全部为纯音乐Bgm，希望尽量保留游戏的阿拉伯/奥斯曼/拜占庭的混合文化感。 替换了事件Bgm（施工中），加入了部分ff14、火纹、车万（基本不破坏原画风，并在重大事件时配合剧情效果出色）的Bgm。 短期愿景：替换重要事件的Bgm 长期愿景：替换所有事件的Bgm 搭配作者另外一个Mod革命重置风味更佳。 https://steamcommunity.com/sha",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490328555",
+      "category": "音效音乐",
+      "bucket": "音效音乐/bgm重置更多的背景",
+      "subscriptions": 5365,
+      "lifetime_subscriptions": 6548,
+      "views": 8110,
+      "favorited": 220,
+      "file_size_mb": 185.01,
+      "updated_ts": 1748624169,
+      "updated": "2025-05-31",
+      "tags": [
+        "Utilities",
+        "Original Creations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 54
+    },
+    {
+      "id": "3489166527",
+      "title": "神灯修改器",
+      "brief": "神灯修改器是一个用于修改游戏《苏丹的游戏》的工具，支持修改物品，触发事件，添加标签等功能。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489166527",
+      "category": "工具修改器",
+      "bucket": "工具修改器/神灯",
+      "subscriptions": 9846,
+      "lifetime_subscriptions": 13708,
+      "views": 34871,
+      "favorited": 327,
+      "file_size_mb": 12.97,
+      "updated_ts": 1748441832,
+      "updated": "2025-05-28",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 55
+    },
+    {
+      "id": "3683971808",
+      "title": "秒秒修改器+超级倍速+解除锁帧",
+      "brief": "1、解除原版的60帧锁帧，并加一个按左shift25倍加速，松开恢复原速，按左ctrl固定10倍加速的功能； 2、增加一个窗口，按F1触发，功能是改变任意卡牌的数量和剩余时间，以及任意仪式的剩余时间（包括剩余等待时间和剩余进行时间）（新版Mod优化后不再需要输入准确id，只需要打开你想改变的卡牌或仪式的界面，然后按F1，就会唤出对应的mod界面来进行操作）； 3、增加一个窗口，按F2触发，功能是添加任意数量的所需的任意卡片（新版不需要输入卡片id，我做了个列表放在对应界面上，可以在上面设置的搜索框里直接搜索",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3683971808",
+      "category": "工具修改器",
+      "bucket": "工具修改器/秒秒修改器超级倍速解",
+      "subscriptions": 804,
+      "lifetime_subscriptions": 1174,
+      "views": 3367,
+      "favorited": 27,
+      "file_size_mb": 16.94,
+      "updated_ts": 1775742702,
+      "updated": "2026-04-09",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 56
+    },
+    {
+      "id": "3489339476",
+      "title": "下一天BGM替换",
+      "brief": "替换下一天结算BGM替换为DEMO版的BGM，",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489339476",
+      "category": "音效音乐",
+      "bucket": "音效音乐/下一天bgm替换",
+      "subscriptions": 6757,
+      "lifetime_subscriptions": 7937,
+      "views": 10258,
+      "favorited": 216,
+      "file_size_mb": 22.06,
+      "updated_ts": 1748463569,
+      "updated": "2025-05-29",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 57
+    },
+    {
+      "id": "3489133708",
+      "title": "1.07 闻鸡起舞（自动找钱与情报）",
+      "brief": "1.效果： ①每回合自动产生赚钱的随机事件（即将金币放入俺寻思的随机事件，包括打拳、狩猎和黑吃黑等） ②每回合自动产生搜集情报的随机事件（即将情报放入俺寻思的随机事件，包括图书馆和宴会） 2.攻略：存档中途安装MOD的，必须先自行寻思一次；新档则自始生效 本MOD需要以““我全都要”系列MOD必备前置MOD”为前置MOD",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489133708",
+      "category": "工具修改器",
+      "bucket": "工具修改器/107闻鸡起舞自动找",
+      "subscriptions": 2757,
+      "lifetime_subscriptions": 4440,
+      "views": 2558,
+      "favorited": 52,
+      "file_size_mb": 0.71,
+      "updated_ts": 1748492909,
+      "updated": "2025-05-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 78.0,
+      "conflict_note": "需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 58
+    },
+    {
+      "id": "3606968000",
+      "title": "未来视PLUS",
+      "brief": "未来视PLUS 对未来视没做的部分进行补充。 补全了大部分角色的事件说明，加上原版未来视近乎完全体！ 具体角色名单有：巴拉特、哈桑、萨米尔、阿萨尔、热娜、拉伊德、小筹、流浪剑客、莎姬、阿卜德、伊曼、哲巴尔、夏玛、奈布哈尼、奈费勒、娜依拉、法尔达克、盖斯、萨达尔尼、齐亚德、哈比卜、哲瓦德、扎齐伊、拜铃耶、梅姬、法图娜、法拉杰、法里斯、玛希尔、索拉薇儿、贾丽拉、铁头、阿图娜尔、阿迪莱、阿里木、阿鲁米娜、鲁梅拉、麦娜尔、小圆、朱娜、艾迪勒、芮尔、马尔基娜、三妖精、古利斯 此mod并未整合原版未来视，如果有需要请搭",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3606968000",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 51500,
+      "lifetime_subscriptions": 55570,
+      "views": 73622,
+      "favorited": 812,
+      "file_size_mb": 5.82,
+      "updated_ts": 1793334057,
+      "updated": "2026-10-30",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 124.2,
+      "reason": "整合包内含其他单项，后置处理",
+      "conflict_note": "作者声明存在不兼容：冲突",
+      "compatibility": "有声明冲突",
+      "rank": 59
+    },
+    {
+      "id": "3497129580",
+      "title": "阿卜德的游戏",
+      "brief": "当阿卜德这棵大树在你和奈费勒的努力下轰然倒塌，名为权力的罪恶根系仍然深埋于黑暗，不急着一时死去。 本故事的起点便从这里开始，假如……阿卜德有一个不为人知的子嗣呢？他又该如何召集父辈的势力与你分庭抗礼？你又能否通过一系列的考验，去直面这个残暴帝国的阴影，直面宰相的幽灵？ 这是一段波澜壮阔的旅途，你将遇到人性之声，黑色幽默，道德审判，怪力乱神，也会收获到温情的火苗，决定权在你手上。 祝你游玩愉快！ 本模组生效条件为： 1.阿卜德死亡； 2.芮尔军队集结完毕后，在匪帮中训练一次。 - 80余个新增任务，在保持节奏",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3497129580",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/阿卜德的游戏",
+      "subscriptions": 6550,
+      "lifetime_subscriptions": 8074,
+      "views": 23552,
+      "favorited": 467,
+      "file_size_mb": 3.02,
+      "updated_ts": 1765383260,
+      "updated": "2025-12-11",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation",
+        "Equipment",
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.8,
+      "reason": "剧情扩展 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 60
+    },
+    {
+      "id": "3489235868",
+      "title": "卖货的商店",
+      "brief": "因为在小红书上刷到有人吐槽后期手里一堆垃圾，于是乎自己搓了一个收货站mod。能卖装备饰品书籍情报，根据稀有度给钱，也可以啥都不卖去让所有人疑惑一下（）。兼容所有mod，最后我是艾德，玩的开心~",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489235868",
+      "category": "修复优化",
+      "bucket": "修复优化/卖货的商店",
+      "subscriptions": 23516,
+      "lifetime_subscriptions": 27776,
+      "views": 41202,
+      "favorited": 516,
+      "file_size_mb": 0.2,
+      "updated_ts": 1748450260,
+      "updated": "2025-05-29",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.5,
+      "reason": "修复优化 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 61
+    },
+    {
+      "id": "3535665420",
+      "title": "动物朋友们",
+      "brief": "本模组带来了全新自创仪式” 动物朋友们“（命运商店黄金狗哨开启），可通过投入情报提升各类属性，可能触发特殊效果、甚至进化……还有3个强而有力的新动物角色！甚至能打造专属宠物饰品！（需解锁热娜）开启mod后可在命运商店0点数解锁。 **本模组黑暗进化部分内容包含微量血腥描写 可以通过选择规避** **总体是一个的增加机制、提供数值帮助的工具向微整活健全Mod，请放心安装** 反馈\\u0026交流：1046582097（qq） 模组内容： 1. 原创动物角色：一本正经鼠、爱跳舞的蛇、皮实盾甲蜥 1. 在命运商店内自选解",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3535665420",
+      "category": "玩法机制",
+      "bucket": "玩法机制/动物朋友们",
+      "subscriptions": 3174,
+      "lifetime_subscriptions": 4227,
+      "views": 8921,
+      "favorited": 137,
+      "file_size_mb": 4.04,
+      "updated_ts": 1768954030,
+      "updated": "2026-01-21",
+      "tags": [
+        "CHARACTERS",
+        "Equipment",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 62
+    },
+    {
+      "id": "3489198720",
+      "title": "2.03 牛奶本身并不重要+星灵的注视",
+      "brief": "1.效果： ①鲁梅拉复仇线和飞升线不冲突 ②鲁梅拉飞升后会留下纪念性的增益效果 ③鲁梅拉和星灵不真正冲突 ④鲁梅拉不需要结婚就可以替换立绘 ⑤鲁梅拉飞升对于封印圣主有特殊效果 ⑥鲁梅拉受到的所有赏赐都会变成书籍 2.攻略： ①鲁梅拉问你牛奶有关问题时，可以回答牛奶本身并不重要（复仇与幸福并不冲突） ②如果选择让鲁梅拉飞升，在她飞升的仪式时可以放入主角 ③在她飞升的仪式时放入主角后，如果主角与鲁梅拉有命运的羁绊，那么还会有特别的事情发生 ④鲁梅拉还书的时候不放奢靡卡赏赐会被鲁梅拉拿去买书、莎姬的赏赐同理（必须",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198720",
+      "category": "美术立绘",
+      "bucket": "美术立绘/203牛奶本身并不重",
+      "subscriptions": 3276,
+      "lifetime_subscriptions": 5172,
+      "views": 4472,
+      "favorited": 73,
+      "file_size_mb": 0.76,
+      "updated_ts": 1756453127,
+      "updated": "2025-08-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 86.9,
+      "reason": "美术立绘 配额已满",
+      "conflict_note": "作者声明存在不兼容：冲突；需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 63
+    },
+    {
+      "id": "3791425669",
+      "title": "螺旋圆舞曲联动扩展",
+      "brief": "①用螺圆和苏游联动的角色立绘（阿尔图、阿迪莱、梅姬、奈费勒、奈布哈尼、苏丹）替换默认立绘，注意阿尔图、梅姬、奈费勒将不再出现立绘变化，阿迪莱仍然可以变化。 ②螺圆部分联动服装、饰品、武器（共14件）添加进了游戏。 ③修改了本体联动剧情使得【彻夜旋转】可以重复开启且【夜宴】不强制要求置入【暗无天日】。 ④命运商店增加了直接购买获得【《螺旋圆舞曲》】、【凡瑟尔】、服装道具盲盒（开局直接获得5件联动服装）的选项。 ⑤寻思【服装盲盒】可以开启抽取服装和随机增加饰品或服装槽的仪式。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791425669",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/螺旋圆舞曲联动扩展",
+      "subscriptions": 2404,
+      "lifetime_subscriptions": 2744,
+      "views": 8345,
+      "favorited": 85,
+      "file_size_mb": 16.88,
+      "updated_ts": 1787912630,
+      "updated": "2026-08-28",
+      "tags": [
+        "Original Creation",
+        "Alternative Storyline",
+        "Appearance",
+        "Equipment"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.2,
+      "reason": "剧情扩展 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 64
+    },
+    {
+      "id": "3522475493",
+      "title": "占星术士 苏蕾琪拉",
+      "brief": "详细的食用指南请戳：占星术士 苏蕾琪拉使用指南 原创角色：占星术士苏蕾琪拉，一名通晓群星语言的年轻占卜师，愿与你分享知识、技术与研究。可以通过寻思来运用她的能力。 占星术士能够为你占卜吉凶，变换天象，解算天象，这些活动都会使她积攒观星的灵感，当灵感充足时，她有能力脱离天文台观测新的天象。 占星术士能够联系天上的星灵们为你缓解最棘手的难题，至少可以拖延它的到来。 占星术士有两件独特的成长型道具，且能开启两场独特的冒险；如果鲁梅拉的精神飞升为星辰，占星术士愿意为你架起沟通天地的桥梁以寄托深切的思念。 喜欢请点个",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522475493",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/占星术士苏蕾琪拉",
+      "subscriptions": 3089,
+      "lifetime_subscriptions": 3802,
+      "views": 6972,
+      "favorited": 121,
+      "file_size_mb": 5.22,
+      "updated_ts": 1780794398,
+      "updated": "2026-06-07",
+      "tags": [
+        "Utilities",
+        "Original Creation",
+        "CHARACTERS",
+        "Equipment",
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.6,
+      "reason": "剧情扩展 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 65
+    },
+    {
+      "id": "3489055244",
+      "title": "女术士帮帮我",
+      "brief": "在女术士对话中加入「女术士帮帮我」。与她交谈即可取用各类便利，不另占回合。 【资源与道具】 可领取金币、金骰、回档与重抽次数；也可按类别取得奇珍、部队、装备、秘宝、探险产物、军团、天象、情报、大餐、剧情俘虏、罪犯、食客，以及回忆中的角色与物品。多数类别既可逐件领取，也可一次取齐。 【苏丹卡】 可领取四类苏丹卡并选择品级；可重铸类型或品级；可重置、暂停、恢复、冻结或解冻倒计时；也可开启或关闭每日自动抽取。摧毁苏丹卡会永久移除手中目标，请谨慎使用。 【卡牌与角色】 可销毁、复制、叠放或取下叠放卡牌；可为卡牌补充",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489055244",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/女术士帮帮我",
+      "subscriptions": 2286,
+      "lifetime_subscriptions": 2697,
+      "views": 5725,
+      "favorited": 71,
+      "file_size_mb": 3.33,
+      "updated_ts": 1786208614,
+      "updated": "2026-08-09",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 96.3,
+      "reason": "剧情扩展 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 66
+    },
+    {
+      "id": "3548873362",
+      "title": "法拉杰剧情拓展",
+      "brief": "一个cp倾向为阿尔图×法拉杰的剧情模组，有部分nsfw内容。 现在可以娶法拉杰了……或者让他成为你的阶下囚？总之你现在可以对他使用任意一种苏丹卡，一切取决于你。 添加了一个通关【流浪欲】结局后出现在命运商店的装备，为了剧情演出，请记得晋升法拉杰。 —————————————————————————— 【新增内容】 1.新增一条结婚线，以及高恶名可以选择进入的征服线，如果骰点出目合适还可能额外进入大敌线。（该部分内容可在命运商店进行开关，两条主要路线均做了密教适配，和原版一样密教收益更高但是会缺剧情） 2.屠",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3548873362",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/法拉杰剧情拓展",
+      "subscriptions": 5359,
+      "lifetime_subscriptions": 6150,
+      "views": 12569,
+      "favorited": 267,
+      "file_size_mb": 1.72,
+      "updated_ts": 1766130767,
+      "updated": "2025-12-19",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 95.7,
+      "reason": "剧情扩展 配额已满",
+      "conflict_note": "作者声明存在不兼容：冲突",
+      "compatibility": "有声明冲突",
+      "rank": 67
+    },
+    {
+      "id": "3524771988",
+      "title": "今夜折毁纵欲卡V1.0",
+      "brief": "某个你从神秘网络获得的魔法悄然发挥作用，一夜之间，青年们对你的情愫已发生变化…… 一边是热切等待回应的法拉杰，一边是不安隐忍的法尔达克。满足一个人，还是两个人？或许带上你的双胞胎？ 但愿你的纵欲卡还够用！此为阿尔图的动物咖小组开发的服务于双法的图左向浪漫粉红mod，包含阿尔图双胞胎水仙剧情的拓展。 ******本模组为主角左的NSFW，请确认您的接受程度******* 本模组交流：240903234 本模组包括： 1. 法拉杰浪漫线的相关增强，通过在有激情的前提下对法拉杰发起【家中行淫】开启： -丰富拓展【",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524771988",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/今夜折毁纵欲卡v10",
+      "subscriptions": 9100,
+      "lifetime_subscriptions": 10534,
+      "views": 27273,
+      "favorited": 501,
+      "file_size_mb": 24.0,
+      "updated_ts": 1752414733,
+      "updated": "2025-07-13",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 95.3,
+      "reason": "剧情扩展 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 68
+    },
+    {
+      "id": "3581544068",
+      "title": "哈利·波特的游戏",
+      "brief": "想在酥油里啃大瓜吗？那就下载这个mod吧！本mod包含了8名HP角色极其完整的个人线，新增卡牌50+个、事件和仪式60+个、文案30000+字，无论是难度调整还是剧情拓展都能满足你！ 需要命运商店开启。攻略文档（请加上腾讯文档的前缀，我不敢放完全的因为经常会被系统卡掉链接，或者去文件夹下的README文件）：doc/DWFhxeGFESk5KYW5X 近期会更新马尔福和里德尔的纵欲剧情，已经实装了斯内普的纵欲剧情。 常规内容 ①霍格沃茨魔法学校系统 a．概述：常驻事件，基本以7天为单位循环课程。每次有1位老",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3581544068",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/哈利波特的游戏",
+      "subscriptions": 5395,
+      "lifetime_subscriptions": 6649,
+      "views": 20597,
+      "favorited": 403,
+      "file_size_mb": 11.18,
+      "updated_ts": 1762679440,
+      "updated": "2025-11-09",
+      "tags": [
+        "Original Creation",
+        "Alternative Storyline",
+        "CHARACTERS",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 95.3,
+      "reason": "剧情扩展 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 69
+    },
+    {
+      "id": "3485188557",
+      "title": "奈费勒剧情拓展 多余之事",
+      "brief": "解决革命线和跟奈老师贴贴不能兼得、奈布哈尼收服和阿尔图卖钩子不能兼得以及无法跟奈老师达成命运羁绊的问题。 【Mod冲突问题】 ①该mod似乎与【小v】奈费勒的幽会之地mod以及秘誓之约mod不兼容，这两位老师的mod会导致奈费勒一直被占用而无法正常开启本mod事件，在使用本mod时最好也不要打其他会导致奈老师被长期占用的mod。 ②该mod跟所有会给奈费勒添加“幽秘的爱意”属性的mod不兼容，不会弹冲突提示但会导致这个mod的事件错误触发，这个兼容无法解决因为数值有意义。 ③该mod与前来打工的政敌mod似",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485188557",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/奈费勒剧情拓展多余之",
+      "subscriptions": 1179,
+      "lifetime_subscriptions": 1690,
+      "views": 4166,
+      "favorited": 79,
+      "file_size_mb": 2.22,
+      "updated_ts": 1793472395,
+      "updated": "2026-11-01",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 94.1,
+      "reason": "剧情扩展 配额已满",
+      "conflict_note": "作者声明存在不兼容：不兼容、冲突；需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 70
+    }
+  ]
+}

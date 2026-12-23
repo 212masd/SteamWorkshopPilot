@@ -1,0 +1,1454 @@
+{
+  "game": {
+    "name": "堆叠大陆",
+    "appid": 1948280
+  },
+  "generated_at": "2026-12-24 02:36:17",
+  "workshop_total": 164,
+  "scanned": 164,
+  "target": 50,
+  "count": 50,
+  "category_stat": {
+    "玩法机制": 24,
+    "工具修改器": 7,
+    "修复优化": 6,
+    "本地化": 2,
+    "剧情扩展": 2,
+    "音效音乐": 4,
+    "美术立绘": 5
+  },
+  "how_it_works": [
+    "先按热度抓工坊列表，再批量拉详情（订阅数/标签/体积/更新时间/完整描述）。",
+    "按「改动目标」分桶：同一目标（如同一剧情线、同一个修改器）只保留分数最高的一个。",
+    "按类别配额分配名额，配额未满时从落选池补足。",
+    "冲突结论只基于公开信息（描述声明 + 改动目标重叠），实机仍需逐组验证。"
+  ],
+  "mods": [
+    {
+      "id": "3062789056",
+      "title": "Bigger Capacity (by SuperComic)",
+      "brief": "This MOD allows you to modify the maximum storage capacity of in-game resource chests and coin chests. By default, it's set to 100 times the original size, but you can change it to any desired value in the MOD settings. Others Source code: github",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3062789056",
+      "category": "玩法机制",
+      "bucket": "玩法机制/biggercapa",
+      "subscriptions": 48753,
+      "lifetime_subscriptions": 52902,
+      "views": 72084,
+      "favorited": 663,
+      "file_size_mb": 0.29,
+      "updated_ts": 1770454293,
+      "updated": "2026-02-07",
+      "tags": [
+        "Gameplay",
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 114.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 1
+    },
+    {
+      "id": "3061576862",
+      "title": "BlueArchive - Kivotos Land!!",
+      "brief": "Welcome to Kivotos! This MOD adds some of the characters that appear in the mobile game \\\"Blue Archive\\\" to the game. Play games with powerful, cool, and cute students. All students can do the same things as villager, but they cannot be placed in a house or",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3061576862",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bluearchiv",
+      "subscriptions": 12823,
+      "lifetime_subscriptions": 14439,
+      "views": 40274,
+      "favorited": 419,
+      "file_size_mb": 24.96,
+      "updated_ts": 1790928859,
+      "updated": "2026-10-02",
+      "tags": [
+        "Cards",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 113.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 2
+    },
+    {
+      "id": "3652202128",
+      "title": "MMT CraftTable",
+      "brief": "🎉为游戏添加了合成表，可以显示原版和模组合成表，语言显示依赖原版和模组支持的语言（只要他们支持，就能正常显示） 本Mod为More More Things扩展模组，也可单独使用 More More Things: https://steamcommunity.com/sharedfiles/filedetails/?id=3641910200 ❗❗❗注意： ·🩵本Mod修改原版的按键：调试菜单下，删除卡片（R）变为Ctrl+R，设置闪卡（G）变为Ctrl+G 💾介绍： ·🩵按B打开主UI，分类显示合成表 ·",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3652202128",
+      "category": "工具修改器",
+      "bucket": "工具修改器/mmtcraftta",
+      "subscriptions": 7088,
+      "lifetime_subscriptions": 7980,
+      "views": 10493,
+      "favorited": 110,
+      "file_size_mb": 1.1,
+      "updated_ts": 1793544561,
+      "updated": "2026-11-01",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "依赖"
+        ],
+        "resource": []
+      },
+      "score": 107.7,
+      "conflict_note": "需要前置/搭配：依赖",
+      "compatibility": "需前置",
+      "rank": 3
+    },
+    {
+      "id": "2995935585",
+      "title": "Stack Further",
+      "brief": "Stack Further Allows cards to automatically stack at a further distance. For example, if an apple tree produces an apple, it will search for a stack to add itself to. By default this mod doubles the distance the stack search occurs. This distance is config",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2995935585",
+      "category": "玩法机制",
+      "bucket": "玩法机制/stackfurth",
+      "subscriptions": 60321,
+      "lifetime_subscriptions": 64085,
+      "views": 83602,
+      "favorited": 619,
+      "file_size_mb": 0.03,
+      "updated_ts": 1703870110,
+      "updated": "2023-12-30",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 103.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 4
+    },
+    {
+      "id": "3017201909",
+      "title": "Lopi's No Pushing",
+      "brief": "使纸牌不会相互推挤。 有助于解决棋盘混乱的问题。可以帮助解决落后问题。有助于缓解抑郁。能解决世界饥饿问题 可以治愈死亡。可以使你丢失其他牌下的一些牌，因为这些牌通常会被推到你面前，但修改器会禁用这一点。可以回答主要的哲学问题。 eng: Makes it so cards don't push each other. Can help with messy board. Can help with lag. Can help with depression. Can solve world hunger.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3017201909",
+      "category": "工具修改器",
+      "bucket": "工具修改器/lopi'snopu",
+      "subscriptions": 58082,
+      "lifetime_subscriptions": 64803,
+      "views": 89085,
+      "favorited": 781,
+      "file_size_mb": 0.43,
+      "updated_ts": 1691531457,
+      "updated": "2023-08-09",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 103.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 5
+    },
+    {
+      "id": "3657229534",
+      "title": "MMT Information",
+      "brief": "🎉修改原版左下角信息框的显示并增加详细内容，本Mod支持中文和英文 本Mod为More More Things扩展模组，也可单独使用 More More Things: https://steamcommunity.com/sharedfiles/filedetails/?id=3641910200 ❗❗❗注意： ·❗与HigherSidebar不兼容——Iron sheep 💾介绍： ·🩵当鼠标未放置在卡片上时，隐藏信息框 ·🩵自动调节信息栏高度 ·🩵给战斗卡添加具体属性显示 ·🩵给资源卡添加可采集资源显",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3657229534",
+      "category": "修复优化",
+      "bucket": "修复优化/mmtinforma",
+      "subscriptions": 4147,
+      "lifetime_subscriptions": 4767,
+      "views": 5170,
+      "favorited": 63,
+      "file_size_mb": 0.55,
+      "updated_ts": 1793544794,
+      "updated": "2026-11-01",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "incompatible"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 102.9,
+      "conflict_note": "作者声明存在不兼容：不兼容、incompatible",
+      "compatibility": "有声明冲突",
+      "rank": 6
+    },
+    {
+      "id": "3641910200",
+      "title": "More More Things",
+      "brief": "🎉为游戏增加一些内容 以及很多BUG 欢迎反馈 支持中文和英文，本Mod的前置模组都是扩展类型，可选非必要 ❗❗❗对原版修改多+本人菜鸡 会出现很多意外bug，建议随时备份存档 存档路径C:\\\\Users\\\\你的用户名\\\\AppData\\\\LocalLow\\\\sokpop\\\\Stacklands 💾游戏机制修改： 🩵添加村民等级系统，击败怪物获得经验升级，固定提升属性（攻击，防御，生命） 🩵主大陆开启食物腐败——✔️再也不用担心食物太多怎么办啦，通通烂掉 🩵村民死亡后装备不掉落，绑定尸体——✔️配合生命药水使用 🩵",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3641910200",
+      "category": "玩法机制",
+      "bucket": "玩法机制/moremoreth",
+      "subscriptions": 2888,
+      "lifetime_subscriptions": 3498,
+      "views": 11188,
+      "favorited": 174,
+      "file_size_mb": 22.93,
+      "updated_ts": 1793540432,
+      "updated": "2026-11-01",
+      "tags": [
+        "Cards",
+        "Gameplay",
+        "Quality of Life",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置",
+          "requires"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 102.0,
+      "conflict_note": "需要前置/搭配：前置、requires",
+      "compatibility": "需前置",
+      "rank": 7
+    },
+    {
+      "id": "2997317807",
+      "title": "Lopi's Better Info",
+      "brief": "Improves descriptions and provides more info Features: Shows combat stat information where possible For combat descriptions, adds estimated damage per second number (it accounts for special hits but not perfectly). Adds current wave lvl to stable portal's",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2997317807",
+      "category": "玩法机制",
+      "bucket": "玩法机制/lopi'sbett",
+      "subscriptions": 34785,
+      "lifetime_subscriptions": 37792,
+      "views": 61935,
+      "favorited": 478,
+      "file_size_mb": 0.02,
+      "updated_ts": 1697488947,
+      "updated": "2023-10-17",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 99.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 8
+    },
+    {
+      "id": "3778278988",
+      "title": "Stacklands Together — Multiplayer Co-op",
+      "brief": "Discord Click to join the Stacklands Together Discord Stacklands Together — Multiplayer Co-op Stacklands Together adds real-time shared-board multiplayer to Stacklands. Everyone plays in the same world, moves the same cards, manages the same villagers, and",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778278988",
+      "category": "玩法机制",
+      "bucket": "玩法机制/stacklands",
+      "subscriptions": 1973,
+      "lifetime_subscriptions": 2338,
+      "views": 9284,
+      "favorited": 101,
+      "file_size_mb": 10.42,
+      "updated_ts": 1792453024,
+      "updated": "2026-10-20",
+      "tags": [
+        "Development",
+        "Content",
+        "Quality of Life",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 98.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 9
+    },
+    {
+      "id": "3077904147",
+      "title": "BetterSaves",
+      "brief": "Generally improves saves interface and functionality. Features: - Instead of 5 there can be an infinite number of saves. (thx to cyber for the code) - Saves have previews. - Saves can be renamed. - Saves can be copied. Planned features: - Moving \\\"select sa",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3077904147",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bettersave",
+      "subscriptions": 4839,
+      "lifetime_subscriptions": 5729,
+      "views": 8158,
+      "favorited": 119,
+      "file_size_mb": 0.42,
+      "updated_ts": 1776080907,
+      "updated": "2026-04-13",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 98.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 10
+    },
+    {
+      "id": "3127117351",
+      "title": "Lopi's Foil Folder",
+      "brief": "Adds a way to keep track of Foils you've found. Functions the same way as Cardopedia but for foils. Are you a collector who likes it when shiny? Have you 100%ed the game and wanna continue grinding? Actually, maybe don't try to find all the foils. I don't",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3127117351",
+      "category": "玩法机制",
+      "bucket": "玩法机制/lopi'sfoil",
+      "subscriptions": 5962,
+      "lifetime_subscriptions": 7218,
+      "views": 18246,
+      "favorited": 154,
+      "file_size_mb": 0.55,
+      "updated_ts": 1768155402,
+      "updated": "2026-01-12",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 11
+    },
+    {
+      "id": "3800988498",
+      "title": "主意手册 · Idea Handbook",
+      "brief": "主意越来越多，想找的那一条却越来越难翻到？ 主意手册把左侧的“主意”页整理成带图标的合成目录。按分类浏览、输入名称搜索，或把材料交给桌面上的向导，直接查看它能参与哪些已发现配方。 看图找物品，按分类找配方 图标网格：用熟悉的卡牌图标浏览物品，点击后在下方查看材料与数量。 六大分类：资源、食物、装备、生产、建筑、特殊，配合名称搜索缩小查找范围。 继续追查材料：点击配方中的已知材料，查看它自己的配方；有多种已发现配方时，可用箭头切换。 手里有材料，想知道它能做什么？ 点击“查用途”选择材料，即可反查相关的已发现",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3800988498",
+      "category": "玩法机制",
+      "bucket": "玩法机制/主意手册ideaha",
+      "subscriptions": 2657,
+      "lifetime_subscriptions": 2946,
+      "views": 3752,
+      "favorited": 46,
+      "file_size_mb": 0.81,
+      "updated_ts": 1789318826,
+      "updated": "2026-09-14",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 12
+    },
+    {
+      "id": "3355058679",
+      "title": "Stacklands Plus",
+      "brief": "Stackland Plus 新卡牌：食物箱；木棍工坊、棚屋工坊、仓库工坊；水果沙拉作坊、奶昔作坊；一次性种植多颗植物的超级花园、超级农场、超级温室。 本Mod旨在以 提供新卡牌的方式 优化游戏中的重复操作，并尽量做到不改动游戏原本的逻辑。 新卡牌：食物箱 能存储食物的箱子 新卡牌：木桩 使用两根木棍并让一位村民来制造一个木桩，它可以用来栓住一只动物。在前期，我们不再对动物束手无策。 新卡牌：食物类作坊 制作水果沙拉、奶昔的作坊，它们不需要人就能进行生产 新卡牌：建筑类工坊 生产木棍、建造棚屋、仓库的工坊，",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3355058679",
+      "category": "修复优化",
+      "bucket": "修复优化/stacklands",
+      "subscriptions": 20378,
+      "lifetime_subscriptions": 22417,
+      "views": 47840,
+      "favorited": 437,
+      "file_size_mb": 0.56,
+      "updated_ts": 1732458077,
+      "updated": "2024-11-24",
+      "tags": [
+        "Cards"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 95.0,
+      "conflict_note": "需要前置/搭配：requires",
+      "compatibility": "需前置",
+      "rank": 13
+    },
+    {
+      "id": "3624332987",
+      "title": "Cardopedia Fix",
+      "brief": "本mod旨在修复部分mod因卡牌属性设置不当，而导致的卡牌百科条目错乱的问题 我发现，当我往游戏中添加新的生物类型的卡牌时，偶尔会导致卡牌列表错乱。也许是由于游戏版本更新的缘故，有一些创意工坊中涉及生物类型卡牌的mod也存在这样的bug 关于预览图 预览图p1是我在使用了创意工坊中的某一个mod时出现的状况 预览图p2则是在使用了本mod之后卡牌百科恢复了正常 我什么时候需要这个Mod 当你发现你的卡牌列表出现错乱，这可能是上述情况（卡牌属性设置不当或缺失）导致的，那么你可能需要这个mod 或者，如果你是模",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3624332987",
+      "category": "修复优化",
+      "bucket": "修复优化/cardopedia",
+      "subscriptions": 3635,
+      "lifetime_subscriptions": 4000,
+      "views": 11259,
+      "favorited": 83,
+      "file_size_mb": 0.28,
+      "updated_ts": 1768717298,
+      "updated": "2026-01-18",
+      "tags": [
+        "Quality of Life",
+        "Development"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 14
+    },
+    {
+      "id": "3648162056",
+      "title": "No Missing (Better Mod Localization)",
+      "brief": "替换“Missing”为默认语言，如果默认语言不存在则使用翻译文件中的第一种语言 即使对应的翻译文件缺失或出错，也将不再显示“Missing”，而是用以Id名代替（该功能可在此mod的配置中设置） 说明 在这之前，如果一个mod不支持你所使用的语言，那么该mod中的文本内容将不能正常显示（除非采用硬编码或其它方式，否则内容显示为“---Missing---”） 对于mod作者而言，为了彻底解决这个问题，可能要为许多语言进行适配，这无疑增加了开发负担降低了开发效率 默认语言 这里的默认语言并非游戏中的默认语言",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3648162056",
+      "category": "本地化",
+      "bucket": "本地化/nomissingb",
+      "subscriptions": 2833,
+      "lifetime_subscriptions": 3135,
+      "views": 7052,
+      "favorited": 68,
+      "file_size_mb": 0.19,
+      "updated_ts": 1768644682,
+      "updated": "2026-01-17",
+      "tags": [
+        "Language",
+        "Quality of Life",
+        "Development"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 91.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 15
+    },
+    {
+      "id": "3823342517",
+      "title": "更多事件 · More Events",
+      "brief": "村庄的下一次意外，会是什么？ 「更多事件」为《堆叠大陆》加入18组事件，以及97种新卡牌：60种实体卡、36张主意和1张谣言（含不同形态及变体，按独立卡牌种类统计）。在熟悉的日常经营里，遇见新的来客、做出不同选择，也等待某个故事的后续。 日常里，也藏着小插曲 浆果丛旁来了不速之客，矿坑里出现好心的灵魂，树干里藏着蠕动的虫群。种植时遇到的毛毛虫，是麻烦，还是新的机会？就连探索时拾到的一把钥匙，也可能带来新的选择。 https://images.steamusercontent.com/ugc/95707689",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823342517",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/更多事件moreev",
+      "subscriptions": 772,
+      "lifetime_subscriptions": 840,
+      "views": 1439,
+      "favorited": 24,
+      "file_size_mb": 8.13,
+      "updated_ts": 1797157601,
+      "updated": "2026-12-13",
+      "tags": [
+        "Cards",
+        "Quality of Life",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 16
+    },
+    {
+      "id": "3012068711",
+      "title": "Debug Cheats",
+      "brief": "Stacklands DebugCheats Mod Adds various (configurable) debug cheats to make testing stuff easier: Press F1 to open the card spawn menu (instead of K+O+F1 in vanilla) Press F2 to spawn 5 coins Press C while hovering over a card to duplicate it Press Shift+C",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3012068711",
+      "category": "修复优化",
+      "bucket": "修复优化/debugcheat",
+      "subscriptions": 12126,
+      "lifetime_subscriptions": 14950,
+      "views": 25221,
+      "favorited": 392,
+      "file_size_mb": 0.03,
+      "updated_ts": 1706473676,
+      "updated": "2024-01-29",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 90.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 17
+    },
+    {
+      "id": "3673949140",
+      "title": "TameMobs",
+      "brief": "Tame Mobs Turn nasty creatures into good little boys! Please report any bugs you find! GitHub repo: github.com/Denasul/TameMobs All crafting recipes, mechanics, and progression details are discoverable in-game through new Ideas and rumors. Transform hostil",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673949140",
+      "category": "音效音乐",
+      "bucket": "音效音乐/tamemobs",
+      "subscriptions": 977,
+      "lifetime_subscriptions": 1162,
+      "views": 5522,
+      "favorited": 58,
+      "file_size_mb": 6.19,
+      "updated_ts": 1785157709,
+      "updated": "2026-07-27",
+      "tags": [
+        "Cards",
+        "Gameplay",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 18
+    },
+    {
+      "id": "3100344684",
+      "title": "Lopi's Conflict Rows",
+      "brief": "厌倦了宽得令人作呕的冲突框？ 有了这个修改器，您就可以限制冲突框的宽度！任何溢出都将被放置在下一行。 默认情况下，宽度限制为 7，但可以在修改器的选项中进行配置。 eng: Tiered of having disgustingly wide conflict boxes? With this mod you can limit the wideness! Any overflow will be positioned in next row. By default the wideness limit i",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3100344684",
+      "category": "工具修改器",
+      "bucket": "工具修改器/lopi'sconf",
+      "subscriptions": 9780,
+      "lifetime_subscriptions": 10983,
+      "views": 18127,
+      "favorited": 246,
+      "file_size_mb": 0.03,
+      "updated_ts": 1732484189,
+      "updated": "2024-11-25",
+      "tags": [
+        "Gameplay",
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突",
+          "conflict"
+        ],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 88.5,
+      "conflict_note": "作者声明存在不兼容：冲突、conflict",
+      "compatibility": "有声明冲突",
+      "rank": 19
+    },
+    {
+      "id": "3816235859",
+      "title": "Recipe Guide",
+      "brief": "原版游戏中，鼠标移开后左下角信息栏会恢复为空白。信息栏中的制造原料也无法直接打开，玩家经常需要反复回到“主意”侧边栏搜索相关配方。 本mod允许玩家保留正在查看的配方，并允许玩家逐层查看已经发现的任何配方。 适配任意语言 用法： - 左键点击卡牌、主意、任务或条目，锁定当前信息。 - 信息锁定后，左下角信息栏会出现大头针图标。 - 玩家已解锁的可制造物品名称会变成可互动的下划线链接。 - 点击带下划线的物品名称，在右侧打开新的配方信息栏。 - 可以继续逐层点击原料，查看更深层的制造配方。 - 最多支持 10",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816235859",
+      "category": "美术立绘",
+      "bucket": "美术立绘/recipeguid",
+      "subscriptions": 605,
+      "lifetime_subscriptions": 754,
+      "views": 1198,
+      "favorited": 15,
+      "file_size_mb": 0.39,
+      "updated_ts": 1791889077,
+      "updated": "2026-10-13",
+      "tags": [
+        "Content",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 20
+    },
+    {
+      "id": "3812405549",
+      "title": "作弊面板 Cheat Panel",
+      "brief": "• 一键加钱：金币 / 贝壳 / 美元 各 +100，货币卡直接生成在棋盘中央 • 生成任意卡牌：卡牌库分为“主意卡牌”（全部 100+ 主意）与“卡牌”（生物、村民、装备、食物、资源、建筑等）两个子库 • 快速搜索：按卡牌名称或 ID 过滤（如 gold、berry、idea） • 可拖动：按住顶部标题条可随意移动位置 • 备用热键：Ctrl+F1 或 Ctrl+F2 开关面板 特别鸣谢：豆包 • One-click currency boost: +100 for Coins / Shells / Do",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3812405549",
+      "category": "工具修改器",
+      "bucket": "工具修改器/作弊面板cheatp",
+      "subscriptions": 437,
+      "lifetime_subscriptions": 479,
+      "views": 654,
+      "favorited": 11,
+      "file_size_mb": 0.48,
+      "updated_ts": 1791115791,
+      "updated": "2026-10-04",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 21
+    },
+    {
+      "id": "3491511642",
+      "title": "[Cards] Equipment Storage",
+      "brief": "Hello :) These cards will make it easy to store and restore equipment, keeping a cleaner board and reducing the need for a higher card cap. The Mannequin can hold a set of equipment that can be swapped with a villager, by dragging\\u0026dropping them on it. Cli",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3491511642",
+      "category": "美术立绘",
+      "bucket": "美术立绘/cardsequip",
+      "subscriptions": 1820,
+      "lifetime_subscriptions": 2253,
+      "views": 6949,
+      "favorited": 70,
+      "file_size_mb": 0.39,
+      "updated_ts": 1748785549,
+      "updated": "2025-06-01",
+      "tags": [
+        "Cards",
+        "Quality of Life",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 22
+    },
+    {
+      "id": "3177893190",
+      "title": "Lopi's Randomizer",
+      "brief": "Shaffles: - Card drops (boosterpack drops, enemy loot, location drops, tree drops, lumbar camp drops, etc) - Blueprints or Ideas or recepies or whatever you call them. You still need to combine same cards, but they'll make something different. It shuffles",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3177893190",
+      "category": "音效音乐",
+      "bucket": "音效音乐/lopi'srand",
+      "subscriptions": 1590,
+      "lifetime_subscriptions": 2425,
+      "views": 9323,
+      "favorited": 115,
+      "file_size_mb": 0.73,
+      "updated_ts": 1712361368,
+      "updated": "2024-04-06",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 23
+    },
+    {
+      "id": "3847827080",
+      "title": "Stacklands 实时修改器 | Card Spawner +1 / +5",
+      "brief": "主意列表每行右侧添加 +1 / +5 快捷生成按钮。F8 打开实时修改面板，支持卡牌搜索生成、免食物、冻结月亮、村民普通伤害免疫、生产加速与提高卡牌上限。所有辅助功能默认关闭。生成结果可能保存到存档，使用前建议备份。无需额外安装框架。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847827080",
+      "category": "工具修改器",
+      "bucket": "工具修改器/stacklands",
+      "subscriptions": 245,
+      "lifetime_subscriptions": 264,
+      "views": 361,
+      "favorited": 4,
+      "file_size_mb": 0.04,
+      "updated_ts": 1795935470,
+      "updated": "2026-11-29",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 74.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 24
+    },
+    {
+      "id": "3829543879",
+      "title": "Bocchi the Rock / 孤独摇滚",
+      "brief": "角色战斗力配上专武和防具有点超模，谨慎使用 角色 山田凉 —— 每天要吃一枚金币当饭。场上没有金币，她会饿死。干活只有普通村民的一半速度。 伊地知虹夏 —— 干活速度是别人的两倍。 后藤一里 —— 战斗时很脆弱，但穿上装备就是怪物。 喜多郁代 —— 乐队的太阳。 四人可以用「一个村民 + 5 枚金币」或「房子 + 上一位成员」两种方式轮流召唤 以及一些装备 Yamada Ryo eats one gold coin a day instead of food - starve her out of coin",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829543879",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/bocchither",
+      "subscriptions": 122,
+      "lifetime_subscriptions": 148,
+      "views": 378,
+      "favorited": 8,
+      "file_size_mb": 10.17,
+      "updated_ts": 1793286717,
+      "updated": "2026-10-29",
+      "tags": [
+        "Cards",
+        "Gameplay",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 74.8,
+      "conflict_note": "作者声明存在不兼容：冲突；需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 25
+    },
+    {
+      "id": "3305107898",
+      "title": "Card Cap Limit",
+      "brief": "I didn't see this was already available in the debug mod so I made my own. Feel free to use this if you wan't a mod separate from the debug one :). It does allow you to config the limit in the mod menu.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3305107898",
+      "category": "修复优化",
+      "bucket": "修复优化/cardcaplim",
+      "subscriptions": 1953,
+      "lifetime_subscriptions": 2328,
+      "views": 5028,
+      "favorited": 48,
+      "file_size_mb": 0.0,
+      "updated_ts": 1723116746,
+      "updated": "2024-08-08",
+      "tags": [
+        "Gameplay",
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 73.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 26
+    },
+    {
+      "id": "3857432339",
+      "title": "FlintMine",
+      "brief": "火石采矿场 Flint Mine 一个为 Stacklands 添加新建筑卡和主意卡的模组。 中文说明 新增建筑：火石采矿场 派矿工到建筑卡上即可采集火石 采集者：仅限矿工（普通村民无法工作） 每次产出：火石 ×1 采集时间：45 秒（矿工采集耗时减半，与铁矿/金矿一致） 可无限采集，不会耗尽 售价：5 金币 主意卡获取： 新建一局：打开初始卡包后自动获得主意卡 已有存档/中途加入模组：加入与铁矿相同的“高级建筑”主意包（Advanced Building Idea），可从卡包抽到 建造配方： 木板 ×3、",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857432339",
+      "category": "工具修改器",
+      "bucket": "工具修改器/flintmine",
+      "subscriptions": 72,
+      "lifetime_subscriptions": 74,
+      "views": 111,
+      "favorited": 1,
+      "file_size_mb": 0.15,
+      "updated_ts": 1797461829,
+      "updated": "2026-12-17",
+      "tags": [
+        "Cards",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 70.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 27
+    },
+    {
+      "id": "3372765021",
+      "title": "TheAlest's Finest Cuisine",
+      "brief": "This mod adds new recipes to cook food in the base game. Localized only in English, other languages have \\\"missing\\\" text artifacts. Mainland Recipes: Boiled Potato = Potato + Fire Source Mashed Potato = Potato + Milk + Fire Source Scallopini with Mushrooms",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3372765021",
+      "category": "美术立绘",
+      "bucket": "美术立绘/thealest's",
+      "subscriptions": 890,
+      "lifetime_subscriptions": 1083,
+      "views": 3942,
+      "favorited": 47,
+      "file_size_mb": 3.11,
+      "updated_ts": 1732712708,
+      "updated": "2024-11-27",
+      "tags": [
+        "Cards",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 28
+    },
+    {
+      "id": "3014727470",
+      "title": "Stack Tweaks",
+      "brief": "Stacklands Tweaks Some tweaks make Stacklands automation easier. Discontinued This may break your game due to lack of updates. If you have encountered any issue just unsubscribe it. Market boost Market card can be stacked up to 12 and gains selling speed b",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3014727470",
+      "category": "音效音乐",
+      "bucket": "音效音乐/stacktweak",
+      "subscriptions": 683,
+      "lifetime_subscriptions": 1012,
+      "views": 4732,
+      "favorited": 24,
+      "file_size_mb": 0.01,
+      "updated_ts": 1692194027,
+      "updated": "2023-08-16",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 29
+    },
+    {
+      "id": "3018516785",
+      "title": "Be Quiet!",
+      "brief": "Be Quiet! Silence that darn yippy dog! Also silences cats and optionally silences dust bins. Other cards can be added to the list by their card id. Settings Name Description Default Card List A comma delimited list of card ids to silence. For example, old_",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3018516785",
+      "category": "美术立绘",
+      "bucket": "美术立绘/bequiet",
+      "subscriptions": 545,
+      "lifetime_subscriptions": 727,
+      "views": 2333,
+      "favorited": 22,
+      "file_size_mb": 0.76,
+      "updated_ts": 1691880381,
+      "updated": "2023-08-13",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config",
+          "json"
+        ]
+      },
+      "score": 65.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 30
+    },
+    {
+      "id": "3858820233",
+      "title": "More Equipment",
+      "brief": "更多装备 版本 1.2.0 为 Stacklands 添加五套原创装备（烈焰、自然、冰霜、雷神、巫毒），每套三件；人形村民穿齐一套的三件装备后，会变成对应的职业形态。 🔥 烈焰三件套 穿齐后村民变为「烈焰剑客」：攻击无法被闪避；烈焰之刃的攻击视为火属性伤害。 烈焰之刃（武器·近战）：生命 +15、命中 +1、攻击 +2；10% 概率使自己陷入狂暴。命中时有 30% 概率使目标「燃烧」10 秒；已燃烧的目标再被命中会延长 10 秒。燃烧中的敌人受到烈焰之刃的伤害翻倍。 烈焰之眼（头部）：生命 +5、命中 +2",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858820233",
+      "category": "美术立绘",
+      "bucket": "美术立绘/moreequipm",
+      "subscriptions": 24,
+      "lifetime_subscriptions": 27,
+      "views": 41,
+      "favorited": 0,
+      "file_size_mb": 5.05,
+      "updated_ts": 1798023075,
+      "updated": "2026-12-23",
+      "tags": [
+        "Cards",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 31
+    },
+    {
+      "id": "3803636832",
+      "title": "Limit Boosters",
+      "brief": "Limit Boosters (CheapPackLimit) Tired of early-game booster pack spam making survival too easy? Limit Boosters rebalances the Stacklands economy by adding customizable purchase limits and dynamic price scaling to the cheapest booster packs on every board!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803636832",
+      "category": "音效音乐",
+      "bucket": "音效音乐/limitboost",
+      "subscriptions": 10,
+      "lifetime_subscriptions": 15,
+      "views": 137,
+      "favorited": 2,
+      "file_size_mb": 0.1,
+      "updated_ts": 1791424873,
+      "updated": "2026-10-08",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 56.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 32
+    },
+    {
+      "id": "2964515075",
+      "title": "PACKSPLOSION!!!",
+      "brief": "Open your packs with 1 click! PACKSPLOSION!!!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2964515075",
+      "category": "玩法机制",
+      "bucket": "玩法机制/packsplosi",
+      "subscriptions": 81828,
+      "lifetime_subscriptions": 86773,
+      "views": 142186,
+      "favorited": 806,
+      "file_size_mb": 0.2,
+      "updated_ts": 1690285649,
+      "updated": "2023-07-25",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 33
+    },
+    {
+      "id": "3812172273",
+      "title": "MMT Core",
+      "brief": "前置库 单独使用仅以下功能： F2打开性能面板 卡片缺失翻译--Missing--则载入英语翻译 MMT系列改键功能 G键一键收纳场上硬币到空的硬币箱",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3812172273",
+      "category": "本地化",
+      "bucket": "本地化/mmtcore",
+      "subscriptions": 1747,
+      "lifetime_subscriptions": 1919,
+      "views": 712,
+      "favorited": 17,
+      "file_size_mb": 1.36,
+      "updated_ts": 1797606244,
+      "updated": "2026-12-18",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 88.0,
+      "reason": "本地化 配额已满",
+      "conflict_note": "需要前置/搭配：前置",
+      "compatibility": "需前置",
+      "rank": 34
+    },
+    {
+      "id": "3223355478",
+      "title": "Bee And Honey",
+      "brief": "꿀과 양봉 나무를 통해 벌집을 얻을 수 있습니다! 벌집에서 얻을 꿀벌들과 함께 꿀을 모아보세요 꿀을 사용한 다양한 음식을 만들 수 있습니다 ------------------------------------------------------------- *번역 시 Missing이 뜰 경우, 게임 자체 버그입니다. If Missing appears during translation, it is a bug in the game itself. 추가된 목록 Adde",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3223355478",
+      "category": "修复优化",
+      "bucket": "修复优化/beeandhone",
+      "subscriptions": 772,
+      "lifetime_subscriptions": 1305,
+      "views": 8960,
+      "favorited": 37,
+      "file_size_mb": 3.8,
+      "updated_ts": 1713619929,
+      "updated": "2024-04-20",
+      "tags": [
+        "Cards",
+        "Gameplay",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.3,
+      "reason": "修复优化 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 35
+    },
+    {
+      "id": "3812100487",
+      "title": "MMT Custom Start",
+      "brief": "功能 自定义每次开局卡包能开出的卡片 带GUI 简易的存档统计数据 使用方法 主菜单→模组→MMT Custom Start→打开自定义开局配置 或者 按F6 游戏内按B即可打开存档统计 改键在MMT Core内设置 功能 可保存读取模版 分享载入卡组码 支持模组卡片 其他 支持中文和英文 存档统计左下角三叶草：开局金色，游戏暂停后为银色，重进游戏后为铜色，开启调试菜单后三叶草消失 AI制成",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3812100487",
+      "category": "工具修改器",
+      "bucket": "工具修改器/mmtcustoms",
+      "subscriptions": 54,
+      "lifetime_subscriptions": 65,
+      "views": 156,
+      "favorited": 1,
+      "file_size_mb": 0.55,
+      "updated_ts": 1790986732,
+      "updated": "2026-10-03",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config",
+          "存档"
+        ]
+      },
+      "score": 64.7,
+      "reason": "工具修改器 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 36
+    },
+    {
+      "id": "3823294066",
+      "title": "灵动卡牌",
+      "brief": "厌倦了死气沉沉的村庄？ 灵动视效为《堆叠大陆》增添细腻的交互反馈，让熟悉的卡牌桌多一点生机。 指尖按压 现在卡牌会根据鼠标位置自然倾斜，和steam集换式卡牌类似。 https://images.steamusercontent.com/ugc/11919815170665669842/2138CF0794988CA0B7D2192E24949DFA695AA31C/ 卡堆联动 被按压的卡牌会带动相邻卡牌，动作逐层传递，让整叠卡牌产生连贯的反馈。 https://images.steamuserconten",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823294066",
+      "category": "玩法机制",
+      "bucket": "玩法机制/灵动卡牌",
+      "subscriptions": 1334,
+      "lifetime_subscriptions": 1428,
+      "views": 2486,
+      "favorited": 20,
+      "file_size_mb": 0.31,
+      "updated_ts": 1797156607,
+      "updated": "2026-12-13",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 95.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 37
+    },
+    {
+      "id": "3018266162",
+      "title": "Lopi's Higher Stacks",
+      "brief": "将堆叠限制从 30 张牌改为 2147483647 张牌。 别忘了评分 eng: Changes stack limit from 30 cards to 2147483647 cards. Don't forget to rate!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3018266162",
+      "category": "玩法机制",
+      "bucket": "玩法机制/lopi'shigh",
+      "subscriptions": 41731,
+      "lifetime_subscriptions": 44571,
+      "views": 60230,
+      "favorited": 609,
+      "file_size_mb": 0.01,
+      "updated_ts": 1698409381,
+      "updated": "2023-10-27",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.6,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 38
+    },
+    {
+      "id": "2995639602",
+      "title": "Show Idle Villager",
+      "brief": "Stacklands Idle Villager Adds a red border around idle food producers or villagers. Settings The mod options includes settings to enable or disable the highlighting of the following idle cards: Villagers Farms and Gardens Fishing Spots Fishing Traps Greenh",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2995639602",
+      "category": "玩法机制",
+      "bucket": "玩法机制/showidlevi",
+      "subscriptions": 19397,
+      "lifetime_subscriptions": 21132,
+      "views": 36364,
+      "favorited": 278,
+      "file_size_mb": 0.06,
+      "updated_ts": 1730300683,
+      "updated": "2024-10-30",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 39
+    },
+    {
+      "id": "3633302993",
+      "title": "Order & Structure Plus",
+      "brief": "MOD功能： 修正了「分类岔路口」的卡片分类，现在「分类岔路口」会被归类到\\\"秩序与结构\\\"分类中 调整了「资源箱」和「炖锅」的堆叠逻辑，达到容量上限时，无法再向其上方堆叠卡牌 新增 「十字路口」变体、「分类岔路口」变体、2 种「起重机」变体 调整了动物笼的接口数量，调整后与原版的动物围栏保持一致 饲养栏逻辑调整，提供更简单的自动化繁殖途径（默认不启用） 新增「工作台」卡牌，提供更简单的自动化收获、合成途径（默认不启用） 堆叠逻辑调整（「资源箱」 \\u0026 「炖锅」） 当其内部已达到容量上限时，无法再向其上方堆",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3633302993",
+      "category": "玩法机制",
+      "bucket": "玩法机制/order&stru",
+      "subscriptions": 965,
+      "lifetime_subscriptions": 1156,
+      "views": 5536,
+      "favorited": 48,
+      "file_size_mb": 1.33,
+      "updated_ts": 1794149138,
+      "updated": "2026-11-08",
+      "tags": [
+        "Cards",
+        "Gameplay",
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.8,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 40
+    },
+    {
+      "id": "3012078700",
+      "title": "Better Mouse Controls",
+      "brief": "Stacklands BetterMouseControls Mod This adds two convenience features: Double click on any card to combine it with all nearby cards of the same type (any villager for villagers, any equipment for equipment, otherwise has to be exactly the same card). Never",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3012078700",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bettermous",
+      "subscriptions": 17623,
+      "lifetime_subscriptions": 19512,
+      "views": 32121,
+      "favorited": 340,
+      "file_size_mb": 0.02,
+      "updated_ts": 1730294899,
+      "updated": "2024-10-30",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 41
+    },
+    {
+      "id": "3013114897",
+      "title": "Extra Search Mod",
+      "brief": "Stacklands Extra Search Mod Lets you right click on a Card and search for all Ideas that use the Card as component. Right Click on a Card to add the Cardname into the search textfield. (The Grab Button on Controller) Press the button under the searchfield",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3013114897",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extrasearc",
+      "subscriptions": 18220,
+      "lifetime_subscriptions": 20611,
+      "views": 29378,
+      "favorited": 338,
+      "file_size_mb": 0.01,
+      "updated_ts": 1730551889,
+      "updated": "2024-11-02",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 42
+    },
+    {
+      "id": "3128315819",
+      "title": "Stack To Bottom",
+      "brief": "Stack cards to the bottom of another stack when they cannot be stacked on top. This is mainly useful to add cards to stacks that are being worked on by a Villager, e.g. Apple Trees or Berry Bushes. For example, dropping a Berry Bush on a stack of Berry Bus",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3128315819",
+      "category": "玩法机制",
+      "bucket": "玩法机制/stacktobot",
+      "subscriptions": 16548,
+      "lifetime_subscriptions": 18109,
+      "views": 31790,
+      "favorited": 324,
+      "file_size_mb": 0.16,
+      "updated_ts": 1731093551,
+      "updated": "2024-11-09",
+      "tags": [
+        "Gameplay",
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 43
+    },
+    {
+      "id": "3490667655",
+      "title": "圣杯战争seihaisensou",
+      "brief": "支持中文和英文 新增了圣晶石，英灵，圣遗物，以及一些强大的敌人等等内容 所有内容均可由新增卡包“圣杯战争”中探索获得 MOD源代码可见https://github.com/passionfruit2003/Stacklands-Seihaisensou —————————————————————————————————————— Support Chinese and English Added Saint Quartz, Servant, Holy Relics, and some powerful en",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490667655",
+      "category": "玩法机制",
+      "bucket": "玩法机制/圣杯战争seihai",
+      "subscriptions": 7584,
+      "lifetime_subscriptions": 8453,
+      "views": 20687,
+      "favorited": 238,
+      "file_size_mb": 29.23,
+      "updated_ts": 1748675648,
+      "updated": "2025-05-31",
+      "tags": [
+        "Cards",
+        "Gameplay",
+        "Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 44
+    },
+    {
+      "id": "2998472012",
+      "title": "Card Zones",
+      "brief": "About Adds the ability to create card zones to help organizing your board without increasing the size of the deck. Links Github Discord: margmas",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2998472012",
+      "category": "玩法机制",
+      "bucket": "玩法机制/cardzones",
+      "subscriptions": 23332,
+      "lifetime_subscriptions": 27468,
+      "views": 52506,
+      "favorited": 395,
+      "file_size_mb": 0.03,
+      "updated_ts": 1730525254,
+      "updated": "2024-11-02",
+      "tags": [
+        "Cards",
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.6,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 45
+    },
+    {
+      "id": "2995428012",
+      "title": "HigherSidebar",
+      "brief": "Increases the height of the info text box. Source: https://github.com/MSchmoecker/StacklandsHigherUI",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2995428012",
+      "category": "玩法机制",
+      "bucket": "玩法机制/higherside",
+      "subscriptions": 32710,
+      "lifetime_subscriptions": 35845,
+      "views": 36818,
+      "favorited": 374,
+      "file_size_mb": 0.03,
+      "updated_ts": 1688666801,
+      "updated": "2023-07-07",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.5,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 46
+    },
+    {
+      "id": "3780343990",
+      "title": "Multi Select & Drag",
+      "brief": "Stacklands only ever lets you drag one stack at a time, which makes reorganising a crowded board slow. This mod adds a box selection, so you can grab a whole cluster and move it in one go. Controls Ctrl + drag on empty space — draw a selection box Ctrl + S",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780343990",
+      "category": "玩法机制",
+      "bucket": "玩法机制/multiselec",
+      "subscriptions": 1275,
+      "lifetime_subscriptions": 1403,
+      "views": 2476,
+      "favorited": 34,
+      "file_size_mb": 0.03,
+      "updated_ts": 1786268940,
+      "updated": "2026-08-09",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.0,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "作者声明存在不兼容：conflict",
+      "compatibility": "有声明冲突",
+      "rank": 47
+    },
+    {
+      "id": "3357903613",
+      "title": "Faster End Of Months (Continued)",
+      "brief": "NOTICE This mod is a fork of the original mod 'Faster End Of Months' made by 1vader. Check out some of the other great mods he's made. Link: Steam Workshop Item If the original mod gets updated faster than this one, this one will be abandoned. Compatible w",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3357903613",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fasterendo",
+      "subscriptions": 2422,
+      "lifetime_subscriptions": 2810,
+      "views": 5435,
+      "favorited": 70,
+      "file_size_mb": 0.05,
+      "updated_ts": 1770454325,
+      "updated": "2026-02-07",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 90.6,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 48
+    },
+    {
+      "id": "3735002177",
+      "title": "Dark Mode",
+      "brief": "Introducing \\\"Dark mode\\\" to reduce eye-strain when playing in a dark room. You can edit the darkening effect in mod settings. Note: Some elements that don't rely on internal coloring system might appear a little off. Let me know in the comments if you notic",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3735002177",
+      "category": "玩法机制",
+      "bucket": "玩法机制/darkmode",
+      "subscriptions": 1415,
+      "lifetime_subscriptions": 1788,
+      "views": 3951,
+      "favorited": 36,
+      "file_size_mb": 0.86,
+      "updated_ts": 1780674595,
+      "updated": "2026-06-05",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 49
+    },
+    {
+      "id": "3375733227",
+      "title": "Farm Auto Replant",
+      "brief": "让花园和农场保持他们的庄稼（如温室）。它只会扔掉多余的作物。 此外： - 像苹果这样的作物结出苹果，而不是苹果树 - 闪牌保持闪卡 - 如果食物价值为 1，则制作 3 张牌 - 棍棒产生棍棒和树木",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3375733227",
+      "category": "玩法机制",
+      "bucket": "玩法机制/farmautore",
+      "subscriptions": 22428,
+      "lifetime_subscriptions": 23948,
+      "views": 37067,
+      "favorited": 326,
+      "file_size_mb": 0.33,
+      "updated_ts": 1738006373,
+      "updated": "2025-01-28",
+      "tags": [
+        "Quality of Life"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 50
+    }
+  ]
+}

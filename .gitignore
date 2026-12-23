@@ -1,0 +1,15 @@
+# 运行时缓存与调试抓包（体积大、可重建）
+output/_cache_*.json
+output/_probe_*.html
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 日志
+*.log
+
+# 系统
+Thumbs.db
+desktop.ini

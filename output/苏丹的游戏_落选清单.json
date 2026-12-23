@@ -1,0 +1,5477 @@
+{
+  "game": {
+    "name": "苏丹的游戏",
+    "appid": 3117820
+  },
+  "generated_at": "2026-12-24 02:25:16",
+  "count": 200,
+  "mods": [
+    {
+      "id": "3489112041",
+      "title": "我全都要”系列MOD整合版",
+      "brief": "具体攻略详见MOD文档（即C:\\\\Program Files (x86)\\\\Steam\\\\steamapps\\\\workshop\\\\content\\\\3117820\\\\3489112041），本系列所有MOD也可以单独安装，详见作者的其他作品，以下是简要版效果一览： 一、阿图娜尔升阶相关优化 1.效果： ①阿图娜尔升阶任务不限时 ②阿图娜尔升金要求放宽：只需要合计7点魅力的金装备 二、黑街赛狗三局两胜 1.效果：在“黑街赛狗事件中”，如押月牙获胜，则结果以三局两胜制决定，即仅需要检定通过2次即可 三、回收商人 1.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489112041",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 34737,
+      "lifetime_subscriptions": 42481,
+      "views": 101415,
+      "favorited": 1168,
+      "file_size_mb": 4.79,
+      "updated_ts": 1778058806,
+      "updated": "2026-05-06",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Equipment",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 116.6,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3489100541",
+      "title": "奈费勒剧情拓展 整合包",
+      "brief": "打包获取本人的奈费勒剧情拓展系列mod，含图奈图倾向内容请注意。 【Mod冲突问题】 ①整合包内包含的多余之事mod及谋反之约mod似乎与【小v】奈费勒的幽会之地mod以及秘誓之约mod不兼容，这两位老师的mod会导致奈费勒一直被占用而无法正常开启我的mod事件，在使用该整合包时最好也不要打其他会导致奈老师被长期占用的mod。 ②整合包内包含的多余之事mod跟所有会给奈费勒添加“幽秘的爱意”属性的mod不兼容，不会弹冲突提示但会导致这个mod的事件错误触发，这个兼容无法解决因为数值有意义。 ③整合包内包含的",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489100541",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 15047,
+      "lifetime_subscriptions": 16985,
+      "views": 31242,
+      "favorited": 1000,
+      "file_size_mb": 6.74,
+      "updated_ts": 1793472399,
+      "updated": "2026-11-01",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 114.5,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3489047528",
+      "title": "阿飘的mod整合",
+      "brief": "首先声明，本mod为all主向，请自行避雷。 其次，本mod含有明显sex内容，请自行避雷。 如果没问题的话，以下： 随着苏丹的游戏迎来正式版，我终于要开始认真写mod介绍了！ 原版修改： 本mod对原版大量仪式进行了修改，并新增了不同差分； 修改了超过200+的原版仪式； 修改了10万字+的原版文本； 包括诸如“纠纷的酒馆”、“夜间工作”、“苏丹的戏弄”、“消解疯狂”等，详见mod攻略文档。 原版修改将会在后续更新中不断增加。 众筹部分（部分修改）： 在保留原版文本的情况下，增加了mod差分； 暂定通过判",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489047528",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 21150,
+      "lifetime_subscriptions": 24833,
+      "views": 62352,
+      "favorited": 1565,
+      "file_size_mb": 3.07,
+      "updated_ts": 1777807616,
+      "updated": "2026-05-03",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creations",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 112.0,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3489248868",
+      "title": "【实用】鸽子的命运商店合集",
+      "brief": "以下内容均在命运商店中有开关，可以自行控制： 1.【解放双手】每回合自动寻思金币和情报 2.【解放双手+】每回合自动寻思金币和情报，但金币事件只出现酒馆拳斗、狩猎游戏、黑吃黑 3.无痛获得9999金骰子 4.无痛增加999次换卡机会 5.无痛获得9999命运点 6.无痛获得9999金币 7.【管不住的手+】允许跳过赃物商人仪式；允许指定购买物品类别；不需要派人去黑街拿。 8.【管不住的手++】购买物品只会包含金、银、和能做饭的书 9.【量子速读】开启后增加卡片“读书日海报”，可一键切换是否持续自动俺寻思读书",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489248868",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 62734,
+      "lifetime_subscriptions": 68994,
+      "views": 106745,
+      "favorited": 1379,
+      "file_size_mb": 1.89,
+      "updated_ts": 1753806738,
+      "updated": "2025-07-30",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 111.1,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3496535011",
+      "title": "2元店·合集 - 2-Yuan Store",
+      "brief": "全场两元，童叟无欺。 目前2元店有：店长、金金卡、减法大师、自选店、避难所、装备商入、受难所、仓库、存储箱、私房菜。 适合： 不想鼓捣命运商店重新开档的、不想退出重进修改存档配置的、不方便开修改器的、已经进行游戏只想局内优化体验的玩家。 适配任何版本（包括最新版），全是新增文件，与所有游戏源文件不冲突。 【店长】 回合开始在地图右下角出现，可选择开启或关闭以下店铺 【金金卡】 金币+99，金骰子+19，换卡次数+99，回退次数+19 权势+2/+5，善名+2/+5，恶名+2/+5，侠名+2/+5，灵视+2/",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496535011",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 12525,
+      "lifetime_subscriptions": 13974,
+      "views": 22412,
+      "favorited": 407,
+      "file_size_mb": 4.49,
+      "updated_ts": 1786538246,
+      "updated": "2026-08-12",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "requires"
+        ],
+        "resource": [
+          "i18n",
+          "存档"
+        ]
+      },
+      "score": 110.1,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3754674410",
+      "title": "【all图】人善被人妻+常识修改整合MOD",
+      "brief": "我去终于可以了......朱波为了发MOD专门注册个小号......终于可以了好感动 因为是很久之前做的中间空了好久，可能有些地方需要改进，等我......（如果有人等的话） MOD如其名......内容很恶俗，含双星等。 人善被人妻具体内容： 1.善名大于等于10触发“特色按摩师”弹窗事件。 2.善名大于等于12触发“募捐箱丢失”弹窗事件，心善图图献身自己装金币! 3.善名大于等于14触发“抹布丢了”弹窗事件，于是图图只能被迫奉献...... 4.善名大于等于16触发“（花图）帮兄弟治病”弹窗事件，兄弟有",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3754674410",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 9422,
+      "lifetime_subscriptions": 10707,
+      "views": 27359,
+      "favorited": 545,
+      "file_size_mb": 0.28,
+      "updated_ts": 1782785279,
+      "updated": "2026-06-30",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 107.1,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3506162904",
+      "title": "Pen的大书架",
+      "brief": "↑如果喜欢本mod请帮我点点大拇指，这将鼓励我创作更多mod 前面忘了，中间忘了，总之穷举法赢了。 这就是这个mod没放在人定胜天 里的原因 包含内容 增加一个新仪式 触发条件： 进行“书店营业”或“淘书之后” 效果： 花费1金币或借书证，可以在5本书中指定获得1本书 兼容性说明： 与修改书店掉落的mod不兼容 可中途加载、移除 未经允许，本mod禁止以任何形式被搬运、整合！ 如果评论时显示该地区不支持，可能是uu加速器对社区加速功能有所阉割，建议更换steam302或者steam++等功能完整的免费ste",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506162904",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 25282,
+      "lifetime_subscriptions": 28302,
+      "views": 49031,
+      "favorited": 483,
+      "file_size_mb": 0.17,
+      "updated_ts": 1756204488,
+      "updated": "2025-08-26",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 104.6,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3752039668",
+      "title": "【实用】鸽子的命运商店合集",
+      "brief": "以下内容均在命运商店中有开关，可以自行控制： 1.【解放双手】每回合自动寻思金币和情报 2.【解放双手+】每回合自动寻思金币和情报，但金币事件只出现酒馆拳斗、狩猎游戏、黑吃黑 3.无痛获得9999金骰子 4.无痛增加999次换卡机会 5.无痛获得9999命运点 6.无痛获得9999金币 7.【管不住的手+】允许跳过赃物商人仪式；允许指定购买物品类别；不需要派人去黑街拿。 8.【管不住的手++】购买物品只会包含金、银、和能做饭的书 9.【量子速读】开启后增加卡片“读书日海报”，可一键切换是否持续自动俺寻思读书",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3752039668",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 5841,
+      "lifetime_subscriptions": 6610,
+      "views": 13266,
+      "favorited": 145,
+      "file_size_mb": 1.89,
+      "updated_ts": 1782476830,
+      "updated": "2026-06-26",
+      "tags": [
+        "Utilities",
+        "Numerical Tuning",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 102.6,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3785160376",
+      "title": "四合一整合（我全都要+未来视+人善被人妻+色鬼阿尔图）",
+      "brief": "整合以下4个创意工坊MOD的全部功能： 1.「我全都要」系列MOD整合版：阿图娜尔升阶/赛狗/回收商人/迫牌术/闻鸡起舞/常驻仪式等数十项改动 2.未来视：对事件和仪式做补充说明、奖励、使用条件提示 3.【all主】人善被人妻+常识修改整合MOD：善名触发弹窗系列、文本增改、自制仪式 4.色鬼阿尔图（5.0）：新增雄风/媚名等属性、特殊道具、发情状态、大梦一场仪式、20+成就 以当前游戏原版为基底手工合并，保留各方全部增量，兼容当前版本。 由于AI coding plan到时间了，先把这个MOD上传上去，有",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3785160376",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 2873,
+      "lifetime_subscriptions": 3373,
+      "views": 6929,
+      "favorited": 121,
+      "file_size_mb": 15.61,
+      "updated_ts": 1792224490,
+      "updated": "2026-10-17",
+      "tags": [
+        "Utilities",
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Equipment",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 100.4,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3696166793",
+      "title": "一键跳过5.0",
+      "brief": "让所有仪式都可以像治理家业上朝一样跳过！（已同步26.8.8版本更新） 兼容性预警： 兼容性极差，理论上只有完全不修改游戏原有的rite文件的mod可以兼容。 开局全都要、可选哈桑写诗、单纯在命运商店扩展、修改仪式触发条件/频率、修改俺寻思、完全为增添文件的mod都是可以兼容的。 暂时不会去做和未来视的整合（因为我没有这个需求，而且目前的未来视提示内容有的已经过时了），想要的自己做，用任何方式整合都可以（毕竟一键跳过只是把所有的auto_result数值从0改成1而已很简单），但禁止把一键跳过mod原封不动",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3696166793",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 3082,
+      "lifetime_subscriptions": 3836,
+      "views": 11104,
+      "favorited": 82,
+      "file_size_mb": 13.69,
+      "updated_ts": 1786160379,
+      "updated": "2026-08-08",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 99.4,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3830635480",
+      "title": "色鬼阿尔图",
+      "brief": "骗色鬼参军？不存在的。色鬼就是色鬼啊！ 当前版本为5.0。 攻略文档请看游戏开头的事件弹窗（小红书也有图片版）。 ooc警告！能屈能伸可0可1警告！小众性癖警告！代码苦手警告！ N网（尾号79，暂停更新）、创意工坊（mod名称为“色鬼阿尔图”）、小红书（ID为5317949859）留言我都会看的。 当前mod包含的内容： 1. 新增雄风、媚名、瘙痒、硬挺等属性（其他涉及剧透） 2. 新增十余种特殊道具，均可在色鬼老家购买，具体效果可以参看游戏内的说明 3. 修改治理家业、书店及浴场内容（主角前往会触发特殊剧",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830635480",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/色鬼阿尔图",
+      "subscriptions": 1543,
+      "lifetime_subscriptions": 1942,
+      "views": 6383,
+      "favorited": 80,
+      "file_size_mb": 7.77,
+      "updated_ts": 1793426638,
+      "updated": "2026-10-31",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Equipment",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3498108849",
+      "title": "热娜珠宝设计自选饰品 - Jenna's Jewelry Design Optional Accessory",
+      "brief": "可自选热娜的珠宝设计结果，你仍需达到检定要求才可以制作相应或更低品级的饰品。 2026.01.05a 更新内容： · 修复了无法制作岩石品级饰品的BUG · 新增了降级自选功能，现在可以选择低于检定结果品级的饰品 本Mod和未来视兼容",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498108849",
+      "category": "修复优化",
+      "bucket": "修复优化/热娜珠宝设计自选饰品",
+      "subscriptions": 8206,
+      "lifetime_subscriptions": 9863,
+      "views": 13619,
+      "favorited": 213,
+      "file_size_mb": 0.8,
+      "updated_ts": 1768526486,
+      "updated": "2026-01-16",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.0,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489040615",
+      "title": "奈费勒剧情拓展 谋反之约",
+      "brief": "解决明明密会时说好了可以再在宅邸见奈老师实际却见不到的问题，现在只要密会后的奈老师有空，你就可以随时独自或者带着奇奇怪怪的东西或人跑去骚扰他了。 【Mod冲突问题】 本mod似乎与【小v】奈费勒的幽会之地mod以及秘誓之约mod不兼容，这两位老师的mod会导致奈费勒一直被占用而无法正常开启我的mod事件，在使用本mod时最好也不要打其他会导致奈老师被长期占用的mod。 Bug反馈及剧情讨论请加Q群：376102929，steam上的评论可能看不及时，群内也会发送mod更新通知。 目前可以带去骚扰奈老师的东西",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489040615",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/奈费勒剧情拓展谋反之",
+      "subscriptions": 2580,
+      "lifetime_subscriptions": 3678,
+      "views": 7971,
+      "favorited": 164,
+      "file_size_mb": 5.03,
+      "updated_ts": 1775718036,
+      "updated": "2026-04-09",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.7,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489891529",
+      "title": "法尔达克剧情拓展",
+      "brief": "我们修复了法尔达克纵欲事件还不够色的问题， 又修复了法尔达克不能被收作奴隶的问题。 v1.1.2更新：对法尔达克使用征服卡吧！ v1.1.3更新：可以对法尔达克使用驯服马鞍了，顺便已兼容游戏新版本 （本Mod于2025年6月18日停止更新，不再兼容新版本，订阅时请谨慎） ———————————————————— Mod内容概览： 改动部分文案【苏丹的捉弄】； 改动部分文案【同一场风暴】； 新增1个在鬼屋纵欲质子的剧情【阴森的宅邸】； 新增2个处刑质子的剧情……假如他足够信任你的话【阶梯】； 新增50+法尔达",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489891529",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/法尔达克剧情拓展",
+      "subscriptions": 8562,
+      "lifetime_subscriptions": 10013,
+      "views": 17679,
+      "favorited": 503,
+      "file_size_mb": 3.09,
+      "updated_ts": 1751051855,
+      "updated": "2025-06-28",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Appearance",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3495351067",
+      "title": "撬棍",
+      "brief": "添加了一根撬棍，用途是把地图上不小心开错了的任务点撬起来，也可以撬起一些自动冒出来的讨人厌的东西。 前置条件 开局自动获得。 使用方法 俺寻思撬棍，弹出事件，选择你需要的选项即可撬起对应的任务点。 可选撬起的任务点 （即使不存在任务点也可选择，无事发生） 1.哈桑写诗； 2.热娜珠宝设计； 3.绣娘化妆； 4.艾迪勒调查罪证；（如果没有调查罪证不要选这一项，选了之后三回合之后会生成调查罪证，即使已经收服了艾迪勒也会生成（翻 脸 不 认 人）） 5.不谐之音（梅姬自己锁不满，非消除不满事件）。 默认会撬起的任",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3495351067",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/撬棍",
+      "subscriptions": 2275,
+      "lifetime_subscriptions": 2812,
+      "views": 5898,
+      "favorited": 129,
+      "file_size_mb": 0.9,
+      "updated_ts": 1779196246,
+      "updated": "2026-05-19",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 93.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3498067432",
+      "title": "书籍食物星象理性可堆叠",
+      "brief": "关于书籍堆叠问题的通知：12.17日“急急国王（大量事件0回合完成）”mod及其可重复化妆版为书籍可堆叠做了全部适配，使用“急急国王”时阅读堆叠书籍，读完之后只会清除一本，如果有需求我后续可以出一个不改变回合数仅对堆叠书籍作出适配的mod 12.21更新：修复了雨之子的封面问题 11.29更新：给哈桑的诗歌补上了tag 6.15更新：荒唐情诗、毒蛇毒液、疗伤草药、迷药可堆叠；删掉了没有做出更改的部分，现在应该能跟大部分Mod兼容了（谁懂我翻完card全代码的绝望感） 星象、理性、食物、宅邸、大部分书籍和诗歌",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498067432",
+      "category": "修复优化",
+      "bucket": "修复优化/书籍食物星象理性可堆",
+      "subscriptions": 4252,
+      "lifetime_subscriptions": 5668,
+      "views": 7794,
+      "favorited": 134,
+      "file_size_mb": 0.4,
+      "updated_ts": 1766322274,
+      "updated": "2025-12-21",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.4,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489997026",
+      "title": "大方的援助",
+      "brief": "神秘人的援助事件改成3-5天触发一次（本来是10-20天）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489997026",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/大方的援助",
+      "subscriptions": 28663,
+      "lifetime_subscriptions": 32716,
+      "views": 43296,
+      "favorited": 529,
+      "file_size_mb": 0.01,
+      "updated_ts": 1748573139,
+      "updated": "2025-05-30",
+      "tags": [
+        "Numerical Tuning",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.2,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3510501842",
+      "title": "2元店·装备商入",
+      "brief": "装备商入 2元店系列mod。 高仿装备商人，商人所有装备和异国商人的部落遗物（含驯服马衔和魂印杵）可自选购买。 场上有原版装备商人时出现。 适配任何版本（包括最新版），全是新增文件，与所有游戏源文件不冲突。 兼容性 都是新增文件，没有修改游戏原有文件，应该兼容大部分mod（除非文件编号撞了）。 兼容【未来视】【未来视PLUS】 （如果觉得售价高金币不够用，请订阅【2元店·合集（优化局内体验）】开启【金金卡】。这个独立mod暂时不考虑调整售价，一切对标原版装备商人。） —— 最新更新·2025/11/14 —",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3510501842",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 3942,
+      "lifetime_subscriptions": 5215,
+      "views": 7555,
+      "favorited": 87,
+      "file_size_mb": 0.2,
+      "updated_ts": 1766391344,
+      "updated": "2025-12-22",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.8,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3490117501",
+      "title": "兰台的游戏（整合）",
+      "brief": "墨痕斋魂兮归来！ 不定时更新中 命运商店现在只有可爱的小獾了（剩下的需要进行寻踪） 目前进度：王安石、苏轼、杜甫、李白、沈括、刘禹锡、柳宗元、韩愈、柳永、岑参、晏殊、欧阳修、白居易、元稹 更新梦溪商店，广厦，蓝桥春雪/寻踪（为了更真实这边添加了开场四选一，或许日后会把剧情也做上）（bug有点多但是找回走丢老魂的几率改成20%了（？） 正在和代码死磕 好消息：可以纵欲了！！！！ 有问题可以直接留言（但是我没法回复），我看到会努力修（某些bug不是没修，是不会（挠头中）或者去LOFTER：无良店长 锦囊和小鱼干",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490117501",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 3061,
+      "lifetime_subscriptions": 3917,
+      "views": 7172,
+      "favorited": 283,
+      "file_size_mb": 9.63,
+      "updated_ts": 1769738664,
+      "updated": "2026-01-30",
+      "tags": [
+        "CHARACTERS",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.3,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3529409571",
+      "title": "栀子的诱惑",
+      "brief": "图法尔向浪漫剧情拓展Mod 目前已更新了2.0版本 通过重复进行“法尔达克在等你”事件可触发更多新的事件。现在你可以在书店、浴池、野外，甚至是热气球上和法尔达克大干特干了，你也可以暗中窥探他的私人时间，甚至加入…… 喜欢的话请顺手点个赞吧，谢谢 1.0版本 修复了不能对法尔达克大草特草的bug（x） 小质子0激情，但是给睡，内含NSFW内容 在 法尔达克在等你 事件中，置入物不同可导向不同的事件内容，当前可用： 双胞胎 黄金鸟 异乡人军队 华丽身体链 《神秘的精油》 《如何取悦你的爱人》 疯狂 弑君的计划",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3529409571",
+      "category": "修复优化",
+      "bucket": "修复优化/栀子的诱惑",
+      "subscriptions": 5491,
+      "lifetime_subscriptions": 6208,
+      "views": 10660,
+      "favorited": 287,
+      "file_size_mb": 0.77,
+      "updated_ts": 1757327726,
+      "updated": "2025-09-08",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.2,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3532814552",
+      "title": "教领的工作（all图）",
+      "brief": "！注意：本mod是all图向，all图，all图，all图！请确保能接受再订阅！！ mod内容：教领图的激情mod，触发条件是阿尔图成为教领，后续剧情要求不能和正教决裂。之后每5天会触发一次教领仪式。 内含正神x阿尔图、路人x阿尔图，其他角色x阿尔图。 1、主角成为教领触发仪式【祂的花园】，内容是正神x图的play。 2、完成正神play的前置后，触发仪式【教领的工作】，把主角放上去可进行仪式。 1）仪式可以加贵族的支持，部分角色有特殊剧情。 2） 特殊剧情角色目前包括：苏丹、法拉杰、奈费勒、奈布哈尼、伊曼",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3532814552",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/教领的工作all图",
+      "subscriptions": 5111,
+      "lifetime_subscriptions": 5866,
+      "views": 8179,
+      "favorited": 316,
+      "file_size_mb": 0.22,
+      "updated_ts": 1759769575,
+      "updated": "2025-10-07",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 92.2,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3670928249",
+      "title": "Reupload: 扩展人物——夏语冰以及额外的武器，军队和饰品",
+      "brief": "全属性的人物，武器，饰品，军队，剧情更新中。理论上兼容所有。订阅后需要在命运商店购买激活。This is a reuplod, I don't know where the OG version is, if the OG wants me to take it down, message me or upload it yourself.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3670928249",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/reupload扩展",
+      "subscriptions": 3751,
+      "lifetime_subscriptions": 4471,
+      "views": 14001,
+      "favorited": 77,
+      "file_size_mb": 2.23,
+      "updated_ts": 1771712348,
+      "updated": "2026-02-22",
+      "tags": [
+        "Balance",
+        "Utilities",
+        "Equipment",
+        "CHARACTERS",
+        "Numerical Tuning"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.2,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3677701880",
+      "title": "真·无限金币",
+      "brief": "真正的无限金币不在于数量，而是你花出去的金币永远能回到你手中。 一个非常简单的小型mod，理论上应该能让你在所有事件花钱都仿佛没花一样，简称如花。 理论上兼容一切，嗯对。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3677701880",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/真无限金币",
+      "subscriptions": 6309,
+      "lifetime_subscriptions": 7166,
+      "views": 11012,
+      "favorited": 131,
+      "file_size_mb": 0.39,
+      "updated_ts": 1772522633,
+      "updated": "2026-03-03",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.1,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3558281856",
+      "title": "【苏图/苏主mod】宫中解梦",
+      "brief": "作者：知吱｜Mod支持：相却无 解决了苏丹不能在正篇剧情中拿大臣销卡的问题 本mod为苏图cp向，包含不可言说的隐晦描述，存在对角色的个人理解，对游戏剧情的二创解读 参与了2025《为您取乐》苏图七夕接力企划，部分文本会同步在红白发送 触发条件：权势大于20，灵视大于5，地图上解锁部分特殊事件，主角要求为银卡，手牌中有银色苏丹卡 注意事项：应该不会和其他mod冲突，但可能出现双胞胎去不了的问题 温馨提示：可以鸽苏丹，不会死，但是会……^ ^ bug修复联系/意见建议：企鹅879465258 更新：之前出现了",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3558281856",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/苏图苏主mod宫中解",
+      "subscriptions": 5332,
+      "lifetime_subscriptions": 5964,
+      "views": 10499,
+      "favorited": 302,
+      "file_size_mb": 0.25,
+      "updated_ts": 1757597917,
+      "updated": "2025-09-11",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.1,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3490802960",
+      "title": "大学院",
+      "brief": "本mod的功能是建立一所用于培养各类人才的大学。在大学里，你可以提升追随者的属性，操练已有的军队，获取天象，用理智化解疯狂等等； 前置条件 建设苗圃（与奈费勒合资或自行出资均可），通过上课的方式向孩子们传授全部的5种美德：何为爱、信仰、智慧、力量以及快乐（苗圃中顶部的金色格子全被填满，组合不限）。 建设大学院 你需要拿出一所空置的宅邸和15枚金币。可以折断白银及以下品级的奢靡卡。 大学院课程 每周会在以下课程中循环：周一：天文学，周二：理学，周三：哲学，周四：文学，周五：工学，周六：艺术，周日：体育。 若想",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490802960",
+      "category": "玩法机制",
+      "bucket": "玩法机制/大学院",
+      "subscriptions": 6308,
+      "lifetime_subscriptions": 7706,
+      "views": 14191,
+      "favorited": 267,
+      "file_size_mb": 0.65,
+      "updated_ts": 1753090854,
+      "updated": "2025-07-21",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 92.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489083527",
+      "title": "对他使用双头龙吧",
+      "brief": "-2026年6月更新：仪式背景已测试完成，可兼容新版本，暂不兼容修改了5000520事件的MOD如未来视，施工中后续兼容 -目前版本如需兼容未来视，建议使用fentende老师的《Mod 合并管理器》 Currently in translation ✧✧✦✦✧✧✦✦✧✧✦✦✧✧✦✦ ✦ 大型独立剧情MOD ✧ ✦ 兼容一切 ✧ ✧✧✦✦✧✧✦✦✧✧✦✦✧✧✦✦ 食用说明 在游戏内标题界面的左下角小扫帚按钮内启用mod，然后在命运商店开启：\\\"对他使用双头龙吧\\\" 如果曾经安装过本地MOD，请右键steam库-",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489083527",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/对他使用双头龙吧",
+      "subscriptions": 5574,
+      "lifetime_subscriptions": 7009,
+      "views": 16989,
+      "favorited": 472,
+      "file_size_mb": 17.34,
+      "updated_ts": 1753713760,
+      "updated": "2025-07-28",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容"
+        ],
+        "depends": [],
+        "resource": [
+          "streamingassets"
+        ]
+      },
+      "score": 91.8,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3520404499",
+      "title": "命运商店新增超级贝姬夫人",
+      "brief": "命运商店新增超级贝姬夫人 by 兰随之 现在无需损毁金猫战士雕像和黄金鸟也可以获得超级猫猫了，并拥有拆雕像和黄金鸟后获得的所有增益（除了灵视，因为考虑到可能有些人不希望灵视过高）。 不影响通过游戏原本渠道获得金色超级猫猫的途径，意思是如果你想的话，也可以再拆一次……",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3520404499",
+      "category": "玩法机制",
+      "bucket": "玩法机制/命运商店新增超级贝姬",
+      "subscriptions": 12535,
+      "lifetime_subscriptions": 14020,
+      "views": 19244,
+      "favorited": 300,
+      "file_size_mb": 0.19,
+      "updated_ts": 1751999291,
+      "updated": "2025-07-09",
+      "tags": [
+        "Utilities",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3535553525",
+      "title": "兼容性升级！自选苏丹卡、自选秘宝二合一",
+      "brief": "9.18日更新： 1、mod源文件已进行改版，MOD内所有文件均是采用新建，兼容任何MOD 前置条件：需要先去命运商店解锁，然后放入按寻思使用，记住千万别忘记~！！ 1、造牌术，放入按寻思，可无限自选出自己需要的种类、品级的苏丹卡（但是这些苏丹卡属于额外多出来的，不计入牌盒） 2、摸宝术，放入按寻思，可无限获取道具型的秘宝",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3535553525",
+      "category": "修复优化",
+      "bucket": "修复优化/兼容性升级自选苏丹卡",
+      "subscriptions": 5180,
+      "lifetime_subscriptions": 6453,
+      "views": 12777,
+      "favorited": 141,
+      "file_size_mb": 1.25,
+      "updated_ts": 1765184882,
+      "updated": "2025-12-08",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "需要先",
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 91.4,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489660064",
+      "title": "收服艾迪勒",
+      "brief": "你是否还在为拿到罪证还没来得及给小鳄鱼吃就被秒锁、耐捅王怎么捅都捅不死而困扰？你是否不忍心杀掉一个正直而敬业的忠臣？（什么，你说你只是抽不到石杀戮而已？那没事了）这个mod将解决你的困扰，还能将捉贼人艾迪勒作为战力收入自己的麾下！你还在等什么，快来收服艾迪勒吧！ mod功能： 本mod含有一个简短的剧情，包括【虚伪的补偿】（探望被捅伤的艾迪勒）、【老捉贼人之死】【一位捉贼人，一位父亲】（调查艾迪勒父亲之死的真相）、【诉说真相】（与艾迪勒交心）四个仪式，让艾迪勒相信你是正直的人，理解你的所作所为皆出于正义，并",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489660064",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/收服艾迪勒",
+      "subscriptions": 7137,
+      "lifetime_subscriptions": 8450,
+      "views": 11739,
+      "favorited": 244,
+      "file_size_mb": 0.48,
+      "updated_ts": 1749907205,
+      "updated": "2025-06-14",
+      "tags": [
+        "Alternative Storyline",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.3,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489250749",
+      "title": "无限回退，换卡，百分百成功率骰子，无限金骰子",
+      "brief": "打开后无需安装，在模组目录打开替换文件（内含手把手一步步图片教程） 目前据我所知这些功能需要改文件， 可自学自 BV1KXZJYpEam 订阅后下载的文件在这里 Steamapps/workshop/content文件夹",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489250749",
+      "category": "玩法机制",
+      "bucket": "玩法机制/无限回退换卡百分百成",
+      "subscriptions": 3947,
+      "lifetime_subscriptions": 5478,
+      "views": 12269,
+      "favorited": 144,
+      "file_size_mb": 6.82,
+      "updated_ts": 1774965220,
+      "updated": "2026-03-31",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3652107292",
+      "title": "更多的分身：葫芦七兄弟",
+      "brief": "保留原秘密双胞胎，新增彩虹色的七个分身,更容易区分彼此，且角色数值有所不同。可在命运商店选择是否启用。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3652107292",
+      "category": "玩法机制",
+      "bucket": "玩法机制/更多的分身葫芦七兄弟",
+      "subscriptions": 7138,
+      "lifetime_subscriptions": 8308,
+      "views": 16163,
+      "favorited": 201,
+      "file_size_mb": 8.93,
+      "updated_ts": 1769160179,
+      "updated": "2026-01-23",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3498613965",
+      "title": "0回合写诗化妆做饰品",
+      "brief": "0回合写诗化妆做饰品 by 兰随之 *2025.11.21随官方最新发布的2025.11.11版本进行了更新* 纯粹的便利性Mod，哈桑写诗、热娜【珠宝设计】做饰品、马尔基娜【裁缝店】化妆0回合直出，无需等待",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498613965",
+      "category": "玩法机制",
+      "bucket": "玩法机制/0回合写诗化妆做饰品",
+      "subscriptions": 7703,
+      "lifetime_subscriptions": 9935,
+      "views": 11978,
+      "favorited": 192,
+      "file_size_mb": 0.34,
+      "updated_ts": 1763655765,
+      "updated": "2025-11-21",
+      "tags": [
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3511837307",
+      "title": "蛇梦",
+      "brief": "蛇梦 一张灵感来源于漫画《狂赌之渊》（Kakegurui）的耀眼新角色卡。蛇梦是帝国的赌博女王，以其赢取数千金币的非凡天赋闻名。她的魅力掩盖着危险的赌博成瘾，使她的技巧在充满阴影的机遇大厅中既是祝福也是诅咒。 你可以在持有至少30金币且游戏时间达到3天后，开启蛇梦的任务线。请注意，她的任务相当困难，开始前务必做好充分准备。 属性： 等级：黄金 体魄: 1 魅力: 5 智慧: 5 社交: 3 更新说明: - 2025年6月18日：新增蛇梦的三项事件（扑克、二十一点和百家乐），调整属性。 - 2025年6月23",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3511837307",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/蛇梦",
+      "subscriptions": 1822,
+      "lifetime_subscriptions": 2497,
+      "views": 7775,
+      "favorited": 102,
+      "file_size_mb": 4.05,
+      "updated_ts": 1774962593,
+      "updated": "2026-03-31",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3520049288",
+      "title": "直接通所有成就",
+      "brief": "适配26.3.31，直接获得所有一千零一夜成就和Steam成就。 \\u003cb\\u003e注意：该MOD会直接解锁所有成就，可能会大幅影响游戏体验。\\u003c/b\\u003e",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3520049288",
+      "category": "玩法机制",
+      "bucket": "玩法机制/直接通所有成就",
+      "subscriptions": 4654,
+      "lifetime_subscriptions": 6623,
+      "views": 9385,
+      "favorited": 282,
+      "file_size_mb": 0.33,
+      "updated_ts": 1774962944,
+      "updated": "2026-03-31",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3518682574",
+      "title": "反复看书",
+      "brief": "你和你的追随者看完书后会把书还回来。说真的，书会消失才比较奇怪吧？难不成有人把书吃下去了？ *注意，冒险书是不会还的；你毕竟不能拿着书要求怪物们再复活一次给你打。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3518682574",
+      "category": "玩法机制",
+      "bucket": "玩法机制/反复看书",
+      "subscriptions": 13981,
+      "lifetime_subscriptions": 16697,
+      "views": 25602,
+      "favorited": 393,
+      "file_size_mb": 1.2,
+      "updated_ts": 1751846970,
+      "updated": "2025-07-07",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3485345913",
+      "title": "书店永不关门",
+      "brief": "【书店营业】仪式永不关闭。更新的整合版：https://steamcommunity.com/sharedfiles/filedetails/?id=3520401251 注意： 会无法获得一千零一夜里面的书店关门成就，请注意。（如果已经获得则无影响）会与其他关于淘书仪式的mod或者书店mod有冲突。可能会使得带有爱书人标签的角色长期被书店仪式占用而无法触发相关的事件/仪式我的mod合集：https://steamcommunity.com/sharedfiles/filedetails/?id=34898",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485345913",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 5723,
+      "lifetime_subscriptions": 7612,
+      "views": 14127,
+      "favorited": 174,
+      "file_size_mb": 0.14,
+      "updated_ts": 1752000033,
+      "updated": "2025-07-09",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.9,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3603798290",
+      "title": "热娜宝石批发",
+      "brief": "什么？真的有人和我一样懒，不想费劲地集齐新版本的宝石？命运商店免费开启后（前置是购买热娜），会出现常驻仪式，可以花费1金币得到一套小颗普通宝石，3金币一套普通大颗宝石（含牛骨），4金币一套小颗高级宝石，8金币一套高级大颗宝石。 不能启用的bug已修复。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3603798290",
+      "category": "修复优化",
+      "bucket": "修复优化/热娜宝石批发",
+      "subscriptions": 6720,
+      "lifetime_subscriptions": 7758,
+      "views": 11058,
+      "favorited": 126,
+      "file_size_mb": 0.87,
+      "updated_ts": 1763280911,
+      "updated": "2025-11-16",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 90.7,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489198721",
+      "title": "2.05 血色闹剧（贵妇游牧民共存）",
+      "brief": "1.效果： ①贵妇娜依拉和游牧民领袖古利斯不冲突 ②“虚荣作祟”事件触发条件变更（当且仅当使用过纵欲卡+手上有纵欲卡的时候才会触发） 2.攻略：在事件“血的妆造”中使用铜杀戮 3.题外话：没什么好说的，效果2是后来有人提出才新加的，看起来简单其实很容易出bug（汗）我估计今后不太会改这样的触发效果了",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198721",
+      "category": "修复优化",
+      "bucket": "修复优化/205血色闹剧贵妇游",
+      "subscriptions": 3364,
+      "lifetime_subscriptions": 5310,
+      "views": 3615,
+      "favorited": 64,
+      "file_size_mb": 0.72,
+      "updated_ts": 1777977054,
+      "updated": "2026-05-05",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Equipment",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.7,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3743195691",
+      "title": "成就回响",
+      "brief": "每局开局出现一次领取入口，按已经完成的原版成就记录发放对应原版道具。选择不领取后，本局不会再次出现。古镜装备按原版获取链中各属性分别可达的最大值发放，并保留原版传奇限制；不包含获取后的通用强化。妖精奖励具有追随者身份，可参与原版互动。更新后，旧档已领取的基础古镜卡和妖精奖励会在下个回合自动补正，保留已有属性增量。 百科章节： - 龙眼之章：龙眼宝石、光明之眼、黑暗之眼 - 游戏之章：恋人之心、自戕者之匕、王者之冕、金币30 - 逝去之章：万逝戒、亘誓戒、亘誓戒 - 神明之章：那由多、舒尼雅 - 古镜之章：镜",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3743195691",
+      "category": "玩法机制",
+      "bucket": "玩法机制/成就回响",
+      "subscriptions": 867,
+      "lifetime_subscriptions": 1042,
+      "views": 2875,
+      "favorited": 26,
+      "file_size_mb": 0.5,
+      "updated_ts": 1791738642,
+      "updated": "2026-10-12",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3631054760",
+      "title": "2元店·存储箱",
+      "brief": "存储箱 2元店系列mod。 回合开始自动获得【松鼠】，俺寻思后可打开或关闭【存储箱】。 【松鼠】将卡牌登记入库后，【存储箱】自动吸取带有【已入库】标签的卡牌，可选择一键出库或指定卡牌出库。 可存放不常用的卡牌，或者你想锁住的卡牌。 现有2个乱序存放存储箱、2个指定存放存储箱，总计120个卡槽。 适配任何版本（包括最新版），全是新增文件，与所有游戏源文件不冲突。 由于游戏的堆叠逻辑问题和卡槽写法问题，存储箱已吸取的卡牌不会自动更新堆叠数量。所以可堆叠的卡牌需要先在手牌区整理堆叠，已入库的要出库重新堆叠，然后再",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3631054760",
+      "category": "玩法机制",
+      "bucket": "玩法机制/2元店存储箱",
+      "subscriptions": 1750,
+      "lifetime_subscriptions": 2360,
+      "views": 6196,
+      "favorited": 50,
+      "file_size_mb": 1.85,
+      "updated_ts": 1775370272,
+      "updated": "2026-04-05",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "需要先"
+        ],
+        "resource": []
+      },
+      "score": 90.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3584122093",
+      "title": "图嬷的开局全都要（加强版）",
+      "brief": "开局选项可以全都要，包括各能力和所有追随者，且【内容更适合图嬷体质】，并加强了图图和梅姬的能力所得。 具体细节如下。 1，修改了描述内容。 2，开局金币由5金币改为20金币。 3，图图的能力改为【绝世容貌：魅力+8】【诱人躯体：体魄+8】【最强大脑：智慧+8】。 4，梅姬的能力改为【持家有道：智慧+2】【落落大方：社交+2】【长袖善舞：社交+2，魅力+2】。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3584122093",
+      "category": "玩法机制",
+      "bucket": "玩法机制/图嬷的开局全都要加强",
+      "subscriptions": 5229,
+      "lifetime_subscriptions": 6148,
+      "views": 11116,
+      "favorited": 181,
+      "file_size_mb": 0.05,
+      "updated_ts": 1761416754,
+      "updated": "2025-10-26",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Equipment",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3490570094",
+      "title": "Pen的爵位批发",
+      "brief": "↑如果喜欢本mod请帮我点点大拇指，这将鼓励我创作更多mod 阿卜德：苏丹王城，苏丹王城，万王之王苏丹王庭要倒闭了！陛下苏丹抽金奢靡卡，欠下了3.5个亿，带着他的女术士跑了。 我们没有办法，拿着爵位抵工资。原价都是三百多、二百多、一百多的爵位， 通通五块，通通五块！苏丹你不是人，我们辛辛苦苦给你干了大半年，你不发工资，你还我血汗钱，还我血汗钱！ （以上故事纯属虚构，并无任何阿卜德受到伤害） 包含内容 增加一个新仪式 触发条件： 权势\\u003e10; 宰相不是奈费勒； 场上没有赤字滔天。 效果： 花费5金币，使一个",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490570094",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/pen的爵位批发",
+      "subscriptions": 5548,
+      "lifetime_subscriptions": 6631,
+      "views": 19360,
+      "favorited": 212,
+      "file_size_mb": 0.11,
+      "updated_ts": 1749267811,
+      "updated": "2025-06-07",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.4,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489485512",
+      "title": "合成台",
+      "brief": "By: Cowboy 放入三个稀有度相同的装备或书籍随机合成一个更高稀有度的装备或书籍，合成出来的装备包含坐骑(小鳄鱼、马、白犀牛、黄金鸟等)、各种只有完成任务线才能获得的唯一装备等。 放入三件金装备可以进行重塑，随机获得两金两银两铜两石装备。当鸡肋金装备多的时候可以尝试重塑，会有意想不到的惊喜（我要当土块！）。目前暂不支持放入金书籍。 现已更新合成台2.0，增添了分解、自选功能，思潮、情报合成功能，有需要的话请移步到 https://steamcommunity.com/sharedfiles/filed",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489485512",
+      "category": "玩法机制",
+      "bucket": "玩法机制/合成台",
+      "subscriptions": 5791,
+      "lifetime_subscriptions": 7268,
+      "views": 11272,
+      "favorited": 157,
+      "file_size_mb": 0.47,
+      "updated_ts": 1751033538,
+      "updated": "2025-06-27",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3531512717",
+      "title": "兼容性升级！在家开派对无妻子不满纯净版（怼出万物分类版）",
+      "brief": "9.16日更新： 1、mod源文件已进行改版，MOD内所有文件均是采用新建，兼容任何MOD 2、新增了一千零一夜成就系统，后续还会继续更新 前置条件： 在命运商店购买“开房卡”！在命运商店购买“开房卡”！在命运商店购买“开房卡”！才能开启仪式！千万别忘记！！开房卡=遥控器！ 没买也没太大关系，在家开派对已变成常驻地图的模式，地图每天会自动弹出仪式，只不过不能控制仪式的开启关闭功能 注：有多种性癖警告，但是可以自主选择规避掉！ 下面两排是使用说明，可能会涉及少量的剧透： 在家行淫食用指南请戳： MDO百科详细",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3531512717",
+      "category": "修复优化",
+      "bucket": "修复优化/兼容性升级在家开派对",
+      "subscriptions": 2858,
+      "lifetime_subscriptions": 3875,
+      "views": 7302,
+      "favorited": 94,
+      "file_size_mb": 2.07,
+      "updated_ts": 1765573542,
+      "updated": "2025-12-13",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 90.3,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3490301004",
+      "title": "生命权杖不再幻痛",
+      "brief": "生命权杖不再幻痛我想什么时候装就什么时候装，还要挑日子吗？（请勿修改灵视到负数否则依然会触发）我的mod合集：https://steamcommunity.com/sharedfiles/filedetails/?id=3489853716",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490301004",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 12894,
+      "lifetime_subscriptions": 14634,
+      "views": 19865,
+      "favorited": 359,
+      "file_size_mb": 0.14,
+      "updated_ts": 1748621256,
+      "updated": "2025-05-31",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.2,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3490241490",
+      "title": "养殖场",
+      "brief": "mod功能 繁殖马匹和猛兽，并培养新生的一代，通过不断育种，可以得到非常强大的战宠。 开启条件 至少完成过一次赌狗，可以花费空置的宅邸和10金币兴建养殖场。 动物繁殖 放入任意两只马匹可以繁殖，后代继承第一格亲代的属性；如果放入的是猛兽，需要放入神秘援助复制的相同物种。 负责接生的人检定体魄和智慧，超过4点才能成功，如果判定出0点，人员会受伤。 新生的幼崽不能立即使用，还需要经过培育才能长大。 品种培育 幼崽需要经过【育幼养护】、【体能训练】、【骑乘训练】、【战斗训练】和【清洁打扮】共5轮培育才能长大； 在",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490241490",
+      "category": "玩法机制",
+      "bucket": "玩法机制/养殖场",
+      "subscriptions": 5400,
+      "lifetime_subscriptions": 6746,
+      "views": 8996,
+      "favorited": 208,
+      "file_size_mb": 0.47,
+      "updated_ts": 1753080014,
+      "updated": "2025-07-21",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3548043736",
+      "title": "追随者的衣橱：Followers' Wardrobe",
+      "brief": "你的追随者们见证了你在这场游戏中一次次轮回、一次次死亡与一次次征服。为了尽可能帮到你，他们也焕然一新，给你提供各方面的帮助——所以，你舍得与这样的他们为敌吗？具体演示请搜索b站@八艘飛び",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3548043736",
+      "category": "玩法机制",
+      "bucket": "玩法机制/追随者的衣橱foll",
+      "subscriptions": 3628,
+      "lifetime_subscriptions": 4782,
+      "views": 14231,
+      "favorited": 148,
+      "file_size_mb": 23.41,
+      "updated_ts": 1775140535,
+      "updated": "2026-04-02",
+      "tags": [
+        "Appearance",
+        "Numerical Tuning"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3596005994",
+      "title": "A harmonious family",
+      "brief": "This is a translated version of a mod as done by pspo-qfl. If you understand chinese, you really don't need this mod...This took forever and several days, if there's a typo, please mention it in the comments. Anyways! The purpose of this mod is to allow: t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3596005994",
+      "category": "玩法机制",
+      "bucket": "玩法机制/aharmoniou",
+      "subscriptions": 719,
+      "lifetime_subscriptions": 975,
+      "views": 11272,
+      "favorited": 46,
+      "file_size_mb": 7.49,
+      "updated_ts": 1787209987,
+      "updated": "2026-08-20",
+      "tags": [
+        "Alternative Storyline",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content",
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3501943243",
+      "title": "浊心斯卡蒂个人线（流程攻略见描述）",
+      "brief": "作者：柏鸮 斯卡蒂立绘画师：山隼（某加约稿）、艾德（原立绘修改） 简介：一位来自深海的少女，她似乎有求于你。当然，你也会体会到她那来自深海的神秘力量。 -角色出处来源于游戏《明日方舟》（为了贴切苏丹的游戏剧情，肯定会与原剧情有出入，如果有玩家觉得OOC的话，作者在这里诚挚致歉ORZ。如果遇到BUG或者有趣的想法欢迎玩家留言讨论。最后，祝大家玩的开心！谢谢宝子们支持~） -以下为斯卡蒂全流程（鼠标悬浮于黑剧透块显示内容） 一、教徒的奉呈（剧情） ·触发条件：侠名＞4、恶名＞1、命运商店开启【深海的歌谣】、【贝",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3501943243",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/浊心斯卡蒂个人线流程",
+      "subscriptions": 4958,
+      "lifetime_subscriptions": 5842,
+      "views": 12145,
+      "favorited": 261,
+      "file_size_mb": 2.98,
+      "updated_ts": 1752790466,
+      "updated": "2025-07-18",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3701132294",
+      "title": "冻结倒计时Mod",
+      "brief": "冻结倒计时Mod by 兰随之 2026.5.26更新：修复部分情况下苏丹的猜忌没有被冻结的问题。 便利性Mod，开局15天后触发，生成一个常驻桌面的仪式【在结局之前】。 执行这个仪式之后，苏丹卡的倒计时和卡池、苏丹的猜忌与莎姬的信物的计时将在下一天开始冻结，方便大家腾出时间解决事件和体验其它剧情，并同时生成一个常驻桌面的仪式【在故事之后】，执行【在故事之后】即可解冻。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3701132294",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/冻结倒计时mod",
+      "subscriptions": 2124,
+      "lifetime_subscriptions": 2396,
+      "views": 4029,
+      "favorited": 48,
+      "file_size_mb": 0.13,
+      "updated_ts": 1779808311,
+      "updated": "2026-05-26",
+      "tags": [
+        "Balance",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3521626346",
+      "title": "蒙塔娜【动物扩展】",
+      "brief": "角色扩展 新增一位角色：蒙塔娜，以及相关的实用功能和剧情，在命运商店启用即可获得。 蒙塔娜设定上是亲和小动物且不愿战斗的僵尸小女孩，因此没有武器槽位但有三个驯兽槽位，并且有较高的隐匿和生存属性，在开局需要抓动物之类的场合应该挺好用的（吧）以及她真的超级可爱(ﾉﾟ▽ﾟ)ﾉ 功能扩展 1. 通过俺寻思蒙塔娜可以触发照料动物的功能，可以给动物加点（包括黄金鸟，不包括机关马），所有原作中的动物基本都有专门的文本，请自行探索 2. 通过俺寻思蒙塔娜可以触发捕捉动物的功能，可以随机捕捉到原游戏中绝大部分动物，包括一些原",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3521626346",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/蒙塔娜动物扩展",
+      "subscriptions": 4571,
+      "lifetime_subscriptions": 5534,
+      "views": 11522,
+      "favorited": 189,
+      "file_size_mb": 3.42,
+      "updated_ts": 1753185511,
+      "updated": "2025-07-22",
+      "tags": [
+        "CHARACTERS",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3531511742",
+      "title": "神秘援助0回合增量版",
+      "brief": "1、现在更名为超级神秘的援助，开局即常驻于地图上 2、每天都会刷新，停留时间无限。执行仪式时间为0回合，获得的金钱和装备双倍，可以复制新月。 3、MOD文件均采用新建，基本兼容其他的所有MOD （已放入整合版：详情见分类版合集顶部传送门，已安装整合版的朋友请勿重复安装此Mod）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3531511742",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 4101,
+      "lifetime_subscriptions": 5105,
+      "views": 6853,
+      "favorited": 121,
+      "file_size_mb": 0.82,
+      "updated_ts": 1769312579,
+      "updated": "2026-01-25",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.4,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3492698232",
+      "title": "爱弥丝特",
+      "brief": "版本：1.1.2 【更新部分剧情，详细笔记见下文】 “一位额外的角色卡。这位在无数个世界里都选择来到你身边的朋友，再一次站在了你这边。就算你不认识她了也没关系，要紧的是，她很漂亮，真的。” 【着重声明】 copyright 2025【岛屿桉树】 此产品仅能在steam账户【Negai】下发布，禁止转载、二改。 此角色为作者@岛屿桉树的FF14衍生oc。也就是说，这个mod完全是【个人向mod】，并且后续会有【限制级内容】。完全是作者只考虑xp不考虑数值平衡等任何其他无关紧要情景下的产物，如果在游玩过程中遇到",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3492698232",
+      "category": "玩法机制",
+      "bucket": "玩法机制/爱弥丝特",
+      "subscriptions": 4853,
+      "lifetime_subscriptions": 6683,
+      "views": 15483,
+      "favorited": 267,
+      "file_size_mb": 5.55,
+      "updated_ts": 1750095380,
+      "updated": "2025-06-17",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489131284",
+      "title": "1.01 阿图娜尔升阶相关优化",
+      "brief": "1.效果： ①阿图娜尔升阶任务不限时 ②阿图娜尔升金要求放宽：只需要合计7点魅力的金装备 2.题外话： ①妹妹又不急着走，等等哥又咋了 ②7点数值是相对平衡的，开局魅力项链+一个纯魅力的金饰品或者复制纯魅力金饰品都可以，更别提还可以用黄金鸟+任意金饰品",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489131284",
+      "category": "修复优化",
+      "bucket": "修复优化/101阿图娜尔升阶相",
+      "subscriptions": 7562,
+      "lifetime_subscriptions": 11103,
+      "views": 12242,
+      "favorited": 151,
+      "file_size_mb": 0.72,
+      "updated_ts": 1756453035,
+      "updated": "2025-08-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.0,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3665298804",
+      "title": "悲惨世界",
+      "brief": "这是一个《悲惨世界》联动模组，增加了4位角色（安灼拉、冉阿让、沙威、芳汀）、1支部队（ABC之友）和若干小道具。略有为了服务于模组制作（和作者匮乏知识储备）的改编。 ===启用方法=== 订阅后需要在游戏内的模组管理菜单中开启，不需要命运商店购买和开启新游戏即可游玩。 ※安灼拉和奈费勒的秘密幽会系列剧情还在编写中，上线后会提供命运商店开关 ===使用指南=== 开启后获得一本【悲惨世界】，寻思即可依次推进剧情，共4个章节，结构简图如下： 【悲惨世界】 ├─【律法审判】（第一部分 低头看） │ ├─支持冉阿让",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3665298804",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/悲惨世界",
+      "subscriptions": 1574,
+      "lifetime_subscriptions": 1920,
+      "views": 10243,
+      "favorited": 111,
+      "file_size_mb": 3.6,
+      "updated_ts": 1770987517,
+      "updated": "2026-02-13",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Utilities",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 89.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3504821430",
+      "title": "娜依拉、古利斯小型剧情拓展",
+      "brief": "娜依拉相关： ①血的妆造，不用杀戮卡，用一件魅力大于4的饰品满足娜依拉的虚荣心，古利斯入队。 ②娜依拉的索求：再给娜依拉一件魅力大于3的服装，娜依拉会成为你的追随者。 ③善线获得命运的羁绊后，获得白银戒指并触发重生仪式，娜依拉更换立绘。 古利斯相关： ①铁头的请求：血的妆造后铁头向你表示娜依拉想要处死的奴隶是自己的熟人，希望你帮他救出他 ②旧友的会面：在铁头的请求中选择帮助铁头，古利斯入队后两人相见。注：铁头的请求没有选择帮忙的话后面两个剧情不会触发。 ③夜会：古利斯从铁头处听说你可能有谋反的意图，夜间去找",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3504821430",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/娜依拉、古利斯小型剧",
+      "subscriptions": 4028,
+      "lifetime_subscriptions": 5298,
+      "views": 9486,
+      "favorited": 150,
+      "file_size_mb": 0.12,
+      "updated_ts": 1754749015,
+      "updated": "2025-08-09",
+      "tags": [
+        "Alternative Storyline",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489459113",
+      "title": "奈布哈尼奢靡线和芮尔线不冲突",
+      "brief": "火烧奴隶市场后仍可以在奈布哈尼奢靡线使用奢靡卡救助女奴，不影响火烧奴隶市场事件计数。 如已经触发深夜访客（及芮尔线后续），则奈布哈尼奢靡线事件中只剩下另外两名女奴，不再可购买芮尔的马甲卡。 如果在还没有触发深夜访客情况下，奈布哈尼奢靡线事件中救助其他任意一名女奴可直接触发芮尔深夜访客。 所有的效果都需要在事件触发前安装MOD才能正常生效。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489459113",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/奈布哈尼奢靡线和芮尔",
+      "subscriptions": 7133,
+      "lifetime_subscriptions": 9183,
+      "views": 14216,
+      "favorited": 220,
+      "file_size_mb": 0.97,
+      "updated_ts": 1751851906,
+      "updated": "2025-07-07",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489479828",
+      "title": "快速夸夸法拉杰",
+      "brief": "现在夸奖法拉杰的事件可以瞬间完成，也不会强制吸住法拉杰，禁止占用人力，在家快速夸奖一下就好。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489479828",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/快速夸夸法拉杰",
+      "subscriptions": 15188,
+      "lifetime_subscriptions": 18087,
+      "views": 24137,
+      "favorited": 340,
+      "file_size_mb": 0.13,
+      "updated_ts": 1748604272,
+      "updated": "2025-05-30",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.7,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489503153",
+      "title": "无敌的戒指",
+      "brief": "一枚具有强大力量的戒指，可在命运商店购买。 据说是苏丹情侣款哦。 虽然但是这个数值好像不是很无敌啊哈哈。 2025/06/02更新 为了方便叠加出更具碾压性的数值，在命运商店购买该商品后进入游戏会一次性获得叠加在一起的5枚戒指。点击卡牌下方“圈5”即可使之分开。 2025/06/03更新 已加入“重投20”效果。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489503153",
+      "category": "玩法机制",
+      "bucket": "玩法机制/无敌的戒指",
+      "subscriptions": 8686,
+      "lifetime_subscriptions": 10179,
+      "views": 14136,
+      "favorited": 252,
+      "file_size_mb": 0.47,
+      "updated_ts": 1748970718,
+      "updated": "2025-06-04",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3526360641",
+      "title": "急急国王（0回合）",
+      "brief": "大量事件0回合完成，包括化妆、珠宝设计、找宝石和镶嵌宝石、写书读书、做饭吃饭、星象研究、和新月玩、喂小乞儿、刺青、搞点乙太、赚钱和找情报，女儿升金换贵族卡面，娜依拉升金换卡面，适配本人的书籍堆叠mod（堆叠的书读完后只会清除一本），急急急急急我是急急国王 7.24更新：增加了刺青和去教会搞点乙太的0回合完成，去掉了搞点乙太的14天时限 11.29更新：更新了饰品事件，现在应该可以正常触发宝石事件了 12.08更新：增加了造他妈苏丹的狗币0回合，炼金大师gogogo 12.09更新：增加了宝石相关仪式的0回合",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3526360641",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/急急国王0回合",
+      "subscriptions": 1600,
+      "lifetime_subscriptions": 2185,
+      "views": 3126,
+      "favorited": 52,
+      "file_size_mb": 1.18,
+      "updated_ts": 1775053655,
+      "updated": "2026-04-01",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3491477650",
+      "title": "名声调节器",
+      "brief": "【影响游戏平衡警告】模组新增常驻事件【名声调节器】，可随时通过在对应卡槽放入不同数量金币自主加减善名、恶名、权势、侠名、灵视5个数值。可以更方便地刷不同结局。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3491477650",
+      "category": "玩法机制",
+      "bucket": "玩法机制/名声调节器",
+      "subscriptions": 13432,
+      "lifetime_subscriptions": 14713,
+      "views": 15571,
+      "favorited": 455,
+      "file_size_mb": 0.33,
+      "updated_ts": 1748781394,
+      "updated": "2025-06-01",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3627964442",
+      "title": "未来视",
+      "brief": "对事件和仪式做补充说明，奖励，使用条件等等，每回合自动俺寻思金币、情报，对能做食材的物品增加【可烹饪】后缀，对天象卡增加【具体使用的效果】说明后缀",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3627964442",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/未来视",
+      "subscriptions": 4996,
+      "lifetime_subscriptions": 6840,
+      "views": 12931,
+      "favorited": 114,
+      "file_size_mb": 5.06,
+      "updated_ts": 1766299691,
+      "updated": "2025-12-21",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489198722",
+      "title": "2.06 护花使者",
+      "brief": "1.效果： ①奈布哈尼奢侈线中所有的女奴支线均可触发 ②无论解救芮尔与否都会触发芮尔线路（但建议还是救一下不确定有无bug） ③派奈布哈尼拯救哈布娜不影响哈布娜后续支线（原版必须其他人救火+后续派女人探访才能开启哈布娜后续） 2.攻略： ①在“肉体展览”仪式中，可以救下全部女奴，此后正常触发全部人的支线 ②在“探访”仪式后（指派奈布哈尼前去救火触发的仪式），哈布娜也会重拾信心，开启后续路线 3.题外话： ①逻辑上本来就应该能够救下所有女奴（别瞧不起你阿图尔老爷的购买力） ②逻辑上本来就应该能够鼓舞哈布娜，奈",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198722",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/206护花使者",
+      "subscriptions": 3961,
+      "lifetime_subscriptions": 5897,
+      "views": 3922,
+      "favorited": 70,
+      "file_size_mb": 0.74,
+      "updated_ts": 1756453134,
+      "updated": "2025-08-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Equipment",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489470848",
+      "title": "陪小狗玩",
+      "brief": "给更多角色添加陪新月玩的特殊剧情与属性加成奖励。目前支持角色：鲁梅拉，伊曼，法尔达克，法拉杰，哲巴尔，古利斯，阿里木，马尔基娜。计划未来添加扎齐伊、法图娜等其他有灵感的角色。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489470848",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/陪小狗玩",
+      "subscriptions": 11035,
+      "lifetime_subscriptions": 12777,
+      "views": 21219,
+      "favorited": 401,
+      "file_size_mb": 0.32,
+      "updated_ts": 1748486333,
+      "updated": "2025-05-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489198498",
+      "title": "1.06 石餐盒相关优化",
+      "brief": "1.效果： ①铁头做大量石餐盒只需要3个回合（原版需要8个回合） ②铁头做大量石餐盒事件本身可以无限等待 ③异国商人巴拉特收购石餐盒事件本身可以无限等待 ④上述事件均可跳过结算 2.题外话： ①本来就是小插曲事件，反正也没人赶着走啥的，等等就等等呗 ②实际上本系列MOD改的所有事件应该都是顺便开放了跳过结算的许可",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198498",
+      "category": "修复优化",
+      "bucket": "修复优化/106石餐盒相关",
+      "subscriptions": 6139,
+      "lifetime_subscriptions": 8303,
+      "views": 6760,
+      "favorited": 118,
+      "file_size_mb": 0.72,
+      "updated_ts": 1756453070,
+      "updated": "2025-08-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.9,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489100904",
+      "title": "梅姬的娘家人",
+      "brief": "当前版本1.0.6，新增密教线。密教线梅姬死亡后会有令人不适的情节，请谨慎选择。讨论群：963970423 包含多个检定仪式和配套的多分支事件： 1.高善名、低恶名、妻子的不满——【梅姬娘家的质询】事件 2.高恶名、低善名、妻子的不满——【娘家人最后的通牒】事件（离婚线） 3.高善名、低恶名、梅姬死亡——【梅姬之死的质询】事件 4.【梅姬之死的质询】前置高灵视【梅姬回魂】事件 5.【梅姬回魂】事件玛希尔分支【组装娇妻】事件 6.低善名、梅姬死亡的娘家人大敌事件 7.娘家权势系统 8.娘家人权势线，绕过和夏玛",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489100904",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/梅姬的娘家人",
+      "subscriptions": 3680,
+      "lifetime_subscriptions": 4810,
+      "views": 16407,
+      "favorited": 212,
+      "file_size_mb": 4.58,
+      "updated_ts": 1750524733,
+      "updated": "2025-06-22",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Original Creations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 87.7,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489246973",
+      "title": "触手可及的冒险（还有金妹妹）",
+      "brief": "给命运商店增加了用于开启冒险的全套书籍和无痛升级阿图娜尔的首饰包。我是艾德，玩的开心~",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489246973",
+      "category": "玩法机制",
+      "bucket": "玩法机制/触手可及的冒险还有金",
+      "subscriptions": 13043,
+      "lifetime_subscriptions": 15487,
+      "views": 26052,
+      "favorited": 330,
+      "file_size_mb": 0.39,
+      "updated_ts": 1748451489,
+      "updated": "2025-05-29",
+      "tags": [
+        "Utilities",
+        "Equipment",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3652589263",
+      "title": "Wolf Girl from Another World - Xiao Yicha",
+      "brief": "Alright, so this is a translation of a mod 来自异世界的狼女孩·小一查 as originally done by 小一查...side note, its a touch spicy so proceed with caution. A wolf girl from another world who came through a portal. Hearing that you were chosen to play this absurd game, she",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3652589263",
+      "category": "玩法机制",
+      "bucket": "玩法机制/wolfgirlfr",
+      "subscriptions": 375,
+      "lifetime_subscriptions": 551,
+      "views": 4109,
+      "favorited": 20,
+      "file_size_mb": 3.68,
+      "updated_ts": 1795928695,
+      "updated": "2026-11-29",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3492311091",
+      "title": "片刻喘息",
+      "brief": "片刻喘息 by 兰随之 *2025.11.11更新* 一、内容 1.简介：这是一段短暂的时光，它不能为你拖延处刑，也不能为你消解苏丹卡，仅仅是在这个残酷的游戏里提供给你一丝恍惚的喘息之机。 你可以选择独处，暂且遗忘死亡的恐惧；或与任意一名盟友共度一夜，在这个通过触碰另一具身体以缓解孤独的晚上，没有人会怪罪你。 2.条件和效果：折断任意一张苏丹卡后触发，常驻桌面，无倒计时，可以不去，去了花一回合完成。 3.作用：和手牌中任意一位盟友约会，无激情的也可以。有【命运的羁绊】的盟友可以帮忙消除疯狂。没有明显的上下区",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3492311091",
+      "category": "玩法机制",
+      "bucket": "玩法机制/片刻喘息",
+      "subscriptions": 2097,
+      "lifetime_subscriptions": 2600,
+      "views": 5746,
+      "favorited": 183,
+      "file_size_mb": 0.2,
+      "updated_ts": 1762840622,
+      "updated": "2025-11-11",
+      "tags": [
+        "Alternative Storyline",
+        "Balance",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3755488394",
+      "title": "命运点",
+      "brief": "命运商店可白送命运点。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3755488394",
+      "category": "玩法机制",
+      "bucket": "玩法机制/命运点",
+      "subscriptions": 2949,
+      "lifetime_subscriptions": 3473,
+      "views": 4996,
+      "favorited": 44,
+      "file_size_mb": 0.28,
+      "updated_ts": 1782901873,
+      "updated": "2026-07-01",
+      "tags": [
+        "Balance",
+        "Utilities",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3496961707",
+      "title": "乐子神的人类观察计划",
+      "brief": "在某一天的家庭晚宴上，你突然意识到自己家里的餐桌旁多出了一个身高一米四，眼睛如同血液一样鲜红的白毛萝莉，她自称是你的表妹，但你向天发誓从来没见过她，而且自己也压根不存在什么表亲，然而周围人似乎都已经接受了这个设定，就连梅姬也认为你被苏丹的游戏折磨得有些疯魔了，不然怎么连艾薇拉都不认得了…… ============================================ 2025/9/6晚更新：修复了部分无效选择BUG，修复了每次执行往昔之影都会留下一张的BUG 命运商店里加入了一键解锁所有往昔之影",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496961707",
+      "category": "修复优化",
+      "bucket": "修复优化/乐子神的人类观察计划",
+      "subscriptions": 2554,
+      "lifetime_subscriptions": 3275,
+      "views": 8146,
+      "favorited": 180,
+      "file_size_mb": 52.4,
+      "updated_ts": 1757165551,
+      "updated": "2025-09-06",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Utilities",
+        "Equipment",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.6,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3701175074",
+      "title": "奢靡卡怒买三女奴by月过柳桠",
+      "brief": "可以在奈布哈尼奢靡线中选择购买女奴的数量",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3701175074",
+      "category": "玩法机制",
+      "bucket": "玩法机制/奢靡卡怒买三女奴by",
+      "subscriptions": 3401,
+      "lifetime_subscriptions": 4180,
+      "views": 11650,
+      "favorited": 94,
+      "file_size_mb": 0.38,
+      "updated_ts": 1775481989,
+      "updated": "2026-04-06",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3697824855",
+      "title": "原神-抽卡时间！",
+      "brief": "命运商店新增多项，一项会使得地图右上角常驻抽卡事件，其他项能直接获得新增角色(跳过抽卡）， 新增角色为部分原神角色，每个角色只能同时存在一个。部分有特殊功能，例如久岐忍受伤能自愈，赛诺能产出加属性的冷笑话，班尼特会时不时带回卷心菜或者金币（没有特殊提示，所以你可能不会注意到） 抽卡3金币一次，可十连。卡池角色出产不重复 卡池里目前有部分原神角色和游戏内原有的武器 由于要做到与原神卡池概率完全一样比较麻烦，所以概率不与正品相同 但是保留了超低概率和保底机制 高兼容性 觉得很好玩所以做了 欢迎反馈 开局会给一张",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3697824855",
+      "category": "玩法机制",
+      "bucket": "玩法机制/原神抽卡时间",
+      "subscriptions": 1050,
+      "lifetime_subscriptions": 1322,
+      "views": 4576,
+      "favorited": 41,
+      "file_size_mb": 11.02,
+      "updated_ts": 1775141624,
+      "updated": "2026-04-02",
+      "tags": [
+        "Utilities",
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489749621",
+      "title": "扩展人物——夏语冰以及额外的武器，军队和饰品",
+      "brief": "全属性的人物，武器，饰品，军队。 剧情会逐渐更新。 订阅后需要在左下角的MOD列表里点击启用，然后在命运商店购买激活。 -------- 权势大于等于5的时候，有几率触发送酒事件，可以通过选项增加理性或者幸福感卡牌 https://images.steamusercontent.com/ugc/15978081594867280623/1D9710C4EB421B90C8D2AA3A7CA18CECE7B459D0/?imw=5000\\u0026imh=5000\\u0026ima=fit\\u0026impolicy",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489749621",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/扩展人物——夏语冰以",
+      "subscriptions": 3453,
+      "lifetime_subscriptions": 4865,
+      "views": 9218,
+      "favorited": 122,
+      "file_size_mb": 2.23,
+      "updated_ts": 1749031255,
+      "updated": "2025-06-04",
+      "tags": [
+        "CHARACTERS",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489200823",
+      "title": "3.04 艳压群芳（帝国之花不杀人线）",
+      "brief": "1.效果： ①娜依拉帝国之花系列事件不再必须杀人，存在和帝国之花名单上的前六名纵欲并拉踩她们的路径来提升娜依拉的排名 ②无论走那一条线路，杀死妻子都不再是触发娜依拉“杀夫”事件的必要条件 ③杀戮路线与纵欲路线并不冲突，可能领取双重奖励 2.攻略： ①触发帝国之花事件时选择支持、帮助娜依拉 ②纵欲事件可以发生在安装MOD后的任何时候，且限定为以下六个纵欲任务（杀戮是一次性的但纵欲不是，所以必须限定事件防止奖励不断触发） a.莎姬：在来访后完成（无论是否纵欲） b.萨达尔尼：在来访后完成（无论是否纵欲） c.贾",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489200823",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/304艳压群芳帝国之",
+      "subscriptions": 3071,
+      "lifetime_subscriptions": 4846,
+      "views": 4585,
+      "favorited": 55,
+      "file_size_mb": 0.78,
+      "updated_ts": 1756453150,
+      "updated": "2025-08-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Equipment",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 86.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3486420292",
+      "title": "【小v】秘密情人-苏丹（图苏）",
+      "brief": "未成年人需要在家长监护下食用的主角x苏丹的剧情mod。下朝后和群龙无首一起出现，根据冷落苏丹的次数出现不同的剧情。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3486420292",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/小v秘密情人苏丹图苏",
+      "subscriptions": 10170,
+      "lifetime_subscriptions": 12223,
+      "views": 26442,
+      "favorited": 644,
+      "file_size_mb": 0.11,
+      "updated_ts": 1748029657,
+      "updated": "2025-05-24",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.4,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3661018557",
+      "title": "超级神秘援助",
+      "brief": "1、现在更名为超级神秘的援助，开局即常驻于地图上2、每天都会刷新，停留时间无限。执行仪式时间为0回合，获得的金钱和装备双倍，可以复制新月。3、MOD文件均采用新建，基本兼容其他的所有MOD",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3661018557",
+      "category": "修复优化",
+      "bucket": "修复优化/超级神秘援助",
+      "subscriptions": 3370,
+      "lifetime_subscriptions": 3850,
+      "views": 5973,
+      "favorited": 92,
+      "file_size_mb": 0.82,
+      "updated_ts": 1770389013,
+      "updated": "2026-02-06",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.4,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3587269051",
+      "title": "后宫MOD0.1",
+      "brief": "此模组主要让你能娶更多女人为侧室（蜗牛更新力度），目前为止：现在你可以对鲁梅拉进行鬼父剧情啦！若有想法，可与作者私聊：QQ：543114757 近期更新只是修复了些许BUG。 触发鲁梅拉的剧情只需要在复仇线直接馕死其生父即可。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3587269051",
+      "category": "修复优化",
+      "bucket": "修复优化/后宫mod01",
+      "subscriptions": 3578,
+      "lifetime_subscriptions": 4543,
+      "views": 14393,
+      "favorited": 143,
+      "file_size_mb": 0.29,
+      "updated_ts": 1762961117,
+      "updated": "2025-11-12",
+      "tags": [
+        "Utilities",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.3,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3591111034",
+      "title": "属性显示MOD（情报/读物/大餐）",
+      "brief": "在卡片上显示情报、读物、大餐的对应属性。大餐的书上也会标记。(简体中文)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3591111034",
+      "category": "玩法机制",
+      "bucket": "玩法机制/属性显示mod情报读",
+      "subscriptions": 2896,
+      "lifetime_subscriptions": 3663,
+      "views": 6864,
+      "favorited": 74,
+      "file_size_mb": 5.68,
+      "updated_ts": 1777919968,
+      "updated": "2026-05-05",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3509554159",
+      "title": "财富自由",
+      "brief": "开局加2000金币",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3509554159",
+      "category": "玩法机制",
+      "bucket": "玩法机制/财富自由",
+      "subscriptions": 11020,
+      "lifetime_subscriptions": 12565,
+      "views": 15849,
+      "favorited": 297,
+      "file_size_mb": 0.15,
+      "updated_ts": 1752754289,
+      "updated": "2025-07-17",
+      "tags": [
+        "Utilities",
+        "ONumerical Tuning"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489102038",
+      "title": "可选择哈桑写什么诗",
+      "brief": "现在哈桑写诗会问你的意见了，你可以自由决定他写什么诗。 搬运侵删。原作者：NinetyNine九十九 看到有人说mod冲突问题，可以手动安装解决。订阅mod下载之后，mod文件夹自带安装说明，根据说明手动安装即可。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489102038",
+      "category": "玩法机制",
+      "bucket": "玩法机制/可选择哈桑写什么诗",
+      "subscriptions": 7173,
+      "lifetime_subscriptions": 11784,
+      "views": 21881,
+      "favorited": 211,
+      "file_size_mb": 0.37,
+      "updated_ts": 1748432232,
+      "updated": "2025-05-28",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3491354824",
+      "title": "更多的梅姬：花中四君子",
+      "brief": "由于这场可怕的游戏带来了太多的麻烦，梅姬实在分身乏术，于是她的好姐妹们都前来帮忙了。模组新增了四个梅姬的分身，颜色不同，更容易区分彼此，且角色数值有所不同。可在命运商店选择是否启用。 PS：鼓励法拉杰时如果同时放入两个梅姬会出现bug导致事件跳过且法拉杰不会得到数值提升。另有“一起鼓励法拉杰”mod可以弥补这个bug，但会与未来视mod冲突。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3491354824",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/更多的梅姬花中四君子",
+      "subscriptions": 5206,
+      "lifetime_subscriptions": 6038,
+      "views": 15666,
+      "favorited": 224,
+      "file_size_mb": 3.48,
+      "updated_ts": 1748789205,
+      "updated": "2025-06-01",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489465993",
+      "title": "追随者全都要",
+      "brief": "增加了“济济一堂”作为开局选项，选择即可拥有法拉杰和三奴隶. 兼容性提示：如果您安装了其它更改这一选项的mod（如艾德的all图mod），请将本mod优先级设为最高（如果其它mod来自创意工坊），或前往Nexus的本mod下载页面下载并按照里面打包的教程手动安装本mod（如果其它mod也是手动安装的，如艾德的all图mod），请在安装完其它手动安装的mod之后再手动安装本mod的文件。 Nexus链接(含预览图）：https://www.nexusmods.com/sultansgame/mods/14 I",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489465993",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 3687,
+      "lifetime_subscriptions": 4602,
+      "views": 8734,
+      "favorited": 143,
+      "file_size_mb": 0.68,
+      "updated_ts": 1748485849,
+      "updated": "2025-05-29",
+      "tags": [
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.8,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3491355722",
+      "title": "Sultan Card Creation & Destruction - 苏丹卡的制作及销毁",
+      "brief": "免金币版： 苏丹卡的制作及销毁（免金币版） 新增初始地点：制作苏丹卡，或花重金折断。 （比如现在可以开局额外选择一张金奢靡，也不会因为无意间用完剧情需要的卡牌而卡档了！） - 新增的苏丹卡不包含在女术士卡牌内，且参与7日倒计时！ 注意：可以直接在现有存档使用。但禁用前，必须先用主角和妻子进行一遍地点仪式，地点消失后再去mod管理禁用即可。 --- 直接订阅当前版本是没问题的，但是如果更新前就订阅的档，这次的更新会导致冲突坏档，这个实在是没办法避免，我这边先滑跪了！（也可以参考留言板来救回坏档） 有bug可以",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3491355722",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/sultancard",
+      "subscriptions": 3498,
+      "lifetime_subscriptions": 4461,
+      "views": 9513,
+      "favorited": 142,
+      "file_size_mb": 5.52,
+      "updated_ts": 1748930512,
+      "updated": "2025-06-03",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": [
+          "config",
+          "json",
+          "streamingassets",
+          "i18n",
+          "存档"
+        ]
+      },
+      "score": 85.8,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3485192142",
+      "title": "奈费勒剧情拓展 鹦过留痕",
+      "brief": "解决奈老师无法帮忙消除猜忌的问题。 Bug反馈及剧情讨论请加Q群：376102929，steam上的评论可能看不及时，群内也会发送mod更新通知。 以下是mod相关事件攻略： 消除猜忌事件的触发条件： 1.手里有一张苏丹的猜忌且倒计时小于七天。 2.在密会中取得奈费勒的信任（你去了密会且没拿他消卡）。 3.奈费勒存活且闲置。 4.奈费勒没帮你消过猜忌。 5.火焰大王没选煽动或神之恩没全选密教。 理论上满足条件后会自动弹出，并且在地图上生成事件。如果事件触发后采取了其他方式消除猜忌，则事件会自动关闭，之后满足",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485192142",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/奈费勒剧情拓展鹦过留",
+      "subscriptions": 1000,
+      "lifetime_subscriptions": 1463,
+      "views": 3418,
+      "favorited": 57,
+      "file_size_mb": 0.61,
+      "updated_ts": 1774932535,
+      "updated": "2026-03-31",
+      "tags": [
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3690642525",
+      "title": "血的纠缠（贵妇游牧民共存）",
+      "brief": "1.“血的妆造”事件触发附加条件（当手中有杀戮卡的时候才会触发） 2.贵妇娜依拉和游牧民领袖古利斯不完全冲突，有共存结局 放入铜杀戮会出现新的三种结局：①娜依拉死亡；②娜依拉、古利斯和“你”3p；③娜依拉和“你”1v1",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3690642525",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/血的纠缠贵妇游牧民共",
+      "subscriptions": 2021,
+      "lifetime_subscriptions": 2526,
+      "views": 4439,
+      "favorited": 48,
+      "file_size_mb": 0.33,
+      "updated_ts": 1776837501,
+      "updated": "2026-04-22",
+      "tags": [
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3736852143",
+      "title": "闪电侠图图",
+      "brief": "主角亲自参与的仪式（俺寻思类除外），不再占用回合等待，放入卡牌后当场结算。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3736852143",
+      "category": "玩法机制",
+      "bucket": "玩法机制/闪电侠图图",
+      "subscriptions": 1712,
+      "lifetime_subscriptions": 2117,
+      "views": 5893,
+      "favorited": 30,
+      "file_size_mb": 3.47,
+      "updated_ts": 1786208606,
+      "updated": "2026-08-09",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3587007262",
+      "title": "Attribute Display MOD (Intelligence Card)",
+      "brief": "在卡片上显示对应属性「秘密/洞察/机遇/内幕/预兆/战术/秘氛」。 【替换图片】 ・1_item_10.png ・1_item_12.png ・2000032.png ・2000033.png ・2000034.png ・2000035.png ・2000036.png ・2000419.png",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3587007262",
+      "category": "玩法机制",
+      "bucket": "玩法机制/attributed",
+      "subscriptions": 3358,
+      "lifetime_subscriptions": 4018,
+      "views": 8951,
+      "favorited": 69,
+      "file_size_mb": 0.37,
+      "updated_ts": 1760463476,
+      "updated": "2025-10-15",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489198452",
+      "title": "【中型剧情扩展】给奈费勒传信",
+      "brief": "奈费勒在密会时说有需要的时候就给他传信——这可是他自己说的。 1.在不放苏丹卡的情况下与奈费勒完成密会，将获得一张“谋反的意图”。将其放入俺寻思，开启事件【给奈费勒送信】。 2.目前可以给奈费勒送的东西包括：金币、情报、装备、奇珍/双头龙、菜品、有阅读智慧要求的书、一截斩断的绳索、革命的计划、符合奈费勒品质的苏丹卡各一次。将触发不同剧情和效果，欢迎探索。 3.革命的计划送信分支将获得一张士气卡，使用方法是：用【革命的计划】改朝换代，后续【誓师】事件中，将自动检测手牌中的【士气】卡，触发阿尔图的讲话，获得效果",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198452",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/中型剧情扩展给奈费勒",
+      "subscriptions": 2810,
+      "lifetime_subscriptions": 3427,
+      "views": 5703,
+      "favorited": 248,
+      "file_size_mb": 0.94,
+      "updated_ts": 1753508802,
+      "updated": "2025-07-26",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.2,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3514011697",
+      "title": "新角色：柳泠烟",
+      "brief": "此mod包含一张新的角色卡牌【柳泠烟】及她的相关【支线剧情】，持续更新中。 【角色介绍】 她来自吟游诗人传闻中的“极东之地”——丝绸尽头的古国。她并非苏丹后宫的女宠，也并非欢愉之馆的头牌，但惊人的美貌却流传在坊间的传闻之中。她的一曲“东风破雪”惊艳满堂，连苏丹也为之驻足。自此，她的身影便频繁出现在宫廷密谈、酒宴献舞，甚至外交使节的私宴之中，人称“东风魅影”。 【卡牌基本信息】 价格：0（命运商店兑换）, 体魄: 2, 魅力: 5, 智慧: 2, 女性: 1, 贵族: 1, 隐匿: 2, 社交: 3, 纯色材",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3514011697",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/新角色柳泠烟",
+      "subscriptions": 2630,
+      "lifetime_subscriptions": 3587,
+      "views": 9255,
+      "favorited": 111,
+      "file_size_mb": 0.59,
+      "updated_ts": 1752344741,
+      "updated": "2025-07-13",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 85.2,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3490327036",
+      "title": "伊曼线扩充2.0",
+      "brief": "一个以伊曼为中心的剧情补充mod。已更新的功能： 1、新增了阶梯密教伊曼晋升处刑文本； 2、伊曼可以消除妻子的不满了（伊曼是密教徒时有差分）； 3、促成交欢放入伊曼的剧情修改（可以在娜姐面前做了）； 4、新增了伊曼和新月出去玩的文本； 5、新增使用密教徒伊曼消妻子不满之后，被妻子杀死的事件（需要检定体魄）； 6、恶臭的阁楼不会吸附伊曼和塞里曼了； 7、果实事件，密教伊曼和盖斯在密教4级思潮条件下可以担任宰相了，没有密教徒标签的拜玲耶无法再担任宰相；密教伊曼在正教4级思潮条件下无法担任宰相； 8、受孕事件，密",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490327036",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/伊曼线扩充20",
+      "subscriptions": 2806,
+      "lifetime_subscriptions": 3427,
+      "views": 5865,
+      "favorited": 189,
+      "file_size_mb": 2.23,
+      "updated_ts": 1752671468,
+      "updated": "2025-07-16",
+      "tags": [
+        "lternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3498703613",
+      "title": "更美好的贤者之国 后日谈补充",
+      "brief": "解决贤者之国后日谈太少的问题。 新增了阿里木、鲁梅拉、娜依拉、阿萨尔、玛希尔、艾迪勒和阿尔图的贤者之国后日谈，写得很理想化，因为私心是想让所有人都获得幸福，具体触发条件可见攻略文档。 目前兼容一切，但如果其他人也新增了贤者之国同人物后日谈的话可能会导致两个后日谈同时出现。 攻略文档： https://docs.qq.com/sheet/DR09DTVFYdGxmVXJ5?u=81108ac89d8c45ef9ef2984321e13722\\u0026nlc=1\\u0026tab=BB08J2",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498703613",
+      "category": "修复优化",
+      "bucket": "修复优化/更美好的贤者之国后日",
+      "subscriptions": 1016,
+      "lifetime_subscriptions": 1353,
+      "views": 1908,
+      "favorited": 58,
+      "file_size_mb": 0.06,
+      "updated_ts": 1775718045,
+      "updated": "2026-04-09",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.7,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3531512601",
+      "title": "心灵之战与初梦的仪式优化",
+      "brief": "《初梦》执行时间0回合。新增心灵之战十六，《心灵之战》从限时3天完成延长到无限且执行时间0回合 （已兼容进整合版，已安装整合版的朋友请勿重复安装此Mod）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3531512601",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 2130,
+      "lifetime_subscriptions": 2741,
+      "views": 3401,
+      "favorited": 63,
+      "file_size_mb": 1.26,
+      "updated_ts": 1777975598,
+      "updated": "2026-05-05",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.6,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3489198725",
+      "title": "3.01 只因龙就在那里（阿迪莱线）",
+      "brief": "1.效果： ①新增与阿迪莱结婚并共同屠龙的独立、全新线路 ②新增阿迪莱有关的一系列收服、成长与屠龙线路中的情感描写 ③新增仪式“在家行淫”中阿迪莱的纵欲事件 2.攻略： ①阿迪莱收服有关方法与原版无异 ②触发屠龙线的前期事件与原版无异，直到仪式“战士不需要的东西”开始出现分歧 ③仪式“酒与肉”虽然不影响后续路线，但选择独自招待有完全全新且更符合后续的剧情与奖励 ④仪式“战士不需要的东西”中选择主角与阿迪莱成婚则正式开启MOD线 ⑤事件“梦中考验”中选择新增的第五选项会有完全全新且更符合后续的剧情与奖励 ⑥事",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198725",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/301只因龙就在那里",
+      "subscriptions": 2526,
+      "lifetime_subscriptions": 4076,
+      "views": 3075,
+      "favorited": 47,
+      "file_size_mb": 0.92,
+      "updated_ts": 1756453143,
+      "updated": "2025-08-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 84.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3517267562",
+      "title": "CatWorldUI",
+      "brief": "✧✧✦✦✧✧✦✦✧✧✦✦✧✧✦✦ ✦ UI 替换 MOD ✧ ✧✧✦✦✧✧✦✦✧✧✦✦✧✧✦✦ 食用说明 订阅本MOD，确认下载完成 打开游戏标题界面，点击左下角的小扫帚 开启本MOD，安装完成。 ✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧ 猫咪UI修改，MOD本身无CP属性 此MOD为爱发电，禁止盗卖 需要会动的巧克力猫+猫咪界面替换请移步主页另外一个手动安装包（09.01没做完） ✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3517267562",
+      "category": "美术立绘",
+      "bucket": "美术立绘/catworldui",
+      "subscriptions": 1801,
+      "lifetime_subscriptions": 2124,
+      "views": 9994,
+      "favorited": 140,
+      "file_size_mb": 10.63,
+      "updated_ts": 1756714153,
+      "updated": "2025-09-01",
+      "tags": [
+        "Appearance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.4,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3560741459",
+      "title": "镜灵剧情拓展和难度调整",
+      "brief": "主要实现了: ·重复开启镜灵剧情类似全都要的功能 ·丰富了可以映照的追随者 ·允许映照装备、情报、金币或淫具 ·允许超时重启映照 ·【诡异的镜子】和【映像】不过天 ·【你的名字】只要一点检定就可以过 ·小筹诗人第一问不要求激情 ·小筹智者第一问只要2点智慧就算聪明人，战士第一问只要2点战斗就算战士 ·【书库辖员】只要检定1点通过就有两本书，没通过只给一本，并且只需要3天就有结果 ·【金币巡回】给150个小筹的金币，之后每3天给10个 目前就这些功能性的，想看什么后续更新就在评论区跟我说吧…… P.S.增加的",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3560741459",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/镜灵剧情拓展和难度调",
+      "subscriptions": 1818,
+      "lifetime_subscriptions": 2380,
+      "views": 6547,
+      "favorited": 79,
+      "file_size_mb": 6.98,
+      "updated_ts": 1758104111,
+      "updated": "2025-09-17",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.3,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3757270655",
+      "title": "老朋友",
+      "brief": "重置苏丹卡时间、增加苏丹卡重抽次数、销毁与制作苏丹卡，你可以对苏丹卡为所欲为。你才是这个游戏的玩家！ 0回合仪式，可以在命运商店选择是否开启。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3757270655",
+      "category": "玩法机制",
+      "bucket": "玩法机制/老朋友",
+      "subscriptions": 1553,
+      "lifetime_subscriptions": 1737,
+      "views": 3191,
+      "favorited": 49,
+      "file_size_mb": 0.35,
+      "updated_ts": 1783145914,
+      "updated": "2026-07-04",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3494882225",
+      "title": "慢性子的游戏",
+      "brief": "这是一个减缓游戏节奏的mod，适合各位一着急就宕机的慢性子新手玩家。 1. 【狮子小开口】：租给异国商人的房间全面涨价1金币。 2. 【勤俭持家的妹妹】：“阿图娜尔的请求”全面降低要求。 3. 【黑市监管员】：赃物商人不再贩卖石等级装备。 4. 【法图娜你先别急】：“城外的骚乱”等待回合上升至7回合，成功后获得道具“咒文发梳”。 5. 【心意得到位】：\\\"袭击者的巢穴\\\"事件成功后，获得“智慧宝珠”。 6. 【凶狮你也别急】：“袭杀凶狮”的等待回合上升至7回合。 7. 【不差这一口】：\\\"山狮最后的索求\\\"的等待回",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3494882225",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/慢性子的游戏",
+      "subscriptions": 2696,
+      "lifetime_subscriptions": 3527,
+      "views": 7840,
+      "favorited": 134,
+      "file_size_mb": 0.19,
+      "updated_ts": 1749313627,
+      "updated": "2025-06-08",
+      "tags": [
+        "Numerical Tuning",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489171354",
+      "title": "抄书匠和赝品匠",
+      "brief": "用于复制书籍和装备。 抄书匠 前置条件 买光书店的书导致书店关门，第二天书店老板会留下小纸条（弹窗），然后找到抄书店。 功能 给钱就可以复制书籍，给抄书匠的报酬固定为2金币，材料费根据书籍稀有度变化：石书籍：1金币；铜书籍：2金币；银书籍：3金币；金书籍：4金币。可以派追随者前往协助，需检定智力，若成功数超过5则退还2金币，并增加1智慧。如果派鲁梅拉去，则直接跳过检定并判定为成功。 时限 抄书耗时1天，等待时间无限，重复次数无限。 赝品匠 前置条件 舍馆升级2次，第二天阿里木会上门（无论是否进队，弹窗），然",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489171354",
+      "category": "玩法机制",
+      "bucket": "玩法机制/抄书匠和赝品匠",
+      "subscriptions": 3149,
+      "lifetime_subscriptions": 4135,
+      "views": 5513,
+      "favorited": 135,
+      "file_size_mb": 0.44,
+      "updated_ts": 1748442415,
+      "updated": "2025-05-28",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 84.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3707845869",
+      "title": "阿图娜尔剧情线恢复旧版",
+      "brief": "开启后一键恢复到2026.3.31升华之战更新前的阿图娜尔故事线版本，无需额外操作。旧版剧情线具体可见wiki页面【阿图娜尔旧版人物事件】。不过，仍然需要在命运商店购买过舞姬后才能正常开启。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3707845869",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/阿图娜尔剧情线恢复旧",
+      "subscriptions": 1603,
+      "lifetime_subscriptions": 1818,
+      "views": 6352,
+      "favorited": 77,
+      "file_size_mb": 0.44,
+      "updated_ts": 1776341891,
+      "updated": "2026-04-16",
+      "tags": [
+        "Alternative Storyline",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3497520287",
+      "title": "司辰白伊与漫宿飞升",
+      "brief": "【本mod中的内容基于《密教模拟器》的世界观】 来自漫宿的一位司辰愿意向你伸出援助之手。增加了一位额外的角色：白伊，以及更多相关内容。 mod内容 关于白伊：不会死亡，能无限次重置苏丹卡的时间，能为你提取乙太、写作书籍，或者为追随者赐福，是一位很好的帮手。需要她帮助时，拖入俺寻思当中即可。 白伊拥有专属的装备和书籍。专属装备包含司辰之笔和白伊的手提包，可以在命运商店启用；专属书籍在让她写书时通过特殊条件触发。 事件更改：白伊赐福鲁梅拉后，在星灵之夜飞升线获得星灵的同时鲁梅拉会留下来，与原作有文本差分。 下一",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3497520287",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/司辰白伊与漫宿飞升",
+      "subscriptions": 2649,
+      "lifetime_subscriptions": 3374,
+      "views": 5181,
+      "favorited": 126,
+      "file_size_mb": 4.5,
+      "updated_ts": 1751616886,
+      "updated": "2025-07-04",
+      "tags": [
+        "CHARACTERS",
+        "Utilities",
+        "Equipment",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3496592034",
+      "title": "milk苏丹的男人裸露立绘",
+      "brief": "成人向的立绘替换，替换一些男性角色立绘，禁止未成年订阅下载 注意：预览图是为了过审，实际上更加“露骨”，慎重下载",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496592034",
+      "category": "美术立绘",
+      "bucket": "美术立绘/milk苏丹的男人裸",
+      "subscriptions": 7231,
+      "lifetime_subscriptions": 9526,
+      "views": 15349,
+      "favorited": 346,
+      "file_size_mb": 14.07,
+      "updated_ts": 1749562493,
+      "updated": "2025-06-10",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.7,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3485192132",
+      "title": "奈费勒剧情拓展 梦想改造家",
+      "brief": "解决无法用奈老师消除奢靡卡、无法给奈老师装修房子和无法邀请奈老师来家里住的问题。 以下是mod相关事件攻略： 给奈老师修房子事件的触发条件： 1.手里有一张任意品级奢靡苏丹卡。 2.奈费勒存活。 3.奈费勒不是大敌。 理论上在满足条件抽到卡的第二天会自动弹出，并且在地图上生成长期事件，随时都可以去给他搞装修。 PS：如果运行这个事件的时候奈老师已经死了or成为大敌，会折不掉卡但有特殊文本。 正常放入金币的话事件结束后会折掉苏丹卡，并根据你放入的苏丹卡品级增加对应的权势/善名/恶名/谗言/奈老师的反对。 奈老",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485192132",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/奈费勒剧情拓展梦想改",
+      "subscriptions": 1103,
+      "lifetime_subscriptions": 1580,
+      "views": 3479,
+      "favorited": 59,
+      "file_size_mb": 0.65,
+      "updated_ts": 1768210393,
+      "updated": "2026-01-12",
+      "tags": [
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.7,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3563305933",
+      "title": "看书优化：聚众读书",
+      "brief": "当手牌中至少有一本读物，三名追随者时，开启仪式“聚众读书”，最多支持9个人同时看一本书。 每本书看过的人不能再看。 参与者对应属性总和要大于等于书籍要求才能阅读。 如果参与者中有爱读书的少女则无视属性要求。 聚众读书不会增加灵视。 如果想看不同角色读书的反应差分，请用原版读书。 冒险书、只加灵视的书以及其它个别书无法聚众阅读。 如果订阅了我的【看书优化：阅后不焚】或者【看书优化：量子速读，阅后不焚】的玩家不必再订阅此mod，已整合此功能。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3563305933",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 2119,
+      "lifetime_subscriptions": 2951,
+      "views": 6823,
+      "favorited": 44,
+      "file_size_mb": 0.65,
+      "updated_ts": 1757178352,
+      "updated": "2025-09-07",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.6,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3561363960",
+      "title": "双胞胎改名",
+      "brief": "开局出现事件，可以将双胞胎放入改名。 将任意主角放入第二槽可以永久关闭事件，防止在地图上占位置。 如果安装了其他支持的mod，请把event和rite中的对应代码解除注释。 支持“葫芦七兄弟” 支持“我全都要”系列中的“我” 如果需要支持其他mod中的分身，请自行修改代码或在创意工坊留言。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3561363960",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/双胞胎改名",
+      "subscriptions": 3296,
+      "lifetime_subscriptions": 3874,
+      "views": 7004,
+      "favorited": 108,
+      "file_size_mb": 0.48,
+      "updated_ts": 1756910803,
+      "updated": "2025-09-03",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3531512406",
+      "title": "兼容性升级！随时随地无限获取自选苏丹卡",
+      "brief": "9.18日更新： 1、mod源文件已进行改版，MOD内所有文件均是采用新建，兼容任何MOD 前置条件：需要先去命运商店解锁，然后放入按寻思使用 选牌术，放入按寻思，可无限自选出自己需要的种类、品级的苏丹卡（但是这些苏丹卡属于额外多出来的，不计入牌盒）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3531512406",
+      "category": "修复优化",
+      "bucket": "修复优化/兼容性升级随时随地无",
+      "subscriptions": 2414,
+      "lifetime_subscriptions": 3253,
+      "views": 6090,
+      "favorited": 59,
+      "file_size_mb": 0.52,
+      "updated_ts": 1765185001,
+      "updated": "2025-12-08",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Utilities",
+        "Romantic Content",
+        "Equipment",
+        "Numerical Tuning",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "需要先",
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 83.5,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489198512",
+      "title": "2.13 装备购买数量无限制",
+      "brief": "1.效果：装备购买数量不再限制为28件，而是无上限 2.题外话： ①原版装备其实有49件，但是限制购买28件，然后商店就不再刷新，在诸如升级科学怪人的情况下武器什么的可能会捉襟见肘，或者前期买过渡装备比较多的话后期也不好处理 ②其实是为了配合我装备扩展类的MOD，比如后续可能推出的更多装备（对原版废案的再利用），总之先写出来这个MOD吧",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198512",
+      "category": "玩法机制",
+      "bucket": "玩法机制/213装备购买数量无",
+      "subscriptions": 5062,
+      "lifetime_subscriptions": 6994,
+      "views": 4837,
+      "favorited": 116,
+      "file_size_mb": 0.71,
+      "updated_ts": 1748445899,
+      "updated": "2025-05-28",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489519621",
+      "title": "改革者+下冥府+是苏丹（阿豹三合一）",
+      "brief": "【重要提示：开始游戏前请务必先在命运商店启动“基建者开局”选项。由于官方创意工坊暂时不支持直接修改开局文件，因此用这个方式曲线救国实现女主开局。】 1、MOD主体是《改革者》女主基建，社科魔幻主题的DLC，以奥斯曼/泛阿拉伯/泛伊斯兰地区为杂糅原型但是架空魔改很多，希望世界史爱好者/种田文爱好者/任何有权力欲的玩家都能从中找到乐趣。可以简单理解为“魔法少女凯末尔”，这一次阿尔图不再是阿尔图，而是阿玛尔。你是一个激进的改革派，嫁给了自己的贵族追随者法拉杰，他是全心支持你的贤内助。守寡的青梅竹马，梅姬，也住在你",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489519621",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/改革者下冥府是苏丹阿",
+      "subscriptions": 2303,
+      "lifetime_subscriptions": 3049,
+      "views": 8260,
+      "favorited": 278,
+      "file_size_mb": 6.7,
+      "updated_ts": 1750308286,
+      "updated": "2025-06-19",
+      "tags": [
+        "Characters",
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.3,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3643506929",
+      "title": "ランダムイベント透視MOD",
+      "brief": "ランダムイベントの選択肢に結果を直接表示します。（日本語）◆選択結果を大体知っている周回プレイヤー向けです。名声の増減、発生イベント、獲得アイテムを全て表示します。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3643506929",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ランダムイベント透視",
+      "subscriptions": 2133,
+      "lifetime_subscriptions": 2793,
+      "views": 12622,
+      "favorited": 68,
+      "file_size_mb": 0.22,
+      "updated_ts": 1768053258,
+      "updated": "2026-01-10",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3763470729",
+      "title": "大部分腳色立繪更換裸露版本",
+      "brief": "大部分腳色立繪更換裸露版本",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3763470729",
+      "category": "玩法机制",
+      "bucket": "玩法机制/大部分腳色立繪更換裸",
+      "subscriptions": 1341,
+      "lifetime_subscriptions": 1740,
+      "views": 10736,
+      "favorited": 33,
+      "file_size_mb": 28.44,
+      "updated_ts": 1783994072,
+      "updated": "2026-07-14",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3702360841",
+      "title": "法里斯恋爱拓展",
+      "brief": "因为特别喜欢法里斯所以制作了这个mod。法里斯×阿尔图，主角受向。中型剧情Mod，有车，在这个Mod中你将获得两个犬牙饰品、法里斯的武器骑兵之刃以及其它奖励，随着剧情的推进你可以和法里斯结成伴侣，剧情的最后可选择一只你喜欢的狗狗领养。 因为“新月升起”一般进行到游戏中后期，所以建议尽早完成法里斯剧情线。 部分任务检定失败会有断线风险，部分任务检定成功会比失败拥有更好结果。 剧情介绍与攻略： 1、 “最后的赛狗”事件，“新月升起”后3回合触发，法里斯获得命运的羁绊， 1回合后触发“苏丹的诘问”。 2、苏丹找你",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3702360841",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/法里斯恋爱拓展",
+      "subscriptions": 788,
+      "lifetime_subscriptions": 876,
+      "views": 1675,
+      "favorited": 37,
+      "file_size_mb": 3.66,
+      "updated_ts": 1775625435,
+      "updated": "2026-04-08",
+      "tags": [
+        "Alternative Storyline",
+        "Equipment",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3499608868",
+      "title": "快速阅读",
+      "brief": "读书仪式将立即执行，无需等待一回合 如果您在使用过程中发现了问题，请在留言中反馈，我将尽快解决 如果觉得好用，请点赞吧~",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3499608868",
+      "category": "玩法机制",
+      "bucket": "玩法机制/快速阅读",
+      "subscriptions": 6565,
+      "lifetime_subscriptions": 7940,
+      "views": 11679,
+      "favorited": 162,
+      "file_size_mb": 1.15,
+      "updated_ts": 1749958405,
+      "updated": "2025-06-15",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3513592793",
+      "title": "奈布哈尼剧情拓展：另一个红头发的银妃",
+      "brief": "简介：助力好兄弟奈布哈尼成为苏丹侧室，或者留作自己的侧室。 抱歉因为个人原因晚了一周。MOD已更新，攻略已投稿花右BOT“女骑士的一千零一夜”，预计将在24小时内发布，祝游戏愉快！ 【致谢】 美术：夜、椒， 文案：澹、缪， 程序：缪， 任何游戏疑问均可留言",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3513592793",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/奈布哈尼剧情拓展另一",
+      "subscriptions": 3251,
+      "lifetime_subscriptions": 3906,
+      "views": 9224,
+      "favorited": 249,
+      "file_size_mb": 8.53,
+      "updated_ts": 1755844731,
+      "updated": "2025-08-22",
+      "tags": [
+        "Utilities",
+        "Romantic Content",
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Original Creation",
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.8,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489083275",
+      "title": "第六夜的流沙✦索引",
+      "brief": "此MOD没有任何内容，仅供索引 CG需要修改本地文件，加群获取CG懒人包↓ 《第六夜的流沙》mod裙号558391474 请在 商店-商店偏好 里把成人内容全勾上，再搜索《第六夜的流沙》 端午节限定粽子在下方↓ 对他使用双头龙吧（命运商店打开节日限定开关） 第六夜的流沙（端午卡已禁用，明年启用） MOD作者： 创意工坊：落小音同学 小红书：影子",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489083275",
+      "category": "玩法机制",
+      "bucket": "玩法机制/第六夜的流沙✦索引",
+      "subscriptions": 3070,
+      "lifetime_subscriptions": 4602,
+      "views": 16778,
+      "favorited": 188,
+      "file_size_mb": 0.38,
+      "updated_ts": 1749283064,
+      "updated": "2025-06-07",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489682968",
+      "title": "自动喂狮子",
+      "brief": "奢靡卡触发【喂养凶狮】的事件中自动吸附1金币，无需手动操作，但需要手中过日时至少有一枚金币才能自动吸附成功。如果过日时手中没金币需要手动喂一次。不触发该事件不会有效果。我的mod合集：https://steamcommunity.com/sharedfiles/filedetails/?id=3489853716",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489682968",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 4180,
+      "lifetime_subscriptions": 5644,
+      "views": 8773,
+      "favorited": 116,
+      "file_size_mb": 0.13,
+      "updated_ts": 1748551216,
+      "updated": "2025-05-30",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.7,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3489198500",
+      "title": "2.01 都是忠臣没有奸臣",
+      "brief": "1.效果： ①在仪式“阶梯”（封赏环节）中，10个位置都是晋升 ②例外：唯一一个可以罢黜的角色就是主角自己，只需要放在右侧即可 2.题外话： ①朕最喜欢就是最后一句“云在青天水在瓶”。你们这些人有些是云，有些是水，所做的事情不同而已，都是忠臣，没有奸臣。 ②万方有罪，罪在朕躬！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198500",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/201都是忠臣没有奸",
+      "subscriptions": 3490,
+      "lifetime_subscriptions": 5050,
+      "views": 4551,
+      "favorited": 81,
+      "file_size_mb": 0.78,
+      "updated_ts": 1756453095,
+      "updated": "2025-08-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Equipment",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.7,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3500636536",
+      "title": "Jabami",
+      "brief": "Jabami A dazzling new character card inspired by the manga Kakegurui. Jabami is a Gambling Mistress of the empire, famed for her extraordinary talent to win thousands of gold coins. Her charm conceals a dangerous gambling addiction, making her skill both a",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3500636536",
+      "category": "玩法机制",
+      "bucket": "玩法机制/jabami",
+      "subscriptions": 532,
+      "lifetime_subscriptions": 852,
+      "views": 6154,
+      "favorited": 51,
+      "file_size_mb": 4.11,
+      "updated_ts": 1774962589,
+      "updated": "2026-03-31",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3492493915",
+      "title": "Sultan Card Creation & Destruction (Gold-Free Ver.) - 苏丹卡的制作及销毁（免金币版）",
+      "brief": "（这个版本是做给主为通不同剧情结局的玩家，所以取消了金币的消耗。） 正常版： 苏丹卡的制作及销毁 新增初始地点：制作苏丹卡，或折断。 （比如现在可以开局额外选择一张金奢靡，也不会因为无意间用完剧情需要的卡牌而卡档了！） - 新增的苏丹卡不包含在女术士卡牌内，且参与7日倒计时！ 注意：可以直接在现有存档使用。但禁用前，必须先用主角和妻子进行一遍地点仪式，地点消失后再去mod管理禁用即可。 --- 有bug可以继续留言。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3492493915",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/sultancard",
+      "subscriptions": 2977,
+      "lifetime_subscriptions": 3591,
+      "views": 6399,
+      "favorited": 110,
+      "file_size_mb": 5.52,
+      "updated_ts": 1748933912,
+      "updated": "2025-06-03",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config",
+          "json",
+          "streamingassets",
+          "i18n",
+          "存档"
+        ]
+      },
+      "score": 82.2,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3501148422",
+      "title": "爱弥丝特（防冲突版）",
+      "brief": "防冲突版 版本：1.1.2 【更新卡面数值选取】 “一位额外的角色卡。这位在无数个世界里都选择来到你身边的朋友，再一次站在了你这边。就算你不认识她了也没关系，要紧的是，她很漂亮，真的。” 【着重声明】 copyright 2025【岛屿桉树】 此产品在steam账户【Negai】下发布，账户【tanxi】拥有完整授权。禁止转载、二改。 此角色为作者@岛屿桉树的FF14衍生oc。也就是说，这个mod完全是【个人向mod】，并且后续会有【限制级内容】。完全是作者只考虑xp不考虑数值平衡等任何其他无关紧要情景下的",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3501148422",
+      "category": "玩法机制",
+      "bucket": "玩法机制/爱弥丝特防冲突",
+      "subscriptions": 2339,
+      "lifetime_subscriptions": 3126,
+      "views": 4364,
+      "favorited": 84,
+      "file_size_mb": 2.93,
+      "updated_ts": 1750095532,
+      "updated": "2025-06-17",
+      "tags": [
+        "Original Creation",
+        "CHARACTERS",
+        "Romantic Content",
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3495375394",
+      "title": "快脚阿鲁米娜入队剧情",
+      "brief": "一家子就是要整整齐齐，对快脚和阿鲁米娜的故事线进行了一些调整。 新增事件快脚的秘密，为作者自己的设定，作者的期望是让快脚和阿鲁米娜入队情节合理化。 前期事件不变，从赘婿的金币处改变。把快脚交给哲瓦德后，主角将快脚的秘密告诉了哲瓦德，交谈后决定两家一起举行婚礼。婚礼上如果放置了金色饰品，阿鲁米娜会升级。婚礼结束后，阿鲁米娜，阿木剌图斯入队，两人加哲瓦德获得命运的羁绊，阿鲁米娜的两件饰品也会拥有。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3495375394",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/快脚阿鲁米娜入队剧情",
+      "subscriptions": 2989,
+      "lifetime_subscriptions": 3838,
+      "views": 6057,
+      "favorited": 115,
+      "file_size_mb": 0.11,
+      "updated_ts": 1750074309,
+      "updated": "2025-06-16",
+      "tags": [
+        "Alternative Storyline",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.1,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3661018792",
+      "title": "逐火之旅(造反线大更新！！原创大型剧情MOD！！！！)",
+      "brief": "「不是只有英雄才能拯救世界」 「而是拯救了世界，所以才会被称为英雄」 …… 「但我们都知道，这世界早已无法拯救」 「可我们，还是必须成为『英雄』」 我毫无疑问，会选择「逐火之旅」！ -新增六个原创人物，大量原创剧情，在命运商店解锁楼主，跟他一起来一场「救世」的旅途吧！ -mod是剧情向的，文本很多，希望大家认真看，没什么特别的机制，难度也很轮椅！ 相关人物触发条件： 1.向往『救世』之人：在命运商店解锁人物，才能触发整个剧情！！后面的人物也需要他才能解锁！！刚需！！然后善名\\u003e=3权势\\u003e=1触发相",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3661018792",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/逐火之旅造反线大更新",
+      "subscriptions": 704,
+      "lifetime_subscriptions": 914,
+      "views": 3349,
+      "favorited": 51,
+      "file_size_mb": 5.69,
+      "updated_ts": 1770389088,
+      "updated": "2026-02-06",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "CHARACTERS",
+        "Romantic Content",
+        "Equipment"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3493121047",
+      "title": "农夫的援助",
+      "brief": "俺看你这地不错啊，能种！ 俺们农夫到哪都要种地！ 这是一个额外的金币获取方式。 攻略 当手牌金币小于15时，触发事件：农夫的援助，一位农夫送给你一包神秘的种子。开启仪式：开垦荒地。 开垦荒地：安排一名体魄大于4的人物负责开荒，毕竟种地需要体力！3回合结算，开启仪式耕耘之乐和神奇的出货箱。 耕耘之乐：自动吸附神秘种子，一旦种下可以一直收获果实。神秘种子就是这么神秘！但会因为是否安排人手看管农田而决定果实产量。注意！累计三次无人看管，农田会荒废，仪式消失！与黄金鸟一样是自动开启事件，千万要记得安排人啊。 神奇的",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3493121047",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/农夫的援助",
+      "subscriptions": 2145,
+      "lifetime_subscriptions": 2934,
+      "views": 5092,
+      "favorited": 96,
+      "file_size_mb": 0.18,
+      "updated_ts": 1749315786,
+      "updated": "2025-06-08",
+      "tags": [
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3524342839",
+      "title": "狼与秘药",
+      "brief": "· *注：本mod为 是SFW类别 含Furry角色的 微轻量级扩展包，当前仍在打磨，部分内容尚未实装（如完整剧情与特殊折卡文本），也可能存在部分bug，感谢反馈！ · *本mod仅在steam创意工坊发布，纯为爱发电，请勿通过任何付费渠道获取。 内容包含： 角色扩展 新增角色：莫陌—— 一只毛茸茸的药师，擅长制作各式各样的秘药消耗品。在命运商店启用即可获得。 背景： 莫陌是一位隐居在苏丹帝国边陲的药师，一个谜一般的奇特兽人。无人知晓她从何处来，又为何在此地游荡，更没人知道她的秘药学知识来自何方。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524342839",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/狼与秘药",
+      "subscriptions": 676,
+      "lifetime_subscriptions": 900,
+      "views": 2895,
+      "favorited": 47,
+      "file_size_mb": 4.99,
+      "updated_ts": 1771770292,
+      "updated": "2026-02-22",
+      "tags": [
+        "CHARACTERS",
+        "Original Creation",
+        "Balance",
+        "Furry"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 81.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3500083799",
+      "title": "逐火之旅(造反线大更新！！原创大型剧情MOD！！！！)",
+      "brief": "「不是只有英雄才能拯救世界」 「而是拯救了世界，所以才会被称为英雄」 …… 「但我们都知道，这世界早已无法拯救」 「可我们，还是必须成为『英雄』」 我毫无疑问，会选择「逐火之旅」！ -新增六个原创人物，大量原创剧情，在命运商店解锁楼主，跟他一起来一场「救世」的旅途吧！ -mod是剧情向的，文本很多，希望大家认真看，没什么特别的机制，难度也很轮椅！ 相关人物触发条件： 1.向往『救世』之人：在命运商店解锁人物，才能触发整个剧情！！后面的人物也需要他才能解锁！！刚需！！然后善名\\u003e=3权势\\u003e=1触发相",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3500083799",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/逐火之旅造反线大更新",
+      "subscriptions": 1745,
+      "lifetime_subscriptions": 2521,
+      "views": 5478,
+      "favorited": 168,
+      "file_size_mb": 5.69,
+      "updated_ts": 1751278212,
+      "updated": "2025-06-30",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Equipment",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3765055800",
+      "title": "白貓護衛",
+      "brief": "在命运商店新增一位可加入的追随者\\\"凱特\\\"，他是一位属于你的贴身护卫，你可以使唤他或是让他去保护你或你的追随者。 贴身护卫意指可以将它装备在其他追随者身上。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3765055800",
+      "category": "玩法机制",
+      "bucket": "玩法机制/白貓護衛",
+      "subscriptions": 905,
+      "lifetime_subscriptions": 1056,
+      "views": 3769,
+      "favorited": 20,
+      "file_size_mb": 0.66,
+      "updated_ts": 1784087216,
+      "updated": "2026-07-15",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3726781729",
+      "title": "锈湖精神健康和钓鱼中心",
+      "brief": "本mod拓展了锈湖相关卡牌和仪式，包括1位角色（劳拉）、7个大餐和2个特殊卡牌（黑白方块）。可能有对锈湖游戏设定理解不当、玩梗之处，敬请谅解。 =====玩法说明===== ①寻思大餐，开启对应仪式，可以提升追随者属性。置入【劳拉】会有额外加成。全部品尝后有限定成就。 ②寻思【黑方块】，开启对应仪式，可以冻结一张苏丹卡或者苏丹的猜忌这样有倒计时的卡牌。 ③寻思【白方块】，开启对应仪式，可以分解白方块并进行3次锈湖物品抽取或将其转化为【劳拉】。 ④每次折断苏丹卡后会进行1次锈湖物品抽取。 ⑤寻思【神秘三明治】",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3726781729",
+      "category": "玩法机制",
+      "bucket": "玩法机制/锈湖精神健康和钓鱼中",
+      "subscriptions": 377,
+      "lifetime_subscriptions": 438,
+      "views": 2434,
+      "favorited": 31,
+      "file_size_mb": 1.83,
+      "updated_ts": 1782894552,
+      "updated": "2026-07-01",
+      "tags": [
+        "Original Creation",
+        "Alternative Storyline",
+        "CHARACTERS",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3497178253",
+      "title": "星降之地——鲁梅拉小型剧情拓展",
+      "brief": "①鲁梅拉读书会事件添加新的选项，选择后鲁梅拉复仇和飞升线一起走。 ②鲁梅拉发现星灵咒文残卷事件添加第三选项，选择后对古语老师开启杀戮卡仪式。但是仅限一回合，如果没有进行仪式，古语老师会逃跑并增加谗言。 ③鲁梅拉的选择：星灵之夜选择赞颂未知的存在，选择主角和梅姬一起陪着鲁梅拉，鲁梅拉飞升后不离队，更改立绘、加贵族标签。 设定是鲁梅拉在星灵之夜返回天上后与天上的朋友们相见，朋友们听了鲁梅拉的故事，决定用十字星为信标，随时帮她降下力量。 有bug欢迎反馈。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3497178253",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/星降之地——鲁梅拉小",
+      "subscriptions": 2356,
+      "lifetime_subscriptions": 3111,
+      "views": 4872,
+      "favorited": 132,
+      "file_size_mb": 0.41,
+      "updated_ts": 1749656806,
+      "updated": "2025-06-11",
+      "tags": [
+        "Balance",
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.1,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3639908971",
+      "title": "Grand Escape",
+      "brief": "明明都有命运的羁绊却因逃离时带不下要纠结谁去谁留？🥺 本模组将逃离时可跟随你的追随者由7人增加至12人。注意仍需要命运的羁绊！ 作者本人玩得不多，还没遇到过超过12个命运的羁绊的情况。若有需求可留言。 ⚠️注意：需在仪式“出发！”生成前启用该mod，若仪式生成后再启用会导致仪式点击无响应。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3639908971",
+      "category": "玩法机制",
+      "bucket": "玩法机制/grandescap",
+      "subscriptions": 1458,
+      "lifetime_subscriptions": 1661,
+      "views": 3343,
+      "favorited": 51,
+      "file_size_mb": 0.93,
+      "updated_ts": 1768082003,
+      "updated": "2026-01-11",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489198719",
+      "title": "2.02 渐进改革派（开场全都要）",
+      "brief": "1.效果：所有的开场演出时都可以选择全都要 2.题外话：在内阁的一次会议上，宰相阿卜德突然说：“下面请认为应当废除奴隶制的坐到议事厅的左边，认为应当保留奴隶制的坐到议事厅右边。”少数几个贵族跟着奈费勒坐到了左边，大多数贵族跟着阿卜德坐到了右边，只有一个人在中间站着不动。阿卜德皱了皱眉：“你到底认为废除奴隶制好还是保留奴隶制好？”那人回答：“我认为废除奴隶制好，但我身边的奴隶却总是有增无减。”阿卜德慌忙说：“那您赶快坐到王座上来，苏丹陛下。”",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198719",
+      "category": "玩法机制",
+      "bucket": "玩法机制/202渐进改革派开场",
+      "subscriptions": 2815,
+      "lifetime_subscriptions": 4418,
+      "views": 3227,
+      "favorited": 64,
+      "file_size_mb": 0.72,
+      "updated_ts": 1748535249,
+      "updated": "2025-05-30",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Balance",
+        "Equipment",
+        "Utilities",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3531511302",
+      "title": "0回合读书、读诗、陪新月玩",
+      "brief": "除了老版本的的54本书，还有新版本新增的蛇之国 ，天牛之学与小筹的《此岸彼岸》的优化。 哈桑的四种诗在加上新月的小狗与月亮之诗也全部0回合、哈桑跟新月去玩0回合 （已整合至未来视版本，已安装整合未来视版本的朋友请勿重复安装此Mod）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3531511302",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 2870,
+      "lifetime_subscriptions": 3765,
+      "views": 4749,
+      "favorited": 77,
+      "file_size_mb": 1.08,
+      "updated_ts": 1757749051,
+      "updated": "2025-09-13",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Utilities",
+        "Romantic Content",
+        "Equipment",
+        "Numerical Tuning",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.0,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3490969229",
+      "title": "狗老爷",
+      "brief": "你是谁？请支持狗老爷！ （6/28更新：如与旧存档冲突，请前往创意工坊下载之前的版本） 【1.0.2版本】 1.命运商店新增狗老爷的世袭爵位，购买后可用来册封一只狗狗（新月或者复生月牙），会给狗狗加饰品槽位和属性，并给法里斯加支持 2.复生月牙事件修改，消耗世袭头衔可以救回新月，让新月和复生月牙都入手牌 3.法里斯果实晋升的差分 ———————— 本次更新内容： 1.现在新月晋升后会更换专属立绘 2.更改了所有的原创仪式id，使用了独立仪式“犬之梦”来替换俺寻思文件，以防止mod冲突 3.将新月放入“犬之梦",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490969229",
+      "category": "美术立绘",
+      "bucket": "美术立绘/狗老爷",
+      "subscriptions": 1701,
+      "lifetime_subscriptions": 2188,
+      "views": 5585,
+      "favorited": 115,
+      "file_size_mb": 0.9,
+      "updated_ts": 1751058011,
+      "updated": "2025-06-28",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 80.9,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3489137801",
+      "title": "加强版合集",
+      "brief": "目前我做的MOD功能内容： 加强版： 1.主角加强 2.更多的装备 3.金色梅姬,金色法拉杰加强 4.额外的房产+1 5.更多的装备 6.原创了三个装备 天道戒 天道斗篷 天道之刃 7.原创了5个神明作为追随者，之后会原创神明的专属剧情，目前的思路是根据苏丹卡设定 弑神（金杀戮）纵欲（与神生孩子）奢靡（被神赐予祝福）征服（拉入同伴），命运商店直接开始就是自带进同伴 8.生命权杖 9.一笔财富加强 10.人间猫猫（我自己的猫，做成和贝姬夫人一样的效果） 11.贝姬夫人加强 12.开局苏丹作为你的追随者，人造人",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489137801",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 1976,
+      "lifetime_subscriptions": 2822,
+      "views": 5570,
+      "favorited": 133,
+      "file_size_mb": 1.08,
+      "updated_ts": 1748437914,
+      "updated": "2025-05-28",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "需要搭配"
+        ],
+        "resource": []
+      },
+      "score": 80.9,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3500347016",
+      "title": "装备、饰品、驯兽可堆叠",
+      "brief": "大部分装备、饰品和驯兽可堆叠，不包括黄金鸟和小鳄鱼（会导致手牌被吸附到奇珍建筑上）、石餐盒（卖的时候还要拆分就太麻烦了）、传说宝物（防止寻思的时候一次性用光了）、新月、贝姬夫人和小薇（也很好理解对吧，贝姬夫人的爵位甚至比图图哥还高呢补药这么不尊重猫猫） 已知问题：如果手牌中有两件相同的装备，镶嵌宝石时单给其中一件镶嵌，再使用一键整理会吞宝石，这个涉及到酥油卡牌堆叠的底层逻辑，暂时无法修复 ——————6.17更新—————— 去掉了家传铠甲，防止出现消失bug",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3500347016",
+      "category": "修复优化",
+      "bucket": "修复优化/装备、饰品、驯兽可堆",
+      "subscriptions": 2101,
+      "lifetime_subscriptions": 2907,
+      "views": 5426,
+      "favorited": 84,
+      "file_size_mb": 0.35,
+      "updated_ts": 1750128613,
+      "updated": "2025-06-17",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.9,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489477700",
+      "title": "【提督】神秘人援助频率提高",
+      "brief": "神秘人援助事件更容易触发，重复触发间隔改为1-2回合，去除恶名条件限制",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489477700",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/提督神秘人援助频率提",
+      "subscriptions": 6472,
+      "lifetime_subscriptions": 8161,
+      "views": 9038,
+      "favorited": 174,
+      "file_size_mb": 0.0,
+      "updated_ts": 1748487874,
+      "updated": "2025-05-29",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.8,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489477671",
+      "title": "【提督】玛希尔研究加速",
+      "brief": "长期研究从7回合缩短至4回合",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489477671",
+      "category": "玩法机制",
+      "bucket": "玩法机制/提督玛希尔研究加速",
+      "subscriptions": 6959,
+      "lifetime_subscriptions": 9007,
+      "views": 11247,
+      "favorited": 158,
+      "file_size_mb": 0.01,
+      "updated_ts": 1748487858,
+      "updated": "2025-05-29",
+      "tags": [
+        "Numerical Tuning",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489204522",
+      "title": "改变苏丹卡",
+      "brief": "9天后神殿区出现新的仪式“品阶之变”和“种类之变”，可花10金币更换苏丹卡的品阶或者种类，每次更改都要花钱 本MOD新增ID：5091010 5091011 5391010 5391011",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489204522",
+      "category": "玩法机制",
+      "bucket": "玩法机制/改变苏丹卡",
+      "subscriptions": 4346,
+      "lifetime_subscriptions": 5334,
+      "views": 8819,
+      "favorited": 146,
+      "file_size_mb": 0.33,
+      "updated_ts": 1748849468,
+      "updated": "2025-06-02",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3510113042",
+      "title": "星象研究0回合",
+      "brief": "星象研究0回合完成，看个星星而已至于花三天吗！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3510113042",
+      "category": "玩法机制",
+      "bucket": "玩法机制/星象研究0回合",
+      "subscriptions": 5691,
+      "lifetime_subscriptions": 6493,
+      "views": 7764,
+      "favorited": 152,
+      "file_size_mb": 0.08,
+      "updated_ts": 1751050808,
+      "updated": "2025-06-28",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3539213844",
+      "title": "玛希尔结婚+制作机甲",
+      "brief": "玛希尔结婚线，激情触发，婚后彻底消除幻痛，多送一个生命权杖。 1.2版本可以把机甲丢进俺寻思触发更好的长期研究了，机甲和玛希尔都可以执行，研究时间缩短到4天。同时命运商店增加了新机器人，婚后一段时间添加人体改造机器 — 玛希尔的小发明（玛小明）。 1.1版本婚后新增机甲一台，可以当衣服穿，也可以单独使用。 铁头和拜玲耶人体改造后会更换立绘，遇到冲突或bug的话可以留言反馈。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3539213844",
+      "category": "美术立绘",
+      "bucket": "美术立绘/玛希尔结婚制作机甲",
+      "subscriptions": 1658,
+      "lifetime_subscriptions": 2254,
+      "views": 5052,
+      "favorited": 61,
+      "file_size_mb": 4.93,
+      "updated_ts": 1757212315,
+      "updated": "2025-09-07",
+      "tags": [
+        "Alternative Storyline",
+        "CHARACTERS",
+        "Appearance",
+        "Utilities",
+        "Romantic Content",
+        "Equipment",
+        "Numerical Tuning",
+        "Balance",
+        "Original Creations"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.2,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3588308988",
+      "title": "严谨的自动俺寻思",
+      "brief": "订阅过几个自动俺寻思，都会在手里并没有金币/情报的时候照样思不误。所以自己试着改了一下。现在只有在手里有金币/情报的时候才会进行对应的俺寻思了。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3588308988",
+      "category": "玩法机制",
+      "bucket": "玩法机制/严谨的自动俺寻思",
+      "subscriptions": 2377,
+      "lifetime_subscriptions": 2962,
+      "views": 8079,
+      "favorited": 51,
+      "file_size_mb": 0.05,
+      "updated_ts": 1760666257,
+      "updated": "2025-10-17",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3497092740",
+      "title": "建筑师",
+      "brief": "开局自动获得。 添加了一张建筑师的工契，可以随时通过寻思唤来建筑师为你建造新房。当然，要付钱。 前置条件 开局自动获得。 使用方法 俺寻思工契，使用破土动工任务建造新房。 破土动工 需支付10枚金币，耗时一天，得到1张崭新的宅邸（白银品质房产）； 如果支付20枚金币，可折断一张不超过白银品质的奢靡卡。 每次只能进行一个建房任务，建完才能建下一座。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3497092740",
+      "category": "玩法机制",
+      "bucket": "玩法机制/建筑师",
+      "subscriptions": 2904,
+      "lifetime_subscriptions": 3396,
+      "views": 4146,
+      "favorited": 100,
+      "file_size_mb": 2.12,
+      "updated_ts": 1749645416,
+      "updated": "2025-06-11",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 80.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3498352715",
+      "title": "单身的阿尔图",
+      "brief": "阿尔图拒绝了与梅姬的婚约，过着潇洒的单身生活。但也许你能在哪里找到她…… 作者述：梅姬有点烦人，所以在这个世界线当中阿尔图没有娶梅姬，作为补偿，开局可以将3个随从和法拉杰一起加入随从。当然，你依然可以通过事件将梅姬加入到随从当中。--by Nep~",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498352715",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/单身的阿尔图",
+      "subscriptions": 984,
+      "lifetime_subscriptions": 1308,
+      "views": 5030,
+      "favorited": 77,
+      "file_size_mb": 0.71,
+      "updated_ts": 1772951288,
+      "updated": "2026-03-08",
+      "tags": [
+        "Utilities",
+        "Balance",
+        "Numerical Tuning"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.1,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3535993602",
+      "title": "《崩坏：星穹铁道》黄金裔扩展",
+      "brief": "添加了《崩坏：星穹铁道》中的八位黄金裔（白厄、缇宝、风堇、那刻夏、阿格莱雅、万敌、遐蝶、赛飞儿）的角色卡。 启用Mod后在命运商店最底部会出现0命运点即可购买的“翁法罗斯英雄纪”选项，购买后新游戏开局即可出现黄金裔角色卡。 当前卡牌均为白板，后续可能更新角色事件，敬请关注，感谢支持。 角色立绘图片基于《崩坏：星穹铁道》游戏内“如我所书”立绘修改。 特别感谢@松鼠 提供支持。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3535993602",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/《崩坏星穹铁道》黄金",
+      "subscriptions": 1957,
+      "lifetime_subscriptions": 2468,
+      "views": 5206,
+      "favorited": 156,
+      "file_size_mb": 4.4,
+      "updated_ts": 1753634564,
+      "updated": "2025-07-28",
+      "tags": [
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3535074838",
+      "title": "奈费勒的笔记",
+      "brief": "极大丰富奈费勒大敌线，包括： 大敌阶段：反复纵欲并和解，奈费勒激情+1 造反线：利用奈费勒的笔记发起一场宫变！（超长主线） 攻略： 【反复纵欲】 - 前期叠15善名10社交再读纸条 - 任意奈费勒大敌事件（积累优势/离间计划/宫廷暗流/散布谣言）投出5点，可触发事件【和谈？】，带上纵欲卡反复纵欲奈费勒！ - 和解条件：【和谈？】事件中且善名\\u003e=15~ （不建议在善名低的时候触发该事件，会错过和解的机会！）可撕掉大敌标签 【发动宫变】 - 开局选小法，收养鲁梅拉 - 和解撕掉大敌标签后，直接去SL金征服，奈",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3535074838",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/奈费勒的笔记",
+      "subscriptions": 1248,
+      "lifetime_subscriptions": 1451,
+      "views": 3001,
+      "favorited": 99,
+      "file_size_mb": 0.76,
+      "updated_ts": 1756227568,
+      "updated": "2025-08-27",
+      "tags": [
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3531511115",
+      "title": "0回合吃饭做饭与厨子线优化",
+      "brief": "不光是21大餐0回合，还有厨子线的硕鼠、闹事的老鼠、大家一起来、勇士欢宴、谢肉祭等等一些又臭又长的仪式全部0回合，基本上厨子线通关了，直接一键扫荡就行 1.12更新：恢复了官方废案的5道菜肴 （已整合至未来视版本，已安装整合未来视版本的朋友请勿重复安装此Mod）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3531511115",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 1428,
+      "lifetime_subscriptions": 2092,
+      "views": 2535,
+      "favorited": 39,
+      "file_size_mb": 0.98,
+      "updated_ts": 1768225785,
+      "updated": "2026-01-12",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.9,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3517513320",
+      "title": "主角立绘更换Mod",
+      "brief": "主角立绘更换Mod by 兰随之 纯粹的便利性Mod，0回合一键换装，仅更换立绘，除此之外不会有任何变动。 方便一些想看新立绘但觉得对应路线打起来困难的玩家。 可以放入主角或双胞胎，可以切换原立绘/教领立绘/宰相立绘/黑暗幻想",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3517513320",
+      "category": "美术立绘",
+      "bucket": "美术立绘/主角立绘更换mod",
+      "subscriptions": 3054,
+      "lifetime_subscriptions": 3620,
+      "views": 7161,
+      "favorited": 111,
+      "file_size_mb": 0.25,
+      "updated_ts": 1751739714,
+      "updated": "2025-07-06",
+      "tags": [
+        "Utilities",
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.8,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3695629486",
+      "title": "追随者不互斥",
+      "brief": "开局法拉杰和三奴隶能够同时获得，娜依拉和古利斯能够同时获得，奴隶市场能够同时购买三个奴隶",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3695629486",
+      "category": "玩法机制",
+      "bucket": "玩法机制/追随者不互斥",
+      "subscriptions": 1479,
+      "lifetime_subscriptions": 1839,
+      "views": 3521,
+      "favorited": 31,
+      "file_size_mb": 0.22,
+      "updated_ts": 1774964630,
+      "updated": "2026-03-31",
+      "tags": [
+        "Numerical Tuning"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3493077843",
+      "title": "所有人-都是-阿尔图！",
+      "brief": "致力于为使用者提供挑战和痛苦的mod 实用性0分，观赏性10000分，折磨100000000分 把你的游戏变得一团乱，而且特别烦！ 内容介绍： · 将所有人的名字、立绘和头像完全替换成阿尔图——包括卡牌、剧情、新手教程、结局、后日谈、命运商店、成就系统 · 除人名外，不改变任何原版剧情 · 为弥补不能与【未来视】兼容的遗憾，为日常随机事件添加小型的【未来视】效果 · 保留苏丹，因为苏丹就是苏丹 · 保留奈费勒，因为我觉得很有趣 兼容性： · 极差 · 理论上，与仅增加新内容的mod兼容会很好 · 兼容葫芦七",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3493077843",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/所有人都是阿尔图",
+      "subscriptions": 1198,
+      "lifetime_subscriptions": 1418,
+      "views": 11400,
+      "favorited": 190,
+      "file_size_mb": 15.02,
+      "updated_ts": 1750868435,
+      "updated": "2025-06-26",
+      "tags": [
+        "Alternative Storyline",
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.7,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3501570272",
+      "title": "暗中的较量（all图）",
+      "brief": "法拉杰x阿尔图、法尔达克x法尔图的三人纵欲mod，适合都能接受的人 触发条件是两人都拥有命运的羁绊",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3501570272",
+      "category": "玩法机制",
+      "bucket": "玩法机制/暗中的较量all图",
+      "subscriptions": 4153,
+      "lifetime_subscriptions": 4647,
+      "views": 6680,
+      "favorited": 247,
+      "file_size_mb": 0.15,
+      "updated_ts": 1753312556,
+      "updated": "2025-07-24",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489283545",
+      "title": "回收商人",
+      "brief": "售卖无用物品，常驻，零回合；九个格子，四格装备，四格杂七杂八（情报、书籍、消耗品），一格销毁物品",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489283545",
+      "category": "玩法机制",
+      "bucket": "玩法机制/回收商人",
+      "subscriptions": 4987,
+      "lifetime_subscriptions": 6051,
+      "views": 8661,
+      "favorited": 166,
+      "file_size_mb": 4.77,
+      "updated_ts": 1748456401,
+      "updated": "2025-05-29",
+      "tags": [
+        "Utilitise"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3498060622",
+      "title": "奈费勒剧情拓展 笼中之鸟",
+      "brief": "解决奈老师无法在游戏之国活着当宰相的问题，新增了一个奈老师存活的后日谈，含图奈图倾向注意。 PS：该mod跟所有修改或新增了奈费勒后日谈的mod不兼容（所以我没把它扔进整合包里）。 后日谈的触发条件如下： 1.使用金征服起义。 2.阿尔图是邪恶化身且成为苏丹。 3.改革高于传统三点及以上。 4.盖斯、奈布哈尼、法尔达克、法图娜死亡至少一位，或者梅姬存活。 5.与奈费勒建立过苗圃。 6.在阶梯中晋升过奈费勒且在果实中任命他为宰相。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498060622",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 626,
+      "lifetime_subscriptions": 767,
+      "views": 1558,
+      "favorited": 46,
+      "file_size_mb": 0.8,
+      "updated_ts": 1774932515,
+      "updated": "2026-03-31",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.5,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3495942517",
+      "title": "阿斯代伦",
+      "brief": "加入角色阿斯代伦和相关的人物剧情线。 启用mod并于命运商店启用“鲜血奉献”后，阿斯代伦将有概率刷新在欢愉之馆，与其接触会触发相关的剧情线。 “飞升”的阿斯代伦可以在弑君的计划中成为苏丹，而“超越”的阿斯代伦可以在革命的计划中成为宰相 本mod难度较高，请酌情使用。 画师：蠢猫wastecat，文案：暮蝉 7/5更新： 为了避免阿斯代伦未入队时，因 “妓女” 标签被银趴错误的吸附，设置了新的 “男妓” 标签。 本次更新会对进行中的存档产生影响，开新游戏即可解决问题。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3495942517",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/阿斯代伦",
+      "subscriptions": 1461,
+      "lifetime_subscriptions": 1879,
+      "views": 5806,
+      "favorited": 120,
+      "file_size_mb": 2.04,
+      "updated_ts": 1751719069,
+      "updated": "2025-07-05",
+      "tags": [
+        "Romantic Content",
+        "Alternative Storyline",
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 79.4,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3515535735",
+      "title": "自动俺寻思（兼容一切）",
+      "brief": "简单的自动俺寻思（金币、情报），无前置，兼容一切，懒人好朋友",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3515535735",
+      "category": "修复优化",
+      "bucket": "修复优化/自动俺寻思兼容一切",
+      "subscriptions": 4545,
+      "lifetime_subscriptions": 5647,
+      "views": 8282,
+      "favorited": 112,
+      "file_size_mb": 0.42,
+      "updated_ts": 1751557883,
+      "updated": "2025-07-03",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 79.3,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489198289",
+      "title": "1.03 回收商人",
+      "brief": "1.效果： ①对装备进行寻思既可以触发回收商人有关仪式 ②你可以把任何东西（“item”）交给回收商人，一律都会以1金币的价格回收 ③回收范围包括任何“东西”！所以请小心谨慎使用本MOD 2.题外话：作者不鼓励以破坏游戏平衡性的方式使用本MOD，但同时也不想为其添加过多的限制以防影响其对玩家体验的优化，一切就交给玩家抉择 本MOD需要以““我全都要”系列MOD必备前置MOD”为前置MOD",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198289",
+      "category": "修复优化",
+      "bucket": "修复优化/103回收商人",
+      "subscriptions": 2602,
+      "lifetime_subscriptions": 4271,
+      "views": 2969,
+      "favorited": 47,
+      "file_size_mb": 0.71,
+      "updated_ts": 1748492892,
+      "updated": "2025-05-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 79.2,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489538553",
+      "title": "难逃此劫（伊图）",
+      "brief": "1、伊曼线必定触发炎日天平。 2、修改从“密室中的祈祷”到“在茉莉花香中”的所有纵欲文本为“伊曼/主角”倾向（左右有意义）。 3、稍微改动剧情文本使主角表现更沉稳。 4、无论谁受刑都能获得命运的羁绊。 5、可体验所有剧情差分的推荐攻略路线：主角第二次领受神恩使用纵欲-偷情全成功-伊曼与主角各受一次刑并且不使用神的面容（开两局游戏）。 特别注意：未成年请勿使用本mod！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489538553",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/难逃此劫伊图",
+      "subscriptions": 2520,
+      "lifetime_subscriptions": 2942,
+      "views": 3965,
+      "favorited": 172,
+      "file_size_mb": 0.36,
+      "updated_ts": 1748503055,
+      "updated": "2025-05-29",
+      "tags": [
+        "Alternative Storyline",
+        "Utilities",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.1,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3582959424",
+      "title": "Date Iman (Romantic Content) -English mod",
+      "brief": "Adds romantic development between Arzu and Iman after Iman joins as a follower with the Bond of Fate. Content is activated ONLY after the Bond of Fate. Three popup events, giving the choice whether to interact with Iman. Then three rituals with longer emot",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3582959424",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dateimanro",
+      "subscriptions": 206,
+      "lifetime_subscriptions": 237,
+      "views": 1458,
+      "favorited": 34,
+      "file_size_mb": 1.94,
+      "updated_ts": 1789214120,
+      "updated": "2026-09-12",
+      "tags": [
+        "CHARACTERS",
+        "Numerical Tuning",
+        "Romantic Content",
+        "Iman"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3485407477",
+      "title": "梅姬初始立绘替换",
+      "brief": "金卡梅姬初始立绘替换为新立绘 妻子的不满事件不受影响。 Replace Gold-tier Maggie's portrait with the new one.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485407477",
+      "category": "美术立绘",
+      "bucket": "美术立绘/梅姬初始立绘替换",
+      "subscriptions": 3504,
+      "lifetime_subscriptions": 4735,
+      "views": 10855,
+      "favorited": 99,
+      "file_size_mb": 0.37,
+      "updated_ts": 1748550979,
+      "updated": "2025-05-30",
+      "tags": [
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.9,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3489539318",
+      "title": "前来打工的政敌",
+      "brief": "1.将奈费勒和女护卫（被命名为乌恩其）放入命运商店。 2.增加以上两名角色的装备栏。 3.增加以上两名角色在裁缝铺中的文案，并且乌恩其化妆后获得“战士的护巾”。 4.珠宝商人可使用木制苹果制作“密誓之环”，该道具与“奈费勒的项链”外形相同，但属性和文案不同。 ========= 本mod已全面升级，避开了与涉及到裁缝铺等mod的冲突，添加了奈费勒\\u0026女护卫的新事件。请搜“前来打工的政敌【兼容版】”。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489539318",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/前来打工的政敌",
+      "subscriptions": 1870,
+      "lifetime_subscriptions": 2675,
+      "views": 6423,
+      "favorited": 121,
+      "file_size_mb": 0.99,
+      "updated_ts": 1748615387,
+      "updated": "2025-05-30",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.8,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3499013085",
+      "title": "FATE 英灵召唤",
+      "brief": "很抱歉各位，更新晚了！实在是有点忙最近.... 本次新增角色：梅林（女）、库丘林，提亚马特 新增角色触发方式： 梅林：俺寻思可增加事件，用于强化英雄；可以参与任何事件来观察人类，积累魔力和激情；纵欲卡有特殊文本。 库丘林：目前仅做了一个自动触发事件增加属性值，后续会补充其他任务完善。 提亚马特：增加了对其使用杀戮卡、纵欲卡的特殊结局，后续会继续完善（绝对不是我没抽到提亚马特不知道怎么写什么的） 本mod介绍：于命运商店新增道具魔导书，可以放入俺寻思中开启召唤英灵的仪式。之前更的几位角色技能触发方式：尼禄：自",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3499013085",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/fate英灵召唤",
+      "subscriptions": 1242,
+      "lifetime_subscriptions": 1691,
+      "views": 3550,
+      "favorited": 77,
+      "file_size_mb": 4.87,
+      "updated_ts": 1753101692,
+      "updated": "2025-07-21",
+      "tags": [
+        "CHARACTERS",
+        "Equipment"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.8,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3591008051",
+      "title": "属性表示MOD（情報/書物/料理）",
+      "brief": "情報・書物・料理の対応属性をカード上に表示します。料理に使う書物には特別な印が付きます。（日本語版）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3591008051",
+      "category": "玩法机制",
+      "bucket": "玩法机制/属性表示mod情報書",
+      "subscriptions": 1118,
+      "lifetime_subscriptions": 1358,
+      "views": 2726,
+      "favorited": 26,
+      "file_size_mb": 5.71,
+      "updated_ts": 1777919972,
+      "updated": "2026-05-05",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489654986",
+      "title": "【不察】命运商店强化",
+      "brief": "新增堆金积玉/永恒的太阳/百骰千注/奇巧的玩具/以假乱真/纵欲之欢等商品。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489654986",
+      "category": "玩法机制",
+      "bucket": "玩法机制/不察命运商店强化",
+      "subscriptions": 3944,
+      "lifetime_subscriptions": 5140,
+      "views": 8694,
+      "favorited": 114,
+      "file_size_mb": 0.05,
+      "updated_ts": 1751465420,
+      "updated": "2025-07-02",
+      "tags": [
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489198723",
+      "title": "2.08 善始善终（施舍和救济流浪儿不冲突）",
+      "brief": "1.效果：事件“后街的动静”不再以在仪式“边角料”中表示没有必要为前提，简言之：收留流浪儿和施舍边角料不冲突 2.攻略：“边角料”中随便选都可以触发“后街的动静”（当然你得满足有孤儿院等其他条件） 3.题外话：逻辑上施舍边角料本就是不足以救济所有孤儿的（哈比卜身边帮厨的孩子不断在换），再说了，这和送他们去上学也不冲突",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489198723",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/208善始善终施舍和",
+      "subscriptions": 3155,
+      "lifetime_subscriptions": 4731,
+      "views": 2419,
+      "favorited": 63,
+      "file_size_mb": 0.71,
+      "updated_ts": 1748492959,
+      "updated": "2025-05-29",
+      "tags": [
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Balance",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.7,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3638271801",
+      "title": "属性显示MOD（装备/动物）",
+      "brief": "在「装备/动物」卡牌上显示对应属性。(简体中文)◆属性图标会影响卡牌插画的可视性，因此推荐给有一定经验的玩家。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3638271801",
+      "category": "美术立绘",
+      "bucket": "美术立绘/属性显示mod装备动",
+      "subscriptions": 1643,
+      "lifetime_subscriptions": 1986,
+      "views": 5075,
+      "favorited": 49,
+      "file_size_mb": 9.98,
+      "updated_ts": 1767451272,
+      "updated": "2026-01-03",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.7,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3496595170",
+      "title": "鲁梅拉升星灵不走",
+      "brief": "想让女儿回归星空？又舍不得她的陪伴？现在你可以两全了！鲁梅拉就算成为星灵也会留下凡间的躯壳陪伴你，而且会升阶！兼容未来视。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496595170",
+      "category": "修复优化",
+      "bucket": "修复优化/鲁梅拉升星灵不走",
+      "subscriptions": 3787,
+      "lifetime_subscriptions": 4664,
+      "views": 8425,
+      "favorited": 140,
+      "file_size_mb": 0.08,
+      "updated_ts": 1749562861,
+      "updated": "2025-06-10",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.6,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489040745",
+      "title": "苏丹的欢愉",
+      "brief": "增加一个新的仪式：苏丹的欢愉，同群龙无首一起触发，大约每四次群龙无首触发一次。 仪式文本为苏丹×主角，请自行避雷。 建议搭配创造、收集、魔法一起使用，放入精油会有新的瑟瑟文本哦（",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489040745",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/苏丹的欢愉",
+      "subscriptions": 3383,
+      "lifetime_subscriptions": 4221,
+      "views": 8515,
+      "favorited": 214,
+      "file_size_mb": 0.02,
+      "updated_ts": 1748421810,
+      "updated": "2025-05-28",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3501835371",
+      "title": "Nawfal's Double Act",
+      "brief": "阿尔图成为宰相并受到苏丹的猜忌时，奈费勒作为“政敌”会组织反对派在苏丹面前诋毁和弹劾主角，让苏丹消除猜忌。 添加一个消除苏丹猜忌的常驻仪式,当奈费勒存活且信任阿尔图，并且拥有苏丹的猜忌时会在下一天自动触发。也就是说，你需要密会过奈费勒，并且密会时没用过苏丹卡。 兼容性：本mod添加了一个event和一个rite文件，因此可以与任何mod兼容。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3501835371",
+      "category": "修复优化",
+      "bucket": "修复优化/nawfal'sdo",
+      "subscriptions": 2143,
+      "lifetime_subscriptions": 2432,
+      "views": 4125,
+      "favorited": 64,
+      "file_size_mb": 0.19,
+      "updated_ts": 1750879735,
+      "updated": "2025-06-26",
+      "tags": [
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.5,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3489157667",
+      "title": "私房菜馆",
+      "brief": "mod功能 本mod可以开设一家私房菜馆，花费菜肴招待NPC，赚取金钱和情报，营业时间为1回合，等待时间为7回合，循环触发。 你需要消耗1所空置的宅邸和10枚金币建成私房菜馆；建成之后，每7天可以营业一次；每次营业会随机招揽3名非追随者NPC进店等待（自动吸入），如果菜馆内吸入了你需要在其他事件里交互的NPC，而你暂时不想拿出菜肴招待他们，可以直接点击“√”即可赶他们回去干活；如果7天之内既没有招待他们也没有赶走他们，7天之后也会自行换人；即使尽早招待了NPC，也会等到计时累计满7天后才会开启下一轮营业，因",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489157667",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/私房菜馆",
+      "subscriptions": 1520,
+      "lifetime_subscriptions": 2159,
+      "views": 3231,
+      "favorited": 65,
+      "file_size_mb": 0.55,
+      "updated_ts": 1749223437,
+      "updated": "2025-06-06",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 78.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489135590",
+      "title": "更轻松的游戏",
+      "brief": "①开局三选一新增选项，可以拿到所有东西.简单难度下，骰子成功率提升至80%，金骰子增加到7个，每7天可以换7次。（难度修改目前不生效） ②修改了【阿图娜尔的请求】，第一次需要的装备魅力由5改为4第二次需要的装备魅力由10改为8，可以只放一个金装备 （就决定是你了，上吧，黄金鸟） ③当你的侠名大于等于10时，你袭击艾迪勒成功会杀死他。 ④在少女的自审事件，若未能满足所需战斗的痕迹，阿迪莱会给你一次机会，第二次还未满足才会离队。 ⑤【在血的妆造事件中，不带杀戮卡前往可获得古利斯，随后会出现新的持续3回合的血的妆",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489135590",
+      "category": "玩法机制",
+      "bucket": "玩法机制/更轻松的游戏",
+      "subscriptions": 1357,
+      "lifetime_subscriptions": 1727,
+      "views": 5973,
+      "favorited": 55,
+      "file_size_mb": 0.07,
+      "updated_ts": 1748440511,
+      "updated": "2025-05-28",
+      "tags": [
+        "Numerical Tuning",
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3521764886",
+      "title": "新角色：拉维耶",
+      "brief": "此mod包含一张新的角色卡牌【拉维耶】及她的相关【支线剧情】。 【角色介绍】 拉维耶是黄金宫殿的下等侍女，向大树复仇是她蝼蚁般的人生中唯一的愿望，她的壮举可能青史留名 【卡牌基本信息】 价格：0（命运商店兑换） 体魄: 2, 魅力: 4, 战斗: 1, 智慧: 4 社交: 2 女性: 1, 纯色材质: 1,",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3521764886",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/新角色拉维耶",
+      "subscriptions": 1975,
+      "lifetime_subscriptions": 2618,
+      "views": 6561,
+      "favorited": 78,
+      "file_size_mb": 1.05,
+      "updated_ts": 1752140367,
+      "updated": "2025-07-10",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3508206877",
+      "title": "更漂亮的图图",
+      "brief": "更漂亮的兔兔！ 解决了白皮长发控玩家觉得原始社畜皮肤的兔兔不够涩的问题。 ———————— 更新了双胞胎立绘的修改。 如需要恢复弟弟黑皮的，可以自行前往MOD文件夹里删除所有带有“2000861”编号的文件即可！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3508206877",
+      "category": "美术立绘",
+      "bucket": "美术立绘/更漂亮的图图",
+      "subscriptions": 2448,
+      "lifetime_subscriptions": 2872,
+      "views": 5828,
+      "favorited": 130,
+      "file_size_mb": 3.92,
+      "updated_ts": 1753844757,
+      "updated": "2025-07-30",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.4,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3489477712",
+      "title": "【提督】小事件消耗回合0",
+      "brief": "妻子浴场/书店约会，绣娘化妆，吃哈比卜大餐不消耗回合，浴场正常约会妻子魅力+1，放入妻子的不满不加属性消除不满；书店约会放入不满不加激情，消除不满且妻子智力+1",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489477712",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/提督小事件消耗回合0",
+      "subscriptions": 3746,
+      "lifetime_subscriptions": 5408,
+      "views": 6162,
+      "favorited": 122,
+      "file_size_mb": 0.09,
+      "updated_ts": 1748487879,
+      "updated": "2025-05-29",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.3,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3494468874",
+      "title": "装备强化",
+      "brief": "添加了一个装备强化台，可以强化、附魔、重铸装备。 前置条件 1.通关妖精森林探险； 2.持有武器附魔图纸； 满足任意一个即可触发魔法锻造台（文案有差分） 装备强化 卡槽1放入装备（非金品级），左侧放入金币（石3铜5银10），右侧空置，下方放入锻造师（检定体魄） 品级上升（最高为金色），增加2点属性 1.武器：+1战斗，随机+1战斗、隐匿、魔力（花束只能用疗伤草药强化，魅力+1体魄+1；火焰喷射器、电锯剑、火箭筒只能用以太强化，战斗+1魔力+1；妖精的提灯强化必定+1魔力+1魅力；自戕者之匕必定+2社交；双截",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3494468874",
+      "category": "玩法机制",
+      "bucket": "玩法机制/装备强化",
+      "subscriptions": 1443,
+      "lifetime_subscriptions": 2054,
+      "views": 3376,
+      "favorited": 56,
+      "file_size_mb": 3.09,
+      "updated_ts": 1749255249,
+      "updated": "2025-06-07",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 78.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3489040703",
+      "title": "阿飘的all主向剧情修改",
+      "brief": "将原版所有瑟瑟内容改成all向（嗯 建议搭配创造、收集、魔法！一起使用，或者直接下载咱的整合包！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489040703",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 3732,
+      "lifetime_subscriptions": 4992,
+      "views": 11899,
+      "favorited": 307,
+      "file_size_mb": 1.53,
+      "updated_ts": 1748421824,
+      "updated": "2025-05-28",
+      "tags": [
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.1,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3859746612",
+      "title": "阿拉蕾线 · 归来的女儿",
+      "brief": "给《苏丹的游戏》加一条原创女儿剧情线。 【故事介绍】 阿拉蕾是你的女儿。她出门了一段时间，回来时带着一只玻璃开裂的沙漏 —— 里面的沙不往下落，而是一粒粒往上走。它能让已经过去的一天重新来过。 她的母亲曾是这个家里的一名侍女。你和她有过一段很短的情分，她最终没能在这个家留下位置，被送到城里一间旧屋。阿拉蕾每隔一阵才能去看她一次，门口总有人催她离开。后来的一个夜里，一个醉酒的人闯进那间屋子；第二天，没有人再从里面出来。 沙漏能带阿拉蕾回到许多个昨天，却在那一夜走得最远。她回去过很多次，每一次都只能站在门外，什",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859746612",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/阿拉蕾线归来的女儿",
+      "subscriptions": 128,
+      "lifetime_subscriptions": 156,
+      "views": 740,
+      "favorited": 10,
+      "file_size_mb": 5.64,
+      "updated_ts": 1797780266,
+      "updated": "2026-12-20",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creations",
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "依赖"
+        ],
+        "resource": []
+      },
+      "score": 78.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3494747421",
+      "title": "阿图娜尔你等等",
+      "brief": "阿图娜尔你那么着急升阶干嘛？简单的小mod，阿图娜尔的升阶任务等待时间无限",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3494747421",
+      "category": "玩法机制",
+      "bucket": "玩法机制/阿图娜尔你等等",
+      "subscriptions": 4010,
+      "lifetime_subscriptions": 5288,
+      "views": 8931,
+      "favorited": 105,
+      "file_size_mb": 0.08,
+      "updated_ts": 1749299778,
+      "updated": "2025-06-07",
+      "tags": [
+        "Characters"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3523626174",
+      "title": "阿卜德——公敌也是要颜值有颜值的",
+      "brief": "帽子一摘胡子一剃简直惊为天人，不愧是苏丹严选，魅力4实至名归。 立绘是小红书老师@豆鹅绘制，饭太香了，感谢老师",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3523626174",
+      "category": "美术立绘",
+      "bucket": "美术立绘/阿卜德——公敌也是要",
+      "subscriptions": 3257,
+      "lifetime_subscriptions": 3632,
+      "views": 6075,
+      "favorited": 150,
+      "file_size_mb": 1.31,
+      "updated_ts": 1752325859,
+      "updated": "2025-07-12",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.8,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3507137261",
+      "title": "暴君的召见（苏图）",
+      "brief": "苏丹x阿尔图的激情mod",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3507137261",
+      "category": "玩法机制",
+      "bucket": "玩法机制/暴君的召见苏图",
+      "subscriptions": 3598,
+      "lifetime_subscriptions": 4101,
+      "views": 8017,
+      "favorited": 191,
+      "file_size_mb": 0.39,
+      "updated_ts": 1753312552,
+      "updated": "2025-07-24",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3527024407",
+      "title": "就要色赛里曼 Ver1.0",
+      "brief": "内容概要： -增加了少量（造谣的）赛里曼背景剧情，适配了新月想出去玩的文本 -增加了众筹道具（驯服马衔/石之心）对赛里曼的适配/特殊剧情 -增加了家中行淫仪式对蒙面战士版赛里曼和禁卫队长的人头的特殊文本 -一则新的结局以及对应的新成就 -赛里曼的奴隶卡面获得和对应的仪式（附两则新立绘） -游戏性方面增加了提前可在命运商店购入的军队 文案/绘制/MOD制作：避死山庄 感谢@RRRICK 为结局提供灵感 此MOD与本人的奈苏你崛起罢MOD可兼容，别的MOD则不能保证，请不要重复启用MOD 报错/反馈：12394",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3527024407",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/就要色赛里曼ver1",
+      "subscriptions": 615,
+      "lifetime_subscriptions": 821,
+      "views": 2042,
+      "favorited": 30,
+      "file_size_mb": 1.88,
+      "updated_ts": 1764534064,
+      "updated": "2025-12-01",
+      "tags": [
+        "Alternative Storyline",
+        "Utilities",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489630751",
+      "title": "【小型扩展】对法拉杰使用——",
+      "brief": "法拉杰得知你与梅姬使用了双头龙，他也想用。 前置条件：①在小法“您为什么不用我”事件中选择“只是时机未到”后，与小法纵欲。②被老婆用双头龙撅过。 通过判定和梅姬使用双头龙时有没有折纵欲卡，分别触发两条差分剧情：未折卡为图法，折卡为法图。 附赠命运商店【狂热的野史】:法拉杰自带大量金币和金骰子，并成为你的侧室。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489630751",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/小型扩展对法拉杰使用",
+      "subscriptions": 2283,
+      "lifetime_subscriptions": 2743,
+      "views": 4336,
+      "favorited": 143,
+      "file_size_mb": 0.66,
+      "updated_ts": 1748532625,
+      "updated": "2025-05-29",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 77.4,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3532468029",
+      "title": "酥油爆改gal",
+      "brief": "在游戏中追求奈费勒，超长剧情，包含宰相线和奴隶线。 游玩必看： 1、穷人到底需要什么不可以选火焰大王线，不然会断线，因为作者没写这一段 2、清流交汇必须检定全过，不然会断线 3、千万不能用金杀杀阿卜德，奴隶线和宰相线都需要奶酪酥当宰相 4、默认奶酪酥可以当宰相，不需要做前置任务",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3532468029",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/酥油爆改gal",
+      "subscriptions": 1581,
+      "lifetime_subscriptions": 1842,
+      "views": 3816,
+      "favorited": 125,
+      "file_size_mb": 2.41,
+      "updated_ts": 1757163130,
+      "updated": "2025-09-06",
+      "tags": [
+        "CHARACTERS",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 77.4,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3506788538",
+      "title": "金卡夏玛纵欲线",
+      "brief": "1.主要内容：翻来覆去（物理）和金卡领主夏玛打炮三次，cp为图夏图，不建议任何接受不了图左或者图右的洁癖人员使用，建议互攻爱好者或GB爱好者游玩。 2.符合原作夏玛升金不进队，但结局可以来助战，修复了夏玛不能来助战的bug。 3.有三个可以放纵欲卡的任务，但是加起来只能折一次，真可惜。 4.需要拿荒唐的情诗的不要放思潮卡，让我们谢谢夏玛熬夜写诗。 5.饼：未来考虑建设银卡新妻线和小妾线，可能过很长一段时间。 6.请支持我们小男女孩谢谢喵 25.07.07银卡新妻线在写了，但是不小心爆字数了所以不知道什么时候",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506788538",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/金卡夏玛纵欲线",
+      "subscriptions": 1034,
+      "lifetime_subscriptions": 1365,
+      "views": 5064,
+      "favorited": 68,
+      "file_size_mb": 0.44,
+      "updated_ts": 1751118427,
+      "updated": "2025-06-28",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.4,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3490206605",
+      "title": "未来视+“我全都要”系列MOD(整合)",
+      "brief": "未来视+“我全都要”系列MOD(整合)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3490206605",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 3158,
+      "lifetime_subscriptions": 4582,
+      "views": 13512,
+      "favorited": 162,
+      "file_size_mb": 5.42,
+      "updated_ts": 1751771262,
+      "updated": "2025-07-06",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.3,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3489477596",
+      "title": "【提督】政敌当宰相难度降低",
+      "brief": "需要在阿卜德线过程中获得“宰相的桃色新闻”，后续事件“囚犯与绑匪”中只放入桃色新闻触发“脏兮兮的空椅子”，可自选主角或奈费勒谁来当宰相",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489477596",
+      "category": "玩法机制",
+      "bucket": "玩法机制/提督政敌当宰相难度降",
+      "subscriptions": 3715,
+      "lifetime_subscriptions": 4474,
+      "views": 4696,
+      "favorited": 118,
+      "file_size_mb": 0.01,
+      "updated_ts": 1748487829,
+      "updated": "2025-05-29",
+      "tags": [
+        "Utilities",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3522825336",
+      "title": "一键卸装备",
+      "brief": "仪式位置在地图右下角，一键卸下所有闲置且在手牌的角色的装备。所以如果有哪个角色不想卸装备，先安排进其他仪式里即可。 第一次打开仪式后，强烈推荐勾选右下角“AUTO”，不然的话有几个有装备的角色就得点几下。 如果某一局游戏中途才装上此mod，卸装备仪式会在下一天开始出现。 其他mod增加的原创角色无法操作，除非你手动修改一下mod文件。 本mod与未来视mod有冲突（与精简版未来视不冲突），如果想同时使用可以把未来视mod里Config/rite/5000633.json文件删除。 如果还和别的mod冲突请告",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522825336",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/一键卸装备",
+      "subscriptions": 1027,
+      "lifetime_subscriptions": 1345,
+      "views": 3659,
+      "favorited": 38,
+      "file_size_mb": 0.15,
+      "updated_ts": 1752248048,
+      "updated": "2025-07-11",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": [
+          "config",
+          "json"
+        ]
+      },
+      "score": 77.2,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3534823129",
+      "title": "法拉杰的更多故事",
+      "brief": "伟大的小法终于回到了他忠诚的皇城！ 自制法拉杰个人主线，建立在官方的法拉杰故事线基础上，需要跟着官方故事走。 计划中是一条主线两个分支，目前只实装了一个，但是有另一个分支里才有用的物品（所有暂时一点用都没有的东西） 新增9+1（密教彩蛋）个事件，4+1（密教彩蛋）个分支结局 新增全新篡权思潮以及合成路径，新增10+新物品和书籍（没有美工所以暂时使用官方已有贴图） 更新了 改朝换代 开启的长线（以下简称 长线，以对应 苏丹的晚宴 中进行结算的短线），能够在 短线判定事件结束 但是未跳转结局后可开启 新增7个结",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3534823129",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/法拉杰的更多故事",
+      "subscriptions": 821,
+      "lifetime_subscriptions": 1036,
+      "views": 2210,
+      "favorited": 58,
+      "file_size_mb": 1.47,
+      "updated_ts": 1758016508,
+      "updated": "2025-09-16",
+      "tags": [
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "前置"
+        ],
+        "resource": []
+      },
+      "score": 77.1,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3493133482",
+      "title": "【超小型mod】奈费勒到每一个苗圃讲课",
+      "brief": "你收容了阿里木的乞儿，甚至，你比他想象中做得更好——建造一座能培育更多孩子的学校。这个想法还与另一个人不谋而合……你心意相通的政敌、你针锋相对的盟友，他也来为这些孩子上课了，为什么不呢？ 本mod为剧情mod【给奈费勒传信】的功能拆分，解决在清流交汇前就寻思过乞儿做人，导致奈费勒不肯革命了的问题！尽情地收阿里木吧！！奈费勒会来的！ 文案xhs@重生之trlou 程序xhs@鸽子嘉言 欢迎反馈bug！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3493133482",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/超小型mod奈费勒到",
+      "subscriptions": 1275,
+      "lifetime_subscriptions": 1494,
+      "views": 2076,
+      "favorited": 53,
+      "file_size_mb": 0.4,
+      "updated_ts": 1756219894,
+      "updated": "2025-08-26",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.0,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3503364840",
+      "title": "合成台2.0",
+      "brief": "By: Cowboy 放入三个同类型且稀有度相同的物品，可以合成一个更高稀有度的物品（装备、书籍或诗歌、情报可自选）。 可放入的物品有装备、书籍或诗歌、情报、思潮、金币。 若放入4枚金币和待分解物（装备、书籍或诗歌），可以分解成两个稀有度低一级的物品（可自选）。 放入6枚金币可以获得一个赃物。 优点：放置物品的顺序可以随意。 有问题欢迎大家在评论区留言，mod还会做不定时更新！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3503364840",
+      "category": "玩法机制",
+      "bucket": "玩法机制/合成台20",
+      "subscriptions": 1603,
+      "lifetime_subscriptions": 2149,
+      "views": 3089,
+      "favorited": 57,
+      "file_size_mb": 0.54,
+      "updated_ts": 1751648246,
+      "updated": "2025-07-05",
+      "tags": [
+        "Utilities",
+        "Numerical Tuning"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3517164531",
+      "title": "教程关卡的角色们",
+      "brief": "没看错吧？他们不但复活了，甚至还加入了你的队伍。 此mod包括新手教程6个的角色：将军、维齐尔、年长的宠妃、妖媚的宠妃、禁卫、武士，可在命运商店购买。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3517164531",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/教程关卡的角色们",
+      "subscriptions": 2385,
+      "lifetime_subscriptions": 3099,
+      "views": 7351,
+      "favorited": 94,
+      "file_size_mb": 2.98,
+      "updated_ts": 1751715850,
+      "updated": "2025-07-05",
+      "tags": [
+        "CHARACTERS"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3779183561",
+      "title": "未来视",
+      "brief": "对事件和仪式做补充说明，奖励，使用条件等等，每回合自动俺寻思金币、情报，对能做食材的物品增加【可烹饪】后缀，对天象卡增加【具体使用的效果】说明后缀",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779183561",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/未来视",
+      "subscriptions": 532,
+      "lifetime_subscriptions": 703,
+      "views": 1231,
+      "favorited": 11,
+      "file_size_mb": 5.17,
+      "updated_ts": 1786108998,
+      "updated": "2026-08-07",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.5,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3517288089",
+      "title": "阿图娜尔剧情拓展",
+      "brief": "简介：绝望的妹妹厨在看到那点点剧情的时候怒而动笔自己动手丰衣足食。 总之这大概是一个在妹妹入宫之后宫妃们联手杀死苏丹的故事，希望能给同样喜欢阿图娜尔和这个游戏的各位带来愉快的体验。 1.开启条件：完成一次阿图娜尔的请求(即妹妹至少为白银品级)且举办过一次舞乐之宴（每次升阶时举办舞乐之宴的次数会刷新，所以需要升至白银后再举办一次） 2.模组简述：（1）在原游戏的基础上增加了阿图娜尔的一系列招亲事件，达到条件则可让苏丹亲自来迎娶阿图娜尔入宫，即使没有达成条件也能获得追随者妹夫一只。 妹夫品质为青铜，具有贵族ta",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3517288089",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/阿图娜尔剧情拓展",
+      "subscriptions": 804,
+      "lifetime_subscriptions": 1082,
+      "views": 4023,
+      "favorited": 57,
+      "file_size_mb": 0.27,
+      "updated_ts": 1753729049,
+      "updated": "2025-07-29",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline",
+        "Numerical Tuning",
+        "Utilities",
+        "Equipment",
+        "Romantic Content",
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.3,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3522937630",
+      "title": "龙约（新增角色：德拉科） Ver2.1",
+      "brief": "更新 更新了2.1版本，修正了将军夜猎无法触发的bug。 更新 更新了2.0版本，诀神线及攻略思维导图施工完成，龙约圣剑的门槛改为五德计数器各累计1点，增加了纠纷事件里德拉科说服希尔希纳的差分文本。 纯人物版链接： 纯人物版 更新 更新了1.5版本，更新内容是德拉科的三张立绘。别问，问就是劳斯画好了我没写完诀神线。 基本信息 体魄：5 魅力：3 智慧：2 隐匿：2 战斗：3 生存：3 魔力：5 角色获取方式：命运商店10点点数。 龙约圣剑\\u0026星之偶画师：几殳又 立绘画师：林中屋（画加约稿） Draco既是属",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522937630",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/龙约新增角色德拉科v",
+      "subscriptions": 598,
+      "lifetime_subscriptions": 891,
+      "views": 2059,
+      "favorited": 42,
+      "file_size_mb": 7.32,
+      "updated_ts": 1760884661,
+      "updated": "2025-10-19",
+      "tags": [
+        "CHARACTERS",
+        "Alternative Storyline"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.1,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3489157417",
+      "title": "双性mod立绘",
+      "brief": "因为公众平台为全年龄向，所以这里只提供立绘替换！更换resource文件太麻烦了啊（望天）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489157417",
+      "category": "美术立绘",
+      "bucket": "美术立绘/双性mod立绘",
+      "subscriptions": 2750,
+      "lifetime_subscriptions": 3696,
+      "views": 11833,
+      "favorited": 232,
+      "file_size_mb": 4.45,
+      "updated_ts": 1748440923,
+      "updated": "2025-05-28",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.0,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3485345930",
+      "title": "无限次使用的复原的神迹",
+      "brief": "无限次使用的复原的神迹延长苏丹卡处刑日。必须开启该事件本mod才会生效。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3485345930",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/无限次使用的复原的神",
+      "subscriptions": 3593,
+      "lifetime_subscriptions": 4326,
+      "views": 5037,
+      "favorited": 137,
+      "file_size_mb": 0.13,
+      "updated_ts": 1748550976,
+      "updated": "2025-05-30",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3496642407",
+      "title": "【苏图】一点剧情扩展",
+      "brief": "主要在【苏丹的捉弄-要求献上女人】的事件基础上进行一点点的剧情扩展，现在图自己也可以上了，仅限“图图哥”，双胞胎目前还不兼容文本，且献上盟友后，仪式锁定事件调整为两回合。 在第一次献上自己的情况下，会基于手牌上是否拥有华丽身体链而有一定的文本差分。【划重点-手牌拥有】 第一次献上自己的锁定仪式回来后的文本，含梅姬是否存活而存在一定差分。 有第二次及之后献上自己的文本。 在献上自己之后，会获得一个【宠臣tag】，此为开启后续苏丹帮忙折卡的一个剧情扩展，任意一张卡都可以折，目前征服内容最少，因为没想到要怎么折。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496642407",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/苏图一点剧情扩展",
+      "subscriptions": 1074,
+      "lifetime_subscriptions": 1259,
+      "views": 1758,
+      "favorited": 71,
+      "file_size_mb": 11.54,
+      "updated_ts": 1751186794,
+      "updated": "2025-06-29",
+      "tags": [
+        "Alternative Storyline",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容",
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.9,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3496991443",
+      "title": "剑三装备补充包",
+      "brief": "一批从遥远东方流落过来的装备，如果不合适的人想要使用它们，总能听见一声无情的提醒“好马无好鞍，兵器不称手”。 内容说明： 在命运商店购买【叶氏商行】后，会在开局得到两把剑网3的大橙武。 一期装备介绍： 「碎魂」武器 战斗15 「残月惊天」武器 战斗8 魔力5 隐匿10 本补充包会逐渐更新更多剑三装备，包括但不限于武器、坐骑、服装，将会增加局内任务、商行出售、命运商店升级购买等获得方式。 ———— 25.6.21 在画了在画了要画出火星子了，马全都有的姐妹们我是策人哈哈！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3496991443",
+      "category": "玩法机制",
+      "bucket": "玩法机制/剑三装备补充包",
+      "subscriptions": 1159,
+      "lifetime_subscriptions": 1532,
+      "views": 2445,
+      "favorited": 62,
+      "file_size_mb": 1.56,
+      "updated_ts": 1749640094,
+      "updated": "2025-06-11",
+      "tags": [
+        "Equipment"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3509076201",
+      "title": "盖斯纵欲拓展",
+      "brief": "激情线衍生，修复了盖斯只能纵欲一次的问题。 ※ 此Mod为【松松】的私人定制稿件，禁止任何形式的二改二传。 ———————— Mod内容： 新增4个盖斯纵欲剧情，其中包含一个循环事件。 （触发条件：在内宅的仪式里，你需要是一个足够仁慈的人，且拥有纵欲的“正当性”） ———————— 问题反馈渠道： b站：月城雪奈Yukinon 小红书：栗岛法师的绝唱",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3509076201",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/盖斯纵欲拓展",
+      "subscriptions": 1504,
+      "lifetime_subscriptions": 1757,
+      "views": 2695,
+      "favorited": 78,
+      "file_size_mb": 0.39,
+      "updated_ts": 1750943262,
+      "updated": "2025-06-26",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creation",
+        "Romantic Content"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.6,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3493073422",
+      "title": "未来视+“我全都要”系列MOD+撅所有人+色鬼阿尔图(整合)",
+      "brief": "未来视+“我全都要”系列MOD+撅所有人+色鬼阿尔图(整合)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3493073422",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 2505,
+      "lifetime_subscriptions": 3743,
+      "views": 11111,
+      "favorited": 167,
+      "file_size_mb": 5.81,
+      "updated_ts": 1750558734,
+      "updated": "2025-06-22",
+      "tags": [
+        "Alternative Storyline",
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.4,
+      "reason": "整合包内含其他单项，后置处理"
+    },
+    {
+      "id": "3492524564",
+      "title": "卡牌性转立绘",
+      "brief": "All图嬷嬷版性转立绘，仅卡牌卡面更换，目前已更换梅姬/梅姬金/拜玲耶/娜依拉/贾丽拉/贝姬夫人/小圆",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3492524564",
+      "category": "美术立绘",
+      "bucket": "美术立绘/卡牌性转立绘",
+      "subscriptions": 2216,
+      "lifetime_subscriptions": 2879,
+      "views": 7480,
+      "favorited": 165,
+      "file_size_mb": 5.44,
+      "updated_ts": 1752336171,
+      "updated": "2025-07-13",
+      "tags": [
+        "Appearance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.4,
+      "reason": "美术立绘 配额已满"
+    },
+    {
+      "id": "3489281387",
+      "title": "Res publica——更好的革命与贤者之国结局",
+      "brief": "苏丹国正经历着变革的旋风。不得人心的苏丹刚刚被推翻。权力如今一方面掌握在临时共和国政府手中，另一方面掌握在各地保皇派手中。新的政治秩序将如何应对战争的破坏和经济危机？共和国的未来又将如何？ 允许玩家建立真正的共和国，把君主制彻底扫入垃圾堆。 游戏中的一些观念用古典传统的复兴圆回来更好，逻辑更加清晰。 This is a mod of alternate history. While historical accuracy is a major concern, keep in mind that this",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489281387",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/respublica",
+      "subscriptions": 975,
+      "lifetime_subscriptions": 1427,
+      "views": 3410,
+      "favorited": 117,
+      "file_size_mb": 1.42,
+      "updated_ts": 1748501863,
+      "updated": "2025-05-29",
+      "tags": [
+        "Alternative Storyline",
+        "Original Creations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.3,
+      "reason": "剧情扩展 配额已满"
+    },
+    {
+      "id": "3832905775",
+      "title": "不一样的诗人",
+      "brief": "“哈桑！你怎么变成这样了？” · 替换哈桑（诗人）的卡面 · 不影响原角色属性与机制",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3832905775",
+      "category": "玩法机制",
+      "bucket": "玩法机制/不一样的诗人",
+      "subscriptions": 317,
+      "lifetime_subscriptions": 350,
+      "views": 1593,
+      "favorited": 6,
+      "file_size_mb": 1.49,
+      "updated_ts": 1793702581,
+      "updated": "2026-11-03",
+      "tags": [
+        "Original Creation"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3498235307",
+      "title": "驯龙高手",
+      "brief": "往命运商店里加了一条火龙，不用谢。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3498235307",
+      "category": "玩法机制",
+      "bucket": "玩法机制/驯龙高手",
+      "subscriptions": 2891,
+      "lifetime_subscriptions": 3690,
+      "views": 8824,
+      "favorited": 100,
+      "file_size_mb": 0.33,
+      "updated_ts": 1749822358,
+      "updated": "2025-06-13",
+      "tags": [
+        "Utilities"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.2,
+      "reason": "玩法机制 配额已满"
+    }
+  ]
+}
