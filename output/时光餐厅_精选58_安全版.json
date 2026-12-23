@@ -1,0 +1,1670 @@
+{
+  "game": {
+    "name": "时光餐厅",
+    "appid": 4399360
+  },
+  "target": 58,
+  "count": 58,
+  "mods": [
+    {
+      "id": "3834109830",
+      "title": "日常助手：答题与打地鼠",
+      "brief": "日常助手：答题与打地鼠 《时光餐厅》的日常辅助模组，提供答题辅助、自动打地鼠和移动速度微调。各项功能按需开启，支持独立悬浮窗口与设置保存。 答题辅助 查看当天尚未回答的题目及正确答案。 支持自己答题：同时打开原版答题窗口和悬浮答案，由你自行选择、提交。 悬浮答案可独立拖动、关闭，答题后自动更新剩余内容。 也可选择“完成剩余答题”，二次确认后自动提交正确答案。 只处理当天剩余题目，已完成的题目不会重复提交，奖励由游戏原版结算。 打地鼠 一键完成：二次确认后连续完成当天剩余次数，结束后汇总本次获得的板牙、新面具",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834109830",
+      "category": "玩法机制",
+      "bucket": "玩法机制/日常助手答题与打地鼠",
+      "subscriptions": 2295,
+      "lifetime_subscriptions": 2447,
+      "views": 2506,
+      "favorited": 18,
+      "file_size_mb": 1.1,
+      "updated_ts": 1794232568,
+      "updated": "2026-11-09",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 97.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 1
+    },
+    {
+      "id": "3837367147",
+      "title": "百味食光：菜槽与第三菜系扩展",
+      "brief": "把你的菜单一次性做大！本 Mod 把菜谱面板的主菜、配餐、精品菜各扩到 6 个槽位（共 18 个），并新增「第三菜系」页签——学会第三种菜系就能摆上主菜槽售卖。 槽位随餐厅等级/星级逐步解锁（主菜·配餐第 4~6 槽分别需 10/20/30 级）；第三菜系需餐厅 40 级并花费 80 万金币，且要先解锁第二菜系。 温馨提示：启用、停用或更新本 Mod 后，请完全退出游戏再重开，菜单才会正确刷新。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837367147",
+      "category": "玩法机制",
+      "bucket": "玩法机制/百味食光菜槽与第三菜",
+      "subscriptions": 2269,
+      "lifetime_subscriptions": 2424,
+      "views": 2293,
+      "favorited": 20,
+      "file_size_mb": 0.73,
+      "updated_ts": 1796005072,
+      "updated": "2026-11-30",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 2
+    },
+    {
+      "id": "3838300033",
+      "title": "Tool panel",
+      "brief": "来客倍率、用餐速度、出餐速度、自动补货 进入店铺后在右下角按钮开启参数调节面板 11.25更新 安装后依然是原版状态手感 默认未开启吃完立即结算、自动补货功能 自动补货优化： 库存为0时（显示待添加）的槽位不再自动补货 （如登录游戏时菜品为0却触发自动补货 让金币大额消耗的问题） 自己手动添加菜品后才会开始补货规则 补货量设置再高，也不会超过当前等级的库存上限 顾客耐心： 默认包含客户耐心，因为在高倍率客流量情况下，会出现黑压压一片离座离开的问题，并且会在客户头顶出现气泡图标，在观感上可能会差一点。 90秒",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838300033",
+      "category": "玩法机制",
+      "bucket": "玩法机制/toolpanel",
+      "subscriptions": 1664,
+      "lifetime_subscriptions": 1801,
+      "views": 1886,
+      "favorited": 6,
+      "file_size_mb": 0.97,
+      "updated_ts": 1795586807,
+      "updated": "2026-11-25",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 95.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 3
+    },
+    {
+      "id": "3833982957",
+      "title": "可偷菜偷师的全菜品机器人好友",
+      "brief": "在好友列表注入84个机器人好友（7大菜系各12人）。所有机器人均解锁本菜系全部菜品可供偷师；默认售卖其名称对应等级菜品，配餐和精品菜空置；支持mod文件夹下通过dish_config.ini自定义在售菜品、通过导入.json文件自定义餐厅布局、通过config.ini自定义厨师与服务员数量。相关教程请查看“readme.txt”。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833982957",
+      "category": "玩法机制",
+      "bucket": "玩法机制/可偷菜偷师的全菜品机",
+      "subscriptions": 2513,
+      "lifetime_subscriptions": 2673,
+      "views": 2893,
+      "favorited": 16,
+      "file_size_mb": 2.93,
+      "updated_ts": 1795498110,
+      "updated": "2026-11-24",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config",
+          "json"
+        ]
+      },
+      "score": 95.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 4
+    },
+    {
+      "id": "3834483409",
+      "title": "多种配餐",
+      "brief": "新增 9 种配餐，每种配餐均需花费 2000 金币学习，无需新材料。 芋泥珍珠奶茶：成本5、售价18、经验9 热牛奶：成本2、售价8、经验4 冰爽鲜橙：成本1、售价6、经验3 草莓芭菲：成本10、售价30、经验15 巧克力巴菲：成本10、售价30、经验15 冰啤酒：成本1、售价6、经验3 巧克力慕斯：成本20、售价40、经验20 抹茶千层：成本18、售价36、经验18 章鱼小丸子：成本10、售价20、经验10 有bug或意见可以留言",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834483409",
+      "category": "修复优化",
+      "bucket": "修复优化/多种配餐",
+      "subscriptions": 1870,
+      "lifetime_subscriptions": 1960,
+      "views": 1846,
+      "favorited": 10,
+      "file_size_mb": 1.14,
+      "updated_ts": 1793933854,
+      "updated": "2026-11-06",
+      "tags": [
+        "Dish"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 5
+    },
+    {
+      "id": "3838291581",
+      "title": "7×24超大厨房扩建",
+      "brief": "把后厨从 4×16 的拥挤小灶房，一路铺成 7×24 的超大长廊厨房！ 【两级扩建】4×24：等级 40 + 80 万金币，添第 3 座完整 8 格出餐台。7×24：等级 60 + 120 万金币，前三级一并拓宽为 7 列，与原版学艺台并排再加一座学艺台，自动把厨房顶墙由 4 格补到 7 格，可自由更换墙纸、挂墙饰。 【注意事项】 · 本 Mod 必须保持勾选。取消勾选后再上线，官方会把厨房当作 4×16 并裁掉扩建区；重新勾选虽能自愈恢复 7×24 区域与系统家具，但你在扩建区做的装修（墙纸、墙饰、地板皮",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838291581",
+      "category": "玩法机制",
+      "bucket": "玩法机制/7×24超大厨房扩建",
+      "subscriptions": 1451,
+      "lifetime_subscriptions": 1545,
+      "views": 1438,
+      "favorited": 9,
+      "file_size_mb": 0.57,
+      "updated_ts": 1794478885,
+      "updated": "2026-11-12",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 6
+    },
+    {
+      "id": "3834668080",
+      "title": "络绎不绝：更多顾客和雇员",
+      "brief": "顾客人流量提高3倍，任意等级均可雇佣120人，附送更高加成的超级系统雇员，雇佣时间50天",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834668080",
+      "category": "玩法机制",
+      "bucket": "玩法机制/络绎不绝更多顾客和雇",
+      "subscriptions": 3770,
+      "lifetime_subscriptions": 4049,
+      "views": 4025,
+      "favorited": 16,
+      "file_size_mb": 0.55,
+      "updated_ts": 1794360027,
+      "updated": "2026-11-11",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 7
+    },
+    {
+      "id": "3835454867",
+      "title": "金币等级修改器",
+      "brief": "按 F6 或 Ctrl+6 打开窗口，手动填金币和等级，点「应用修改」立即生效；可一键满级满金币，数值可增可减。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835454867",
+      "category": "工具修改器",
+      "bucket": "工具修改器/金币等级",
+      "subscriptions": 3244,
+      "lifetime_subscriptions": 3526,
+      "views": 3273,
+      "favorited": 20,
+      "file_size_mb": 0.5,
+      "updated_ts": 1795936291,
+      "updated": "2026-11-29",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 8
+    },
+    {
+      "id": "3842470463",
+      "title": "打地鼠必掉面具（全面具速刷）",
+      "brief": "每击倒一只地鼠都给一个面具，只从还没拥有的里面抽，不重复。29 只 = 集齐全部 29 个面具，顺带解锁「收集全部面具」成就。（地鼠无上限） 同时，获取完面具后，可更快速获得板牙（每只 +5） 怎么用？ 正常等地上冒地鼠，打掉；每只成功结算都会给一个未拥有的面具，重复 29 次 → 成就解锁。 （行为由包里的 DLL 实现；取消勾选后要重启游戏才完全恢复） 想要个好评求求了",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842470463",
+      "category": "玩法机制",
+      "bucket": "玩法机制/打地鼠必掉面具全面具",
+      "subscriptions": 1604,
+      "lifetime_subscriptions": 1774,
+      "views": 1759,
+      "favorited": 4,
+      "file_size_mb": 0.12,
+      "updated_ts": 1795101413,
+      "updated": "2026-11-19",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 9
+    },
+    {
+      "id": "3834563712",
+      "title": "新菜系「闽菜」",
+      "brief": "闽味寻芳 / Taste of Fujian — 经典闽菜文化扩展 MOD “穿过坊巷的神仙香气，品味地道的八闽风情。” 从福州家宴上的第一道开胃喜菜，到享誉海内外的宴席至尊，本 MOD 为你的餐厅带来 20 道闽南与福州经典名菜。菜品按 1–50 级铺开，从街边小吃到压轴大菜，每一级都有新味道；数值全部对齐官方同等级菜品，不改变原版经营节奏。 ────────────────────────────────────────────────── 🍱 新增料理一览（按解锁等级） 【开味 · 小吃与家常】 【醉",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834563712",
+      "category": "玩法机制",
+      "bucket": "玩法机制/新菜系闽菜",
+      "subscriptions": 1158,
+      "lifetime_subscriptions": 1222,
+      "views": 1166,
+      "favorited": 8,
+      "file_size_mb": 7.15,
+      "updated_ts": 1795248391,
+      "updated": "2026-11-21",
+      "tags": [
+        "Dish"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [
+          "依赖"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 92.4,
+      "conflict_note": "作者声明存在不兼容：冲突；需要前置/搭配：依赖",
+      "compatibility": "需前置",
+      "rank": 10
+    },
+    {
+      "id": "3833454547",
+      "title": "饥渴但耐：5倍速奔跑和耐心等餐",
+      "brief": "顾客和服务员以5倍速行走，顾客耐心久，包房刷新快",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833454547",
+      "category": "玩法机制",
+      "bucket": "玩法机制/饥渴但耐5倍速奔跑和",
+      "subscriptions": 3050,
+      "lifetime_subscriptions": 3279,
+      "views": 3176,
+      "favorited": 12,
+      "file_size_mb": 0.5,
+      "updated_ts": 1794360041,
+      "updated": "2026-11-11",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 11
+    },
+    {
+      "id": "3836622282",
+      "title": "餐厅管家：雇员管理与菜品补充",
+      "brief": "员工与备餐一起照顾：按天或小时同步设置雇员体力和雇期，支持喂食续期、保安补充体力；一键补充在售主菜、配餐和精品菜，可选按真实成本扣金币，余额不足醒目提醒。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836622282",
+      "category": "玩法机制",
+      "bucket": "玩法机制/餐厅管家雇员管理与菜",
+      "subscriptions": 2125,
+      "lifetime_subscriptions": 2281,
+      "views": 2639,
+      "favorited": 15,
+      "file_size_mb": 0.52,
+      "updated_ts": 1795699277,
+      "updated": "2026-11-26",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 12
+    },
+    {
+      "id": "3842250864",
+      "title": "鲸鱼娘雇员",
+      "brief": "鲸鱼娘惊现人才市场！可雇多名，既能掌勺也能送餐。每名雇期24小时，移速+50%，全店金币和经验各+10%，加成可叠加。赶去收钱再快50%，客人排队就使分身术！掌勺时全店最多派两个分身代收。到账喊「token来，token来」，白米饭也来一碗！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842250864",
+      "category": "玩法机制",
+      "bucket": "玩法机制/鲸鱼娘雇员",
+      "subscriptions": 1436,
+      "lifetime_subscriptions": 1538,
+      "views": 1740,
+      "favorited": 13,
+      "file_size_mb": 2.47,
+      "updated_ts": 1795858598,
+      "updated": "2026-11-28",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 13
+    },
+    {
+      "id": "3853583353",
+      "title": "100种饮料配菜拓展包 - 日常饮品大全",
+      "brief": "100种饮料配菜拓展包 - 日常饮品大全 原版配餐太少，这个 Mod 把配餐扩到 100 种。 新增 84 种配餐。 开放 13 种官方隐藏配餐：苹果醋、玉米汁、薏米水、浓香玫瑰茶、菊花茶、双皮奶、杨枝甘露、草莓奶昔、芒果冰、新鲜橙汁、珍珠奶茶、樱桃汁、银耳雪梨羹。 十类配餐，每类 10 种 软饮、茶、糖水、蛋糕、冷饮、咖啡、现制饮品、羹汤、酒精饮品、其他饮品。 从柠檬水、酸梅汤到普洱、拿铁、提拉米苏、绿豆汤、黄酒、热可可，日常喝的基本都有。 怎么解锁 配餐随餐厅等级分批开放，从 6 级到 39 级。到级后",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853583353",
+      "category": "玩法机制",
+      "bucket": "玩法机制/100种饮料配菜拓展",
+      "subscriptions": 553,
+      "lifetime_subscriptions": 571,
+      "views": 601,
+      "favorited": 7,
+      "file_size_mb": 11.71,
+      "updated_ts": 1796851168,
+      "updated": "2026-12-10",
+      "tags": [
+        "Dish"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 14
+    },
+    {
+      "id": "3838387281",
+      "title": "更好的时光餐厅·布局复制",
+      "brief": "一键复制别人的餐厅布局并保存为预设：在拜访好友 / 访客餐厅时直接抓取整间布局（大厅、厨房、包房），包含家具、家具组、墙纸、门、地板与墙饰；也可扫描本机其它存档读取。预设可整间套用到自己的餐厅，套用前自动备份，另可导出布局明细表。默认只开启「复制」，套用需手动开启。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838387281",
+      "category": "工具修改器",
+      "bucket": "工具修改器/更好的时光餐厅布局复",
+      "subscriptions": 201,
+      "lifetime_subscriptions": 222,
+      "views": 285,
+      "favorited": 0,
+      "file_size_mb": 0.14,
+      "updated_ts": 1795338534,
+      "updated": "2026-11-22",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 73.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 15
+    },
+    {
+      "id": "3833426116",
+      "title": "示例：新增昼夜背景",
+      "brief": "包含日夜景物、地面和图标示例。可省略夜图，也可调整景物位置。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833426116",
+      "category": "美术立绘",
+      "bucket": "美术立绘/示例新增昼夜背景",
+      "subscriptions": 360,
+      "lifetime_subscriptions": 380,
+      "views": 425,
+      "favorited": 4,
+      "file_size_mb": 7.69,
+      "updated_ts": 1793773730,
+      "updated": "2026-11-04",
+      "tags": [
+        "Decor"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 16
+    },
+    {
+      "id": "3845285707",
+      "title": "雪原松灯",
+      "brief": "为「冰封国度」搭配的雪原背景。冰屋旁的足迹沿餐厅左侧向上延伸，在后墙外接入林前的压雪小路。餐厅前方和右侧是自然雪地，冰塘旁立着木桥。夜里，极光与桥灯一同亮起。 在主菜单「Mod 管理」启用后，进店打开底部「场景穿越」，花 1000 金币购买并使用「雪原松灯」。景物和地面随游戏昼夜一起切换。 远山、冰屋、雪兔、雪松、冰塘、木桥、压雪路面、脚印、地面纹理和图标均由 AI 生成。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845285707",
+      "category": "美术立绘",
+      "bucket": "美术立绘/雪原松灯",
+      "subscriptions": 73,
+      "lifetime_subscriptions": 77,
+      "views": 95,
+      "favorited": 0,
+      "file_size_mb": 19.68,
+      "updated_ts": 1795532724,
+      "updated": "2026-11-24",
+      "tags": [
+        "Decor"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 17
+    },
+    {
+      "id": "3838383470",
+      "title": "更好的时光餐厅·视听定制",
+      "brief": "为「时光餐厅」提供自定义背景音乐与自定义餐厅背景：扫描 CustomMusic 播放自己的 BGM（列表循环 / 随机 / 单曲循环），扫描 CustomBackgrounds 把任意图片作为餐厅背景。默认全部关闭。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838383470",
+      "category": "音效音乐",
+      "bucket": "音效音乐/更好的时光餐厅视听定",
+      "subscriptions": 86,
+      "lifetime_subscriptions": 99,
+      "views": 147,
+      "favorited": 0,
+      "file_size_mb": 0.06,
+      "updated_ts": 1794489109,
+      "updated": "2026-11-12",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 18
+    },
+    {
+      "id": "3847986025",
+      "title": "无限地鼠",
+      "brief": "进餐厅后点左侧照相按钮下面的地鼠图标，在模组窗口里改每日上限。点「确认」生效；点「不限」则没有上限。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847986025",
+      "category": "美术立绘",
+      "bucket": "美术立绘/无限地鼠",
+      "subscriptions": 80,
+      "lifetime_subscriptions": 91,
+      "views": 95,
+      "favorited": 0,
+      "file_size_mb": 0.13,
+      "updated_ts": 1795956647,
+      "updated": "2026-11-29",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 19
+    },
+    {
+      "id": "3849468706",
+      "title": "员工上限自由调节",
+      "brief": "游戏内悬浮窗调节可雇佣人数上限：按住标题可拖，位置自动记住；0 = 官方原值。 改完后返回主界面重新加载存档生效。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849468706",
+      "category": "工具修改器",
+      "bucket": "工具修改器/员工上限自由调节",
+      "subscriptions": 43,
+      "lifetime_subscriptions": 44,
+      "views": 68,
+      "favorited": 1,
+      "file_size_mb": 0.18,
+      "updated_ts": 1796191918,
+      "updated": "2026-12-02",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 58.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 20
+    },
+    {
+      "id": "3835883188",
+      "title": "京华烟云：新菜系「京菜」精美宴席菜",
+      "brief": "新增菜系「京菜」可选，36 道精美宫廷宴席菜 + 京菜专属豪华开局大厅厨房。 自带完整菜品成长线——乾隆白菜、贝勒爷烤肉、如意炒带子、京华牡丹烤鸭、京城皇坛子，配10款京味水饮（金丝梨汤、御膳冬瓜盅、宫廷桂花酿、竹荪上汤），吃喝一整席，小店开局就是京城名楼的排场。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835883188",
+      "category": "玩法机制",
+      "bucket": "玩法机制/京华烟云新菜系京菜精",
+      "subscriptions": 1112,
+      "lifetime_subscriptions": 1161,
+      "views": 1084,
+      "favorited": 11,
+      "file_size_mb": 13.13,
+      "updated_ts": 1794360013,
+      "updated": "2026-11-11",
+      "tags": [
+        "Dish"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 21
+    },
+    {
+      "id": "3834563675",
+      "title": "【解锁全部隐藏家具】全家具上架 & 标精 MOD (共1425件)",
+      "brief": "",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834563675",
+      "category": "玩法机制",
+      "bucket": "玩法机制/解锁全部隐藏家具全家",
+      "subscriptions": 1931,
+      "lifetime_subscriptions": 2016,
+      "views": 1992,
+      "favorited": 12,
+      "file_size_mb": 0.13,
+      "updated_ts": 1793951562,
+      "updated": "2026-11-06",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.0,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 22
+    },
+    {
+      "id": "3834055664",
+      "title": "100个超级系统雇员",
+      "brief": "一、Mod 核心概述 -------------------------------------------------------------------------------- 本 Mod 为《时光餐厅》提供了全方位的系统雇员管理与扩充功能： 1. 默认内置 100 名（可调节）特定属性的系统雇员，可从雇佣列表中雇佣。 2. 游戏内按【E 键】随时唤起管理面板，自由定制所有该Mod下雇员的名称、人物模型、头衔身价以及职位。 3. 修改后一键保存，雇佣列表与场景中已在雇的机器人均会原地实时热更新生效。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834055664",
+      "category": "玩法机制",
+      "bucket": "玩法机制/100个超级系统雇员",
+      "subscriptions": 468,
+      "lifetime_subscriptions": 533,
+      "views": 657,
+      "favorited": 5,
+      "file_size_mb": 8.63,
+      "updated_ts": 1794225275,
+      "updated": "2026-11-09",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.0,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "作者声明存在不兼容：冲突",
+      "compatibility": "有声明冲突",
+      "rank": 23
+    },
+    {
+      "id": "3842400671",
+      "title": "装修测速与全球筛选",
+      "brief": "装修测速与全球筛选 还不知道摆了桌子为什么卖菜速度反而减少？安装这个模组吧~ 看看究竟是四项的哪一项限制了你的餐厅收益！ 装修时比较摆位和卖菜速度，找出当前瓶颈。找餐厅时可按普通主菜等级、玩家等级和生效保安筛选。 怎么用 装修测速 进入自己餐厅的装修模式，摆放、旋转或收起家具后，面板会更新厨师／灶台、服务员、座位周转和等级客流四项上限，标出瓶颈并给出改进建议。保存前就能比较不同摆法，还能查看有效座位数、最长路径和预计售完时间。 全球筛选 打开好友列表的「全球」页，填入玩家等级、普通主菜解锁等级和保安条件，再",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842400671",
+      "category": "玩法机制",
+      "bucket": "玩法机制/装修测速与全球筛选",
+      "subscriptions": 426,
+      "lifetime_subscriptions": 459,
+      "views": 677,
+      "favorited": 3,
+      "file_size_mb": 0.61,
+      "updated_ts": 1795429311,
+      "updated": "2026-11-23",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 24
+    },
+    {
+      "id": "3837759169",
+      "title": "30×30 超大经营空间",
+      "brief": "这款模组将餐厅大厅拓展至 30×30 超大版图，解锁海量摆放空间。 自由规划卡座、宴席区、景观装饰，随心打造理想大酒楼。 搭配菜系 MOD、客流 MOD 一起使用，经营体验更加畅快！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837759169",
+      "category": "玩法机制",
+      "bucket": "玩法机制/30×30超大经营空",
+      "subscriptions": 854,
+      "lifetime_subscriptions": 913,
+      "views": 883,
+      "favorited": 6,
+      "file_size_mb": 0.37,
+      "updated_ts": 1794386488,
+      "updated": "2026-11-11",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.0,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 25
+    },
+    {
+      "id": "3840144200",
+      "title": "人才数据表",
+      "brief": "在岗人才一览：按厨师 / 服务生 / 保安分栏，显示体力百分比、金币经验加成、身价与剩余雇佣时间（精确到秒）。 一键换岗（厨师与服务生互转；保安涉及岗位记录，不可转岗）、一键补满体力。 服务生行走速度、厨师制作速度均可调倍率（1~50 倍；厨师倍率从下锅的那道菜起生效）。 按 F9 开关面板；Ctrl+滚轮 缩放，按住标题栏拖动。 ★ 本包含 DLL：首次在 Mod 管理里启用时，游戏会弹出「【风险提示】启用 DLL 模组」，请点【确认】才会生效；点取消则不会加载。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3840144200",
+      "category": "玩法机制",
+      "bucket": "玩法机制/人才数据表",
+      "subscriptions": 252,
+      "lifetime_subscriptions": 272,
+      "views": 380,
+      "favorited": 3,
+      "file_size_mb": 0.43,
+      "updated_ts": 1794731233,
+      "updated": "2026-11-15",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 26
+    },
+    {
+      "id": "3840804596",
+      "title": "动态装饰背景：糖果欢乐谷",
+      "brief": "8件真正会动的游乐园装饰，另含一款动态背景——糖果小镇。所有装饰价格都为52000金币。 动画是客户端代码效果，好友做客时看不到。 启用 / 更新后请完全退出游戏再重开。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3840804596",
+      "category": "玩法机制",
+      "bucket": "玩法机制/动态装饰背景糖果欢乐",
+      "subscriptions": 382,
+      "lifetime_subscriptions": 409,
+      "views": 560,
+      "favorited": 2,
+      "file_size_mb": 40.96,
+      "updated_ts": 1795778471,
+      "updated": "2026-11-27",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 27
+    },
+    {
+      "id": "3834731602",
+      "title": "随手装",
+      "brief": "装修少点几下，布置随心一点。选中家具、摆件、地板、壁纸或挂饰，按住左键拖出一排或一片，松手即可批量摆放。点「框收」可把选中的家具收回仓库，完整家具组也能一起收回；点「撤销」或按 Ctrl+Z 撤销最近一批操作。R 旋转可转向的家具，加减按钮调整间隔，按住左侧圆点拖动面板，F8 切换普通摆放，右键取消。优先使用库存，不足时按游戏规则补购并显示预计费用；满意后请点游戏原有的「保存」结算。固定设施及套装沿用游戏原有操作。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834731602",
+      "category": "玩法机制",
+      "bucket": "玩法机制/随手装",
+      "subscriptions": 217,
+      "lifetime_subscriptions": 226,
+      "views": 270,
+      "favorited": 3,
+      "file_size_mb": 0.12,
+      "updated_ts": 1794924580,
+      "updated": "2026-11-17",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.8,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 28
+    },
+    {
+      "id": "3838785415",
+      "title": "更好的时光餐厅·每日签到",
+      "brief": "每天进入餐厅后可签到领取金币：工作日为等级×1000，周六/周日为等级×2000。签到面板按月历显示本月已签到与未签到日期，进店自动弹出；右侧「签到」悬浮按钮可拖动并记住位置，F6 打开/关闭面板。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838785415",
+      "category": "玩法机制",
+      "bucket": "玩法机制/更好的时光餐厅每日签",
+      "subscriptions": 331,
+      "lifetime_subscriptions": 363,
+      "views": 444,
+      "favorited": 2,
+      "file_size_mb": 0.08,
+      "updated_ts": 1794545262,
+      "updated": "2026-11-13",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 29
+    },
+    {
+      "id": "3838405732",
+      "title": "更好的时光餐厅·跳过扩建动画",
+      "brief": "不再播放施工动画。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838405732",
+      "category": "玩法机制",
+      "bucket": "玩法机制/更好的时光餐厅跳过扩",
+      "subscriptions": 518,
+      "lifetime_subscriptions": 566,
+      "views": 529,
+      "favorited": 4,
+      "file_size_mb": 1.66,
+      "updated_ts": 1794492001,
+      "updated": "2026-11-12",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.5,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 30
+    },
+    {
+      "id": "3834155051",
+      "title": "金币巧克力",
+      "brief": "三道菜：①「金币巧克力」售价5200/经验5200；②「钢卷」500/500（均成本1、挂全部7个主菜系）；③配餐「意大利面拌42号混凝土」200/200，进店即买。 本mod只适用于想爽一下的玩家，介意数值升太快的请避免下载",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834155051",
+      "category": "玩法机制",
+      "bucket": "玩法机制/金币巧克力",
+      "subscriptions": 305,
+      "lifetime_subscriptions": 338,
+      "views": 373,
+      "favorited": 1,
+      "file_size_mb": 2.85,
+      "updated_ts": 1793888523,
+      "updated": "2026-11-05",
+      "tags": [
+        "Dish"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 31
+    },
+    {
+      "id": "3833425952",
+      "title": "示例：装修商店新增包房风格",
+      "brief": "装修商店多一款包房风格「竹影茶寮」，6 格普通包房和 8 格豪华包房各一份，家具全用官方的。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833425952",
+      "category": "玩法机制",
+      "bucket": "玩法机制/示例装修商店新增包房",
+      "subscriptions": 374,
+      "lifetime_subscriptions": 394,
+      "views": 450,
+      "favorited": 2,
+      "file_size_mb": 0.33,
+      "updated_ts": 1793773666,
+      "updated": "2026-11-04",
+      "tags": [
+        "Decor"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 74.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 32
+    },
+    {
+      "id": "3833426003",
+      "title": "示例：18×18 大厅、更快节奏和答题奖励",
+      "brief": "店主和客人走得更快，答题奖励更多，大厅能扩到 18×18。启用后会改几处价格、走路速度，加第 21 档餐厅；扩建后停用，大厅不会缩回。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833426003",
+      "category": "玩法机制",
+      "bucket": "玩法机制/示例18×18大厅、",
+      "subscriptions": 287,
+      "lifetime_subscriptions": 326,
+      "views": 437,
+      "favorited": 2,
+      "file_size_mb": 0.8,
+      "updated_ts": 1793773682,
+      "updated": "2026-11-04",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 33
+    },
+    {
+      "id": "3848500419",
+      "title": "提拉米苏配餐",
+      "brief": "配餐栏新增12款不同风味的提拉米苏：奥利奥、百香果、草莓、焦糖海盐、咖啡、蓝莓、榴莲、芒果橙子、玫瑰荔枝、抹茶、巧克力和椰蓉。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848500419",
+      "category": "玩法机制",
+      "bucket": "玩法机制/提拉米苏配餐",
+      "subscriptions": 240,
+      "lifetime_subscriptions": 257,
+      "views": 285,
+      "favorited": 4,
+      "file_size_mb": 1.71,
+      "updated_ts": 1796027638,
+      "updated": "2026-11-30",
+      "tags": [
+        "Dish"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 34
+    },
+    {
+      "id": "3834563599",
+      "title": "饮品解锁与月饼上架，月饼售卖价格x10倍",
+      "brief": "解锁多种月饼、配餐饮品可使用，月饼售卖价格x10倍",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834563599",
+      "category": "玩法机制",
+      "bucket": "玩法机制/饮品解锁与月饼上架月",
+      "subscriptions": 311,
+      "lifetime_subscriptions": 340,
+      "views": 375,
+      "favorited": 3,
+      "file_size_mb": 0.07,
+      "updated_ts": 1793951532,
+      "updated": "2026-11-06",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.0,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 35
+    },
+    {
+      "id": "3837838300",
+      "title": "伴侣系统（联网结伴 · 经济合并）",
+      "brief": "右上角出现一个情侣图标，点开可以和 Steam 好友结为伴侣，一个存档只允许一对。结伴后两人的金币合并成同一笔共同资产，谁赚谁花都实时同步。界面里有动漫情侣插画、共同资产和分手按钮：分手时自动扣掉共同资产的 50%，剩下的 50% 两人平分。 需要双方都装本 Mod、互为 Steam 好友、并从 Steam 客户端启动游戏。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837838300",
+      "category": "玩法机制",
+      "bucket": "玩法机制/伴侣系统联网结伴经济",
+      "subscriptions": 129,
+      "lifetime_subscriptions": 136,
+      "views": 337,
+      "favorited": 1,
+      "file_size_mb": 1.72,
+      "updated_ts": 1794401321,
+      "updated": "2026-11-11",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 71.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 36
+    },
+    {
+      "id": "3835168751",
+      "title": "四季餐桌系列",
+      "brief": "新增四套四季主题的桌椅系列，分别使用春夏秋冬的灵感设计。每套桌椅定价均为5000。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835168751",
+      "category": "玩法机制",
+      "bucket": "玩法机制/四季餐桌系列",
+      "subscriptions": 251,
+      "lifetime_subscriptions": 271,
+      "views": 328,
+      "favorited": 2,
+      "file_size_mb": 0.5,
+      "updated_ts": 1795084208,
+      "updated": "2026-11-19",
+      "tags": [
+        "Decor"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 37
+    },
+    {
+      "id": "3852859069",
+      "title": "自定义加速/自动答题/自动打地鼠/快速挂机",
+      "brief": "我只是一个许愿的，如果有BUG或者新需求评论一下，我继续找AI许愿 试了一下应该没啥问题 有如下功能（AI写的） F6 打开面板，F7 恢复正常流速，F8 隐藏或重新显示右上角加速按钮（按钮上也有提示）。营业速度 1～100 倍，可用滑条自由拖动或直接输入任意数值；本地倒计时 1～3600 倍。营业倍速会按需放宽 Unity 每帧时间上限，避免 60 FPS 下被引擎钳制在约 20 倍。「日常助手」提供三项默认关闭的自动功能：自动打地鼠（沿用原版奖励与每日上限）、自动答题（打开答题窗口后自动选答案并提交，奖",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852859069",
+      "category": "玩法机制",
+      "bucket": "玩法机制/自定义加速自动答题自",
+      "subscriptions": 71,
+      "lifetime_subscriptions": 79,
+      "views": 103,
+      "favorited": 0,
+      "file_size_mb": 0.11,
+      "updated_ts": 1796871908,
+      "updated": "2026-12-10",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 38
+    },
+    {
+      "id": "3833406450",
+      "title": "偷菜防误触",
+      "brief": "对好友的菜品栏单击时可对该菜品加锁，再次点击可解锁。对出餐台上的菜品，当被加锁时，点击后将不会触发偷菜结算。解决想偷特定菜品但易误触其他菜品的问题。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833406450",
+      "category": "玩法机制",
+      "bucket": "玩法机制/偷菜防误触",
+      "subscriptions": 157,
+      "lifetime_subscriptions": 174,
+      "views": 328,
+      "favorited": 0,
+      "file_size_mb": 2.89,
+      "updated_ts": 1793769214,
+      "updated": "2026-11-04",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 39
+    },
+    {
+      "id": "3843995621",
+      "title": "羊年新春全套家具",
+      "brief": "以2027年丁未羊年生肖新春为主题制作的家具组，包含：墙纸2套，桌椅、炉灶、地板、学艺台、出餐台和大厅装饰各1套，无墙饰。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843995621",
+      "category": "玩法机制",
+      "bucket": "玩法机制/羊年新春全套家具",
+      "subscriptions": 165,
+      "lifetime_subscriptions": 170,
+      "views": 265,
+      "favorited": 1,
+      "file_size_mb": 1.4,
+      "updated_ts": 1795334505,
+      "updated": "2026-11-22",
+      "tags": [
+        "Decor"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 40
+    },
+    {
+      "id": "3841816337",
+      "title": "马卡龙全套家具",
+      "brief": "新增全套马卡龙主题元素系列的家具：地板2个、大厅装饰2个，其余部件各1个。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3841816337",
+      "category": "玩法机制",
+      "bucket": "玩法机制/马卡龙全套家具",
+      "subscriptions": 180,
+      "lifetime_subscriptions": 187,
+      "views": 221,
+      "favorited": 1,
+      "file_size_mb": 1.34,
+      "updated_ts": 1794986951,
+      "updated": "2026-11-18",
+      "tags": [
+        "Decor"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 41
+    },
+    {
+      "id": "3838370777",
+      "title": "时光餐厅模组工作室",
+      "brief": "在游戏内创建与修改菜品、家具和人物；生成可独立启用/发布的内容包。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838370777",
+      "category": "玩法机制",
+      "bucket": "玩法机制/时光餐厅模组工作室",
+      "subscriptions": 145,
+      "lifetime_subscriptions": 164,
+      "views": 576,
+      "favorited": 0,
+      "file_size_mb": 0.16,
+      "updated_ts": 1794487289,
+      "updated": "2026-11-12",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 42
+    },
+    {
+      "id": "3833426212",
+      "title": "示例：新增家具与家具组",
+      "brief": "装修商店多一套蓝漆家具：讲台、木地板、木墙面、精致木窗，和课桌套椅、火红炉灶、竹编餐台、老木学艺台四组，都由官方家具改色。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833426212",
+      "category": "玩法机制",
+      "bucket": "玩法机制/示例新增家具与家具组",
+      "subscriptions": 142,
+      "lifetime_subscriptions": 151,
+      "views": 182,
+      "favorited": 1,
+      "file_size_mb": 0.29,
+      "updated_ts": 1793773758,
+      "updated": "2026-11-04",
+      "tags": [
+        "Decor"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 43
+    },
+    {
+      "id": "3847792912",
+      "title": "变异顾客",
+      "brief": "顾客进门 20% 随机变异：暴食吞噬者：一次吃好几道菜、猪猪头：制造多个分身、巡星旅客：自带飞碟，会飞！魔术小狸：把食物变大。每种可单独开关；右下角还能调菜量和分身数。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847792912",
+      "category": "玩法机制",
+      "bucket": "玩法机制/变异顾客",
+      "subscriptions": 94,
+      "lifetime_subscriptions": 102,
+      "views": 149,
+      "favorited": 1,
+      "file_size_mb": 2.81,
+      "updated_ts": 1796051815,
+      "updated": "2026-11-30",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.6,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 44
+    },
+    {
+      "id": "3833425064",
+      "title": "示例：新增两道菜和一种材料",
+      "brief": "加配餐「桂花酸梅汤」（进店就能买）、川菜主菜「夫妻肺片」（要花金币学）和新材料「花椒」。新手从这包开始，复制改名就能做自己的菜。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833425064",
+      "category": "玩法机制",
+      "bucket": "玩法机制/示例新增两道菜和一种",
+      "subscriptions": 113,
+      "lifetime_subscriptions": 128,
+      "views": 165,
+      "favorited": 1,
+      "file_size_mb": 0.54,
+      "updated_ts": 1793773419,
+      "updated": "2026-11-04",
+      "tags": [
+        "Dish"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 45
+    },
+    {
+      "id": "3850464570",
+      "title": "一键补充食材",
+      "brief": "营业界面菜单条下方新增「一键补充」按钮，一次把所有已上架的菜补满库存。补货规则完全沿用游戏原生逻辑（消耗金币、受容量上限约束），金币不足时按余额能补多少补多少。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850464570",
+      "category": "玩法机制",
+      "bucket": "玩法机制/一键补充食材",
+      "subscriptions": 86,
+      "lifetime_subscriptions": 96,
+      "views": 103,
+      "favorited": 1,
+      "file_size_mb": 0.09,
+      "updated_ts": 1796367214,
+      "updated": "2026-12-04",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 46
+    },
+    {
+      "id": "3845213253",
+      "title": "樱花树学园背景",
+      "brief": "场景穿越页面新增一套背景“樱花树学园”，含白天夜晚双场景",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845213253",
+      "category": "玩法机制",
+      "bucket": "玩法机制/樱花树学园背景",
+      "subscriptions": 115,
+      "lifetime_subscriptions": 128,
+      "views": 136,
+      "favorited": 1,
+      "file_size_mb": 24.68,
+      "updated_ts": 1795522337,
+      "updated": "2026-11-24",
+      "tags": [
+        "Decor"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 47
+    },
+    {
+      "id": "3838390833",
+      "title": "一键辞退全部员工",
+      "brief": "在员工详情界面右侧加一个「辞退全部」按钮，点两次确认后辞退所有员工；默认保留超级员工，可按剩余工时退款。F9 打开设置面板。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838390833",
+      "category": "玩法机制",
+      "bucket": "玩法机制/一键辞退全部员工",
+      "subscriptions": 88,
+      "lifetime_subscriptions": 114,
+      "views": 125,
+      "favorited": 0,
+      "file_size_mb": 0.15,
+      "updated_ts": 1794490135,
+      "updated": "2026-11-12",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 48
+    },
+    {
+      "id": "3833406693",
+      "title": "启动默认全屏",
+      "brief": "默认以无边框全屏启动游戏，无需手动点击全屏按钮。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833406693",
+      "category": "玩法机制",
+      "bucket": "玩法机制/启动默认全屏",
+      "subscriptions": 106,
+      "lifetime_subscriptions": 114,
+      "views": 130,
+      "favorited": 0,
+      "file_size_mb": 0.33,
+      "updated_ts": 1793769259,
+      "updated": "2026-11-04",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 49
+    },
+    {
+      "id": "3848936982",
+      "title": "刻晴风格服装",
+      "brief": "在店主的服装商城新增原创紫白裙装与双马尾假发，各售 1 金币。购买后可在衣柜重复穿戴。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848936982",
+      "category": "玩法机制",
+      "bucket": "玩法机制/刻晴风格服装",
+      "subscriptions": 66,
+      "lifetime_subscriptions": 76,
+      "views": 131,
+      "favorited": 2,
+      "file_size_mb": 0.14,
+      "updated_ts": 1796095852,
+      "updated": "2026-12-01",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.5,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 50
+    },
+    {
+      "id": "3837483518",
+      "title": "餐厅贷款",
+      "brief": "按等级和餐厅价值贷款，3/7/14天可选；到期自动扣款并保留等级×1000金币；逾期禁止招募员工。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837483518",
+      "category": "玩法机制",
+      "bucket": "玩法机制/餐厅贷款",
+      "subscriptions": 65,
+      "lifetime_subscriptions": 76,
+      "views": 187,
+      "favorited": 0,
+      "file_size_mb": 0.18,
+      "updated_ts": 1794336633,
+      "updated": "2026-11-11",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.5,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 51
+    },
+    {
+      "id": "3833426069",
+      "title": "示例：代码 Mod 进店弹欢迎提示",
+      "brief": "每次进店会弹出提示「示例代码Mod已生效：欢迎光临！」，3 秒后自动消失。这是代码 Mod（DLL）示例，源码在 Source 文件夹；取消勾选后要重启游戏才完全恢复。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833426069",
+      "category": "玩法机制",
+      "bucket": "玩法机制/示例代码mod进店弹",
+      "subscriptions": 48,
+      "lifetime_subscriptions": 55,
+      "views": 94,
+      "favorited": 0,
+      "file_size_mb": 0.06,
+      "updated_ts": 1793773703,
+      "updated": "2026-11-04",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.6,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 52
+    },
+    {
+      "id": "3833425832",
+      "title": "示例：改官方菜的名字、售价和上架",
+      "brief": "「四川泡菜」改名「老坛四川泡菜」，售价 4→9 并换图；「麻辣萝卜干」从菜谱下架；材料「大白菜」改名换图。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833425832",
+      "category": "玩法机制",
+      "bucket": "玩法机制/示例改官方菜的名字、",
+      "subscriptions": 47,
+      "lifetime_subscriptions": 57,
+      "views": 146,
+      "favorited": 0,
+      "file_size_mb": 0.38,
+      "updated_ts": 1793773628,
+      "updated": "2026-11-04",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 53
+    },
+    {
+      "id": "3858688745",
+      "title": "经验与金币倍率",
+      "brief": "经验与金币的获取量按倍率放大，默认各 2 倍；扣费、退款不翻倍。 模组页面点设置可以设置倍率，设置保存直接生效，不需要重启游戏。 模组页面勾选之后需要重启游戏才可看到设置按钮",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858688745",
+      "category": "玩法机制",
+      "bucket": "玩法机制/经验与金币倍率",
+      "subscriptions": 32,
+      "lifetime_subscriptions": 33,
+      "views": 32,
+      "favorited": 0,
+      "file_size_mb": 0.11,
+      "updated_ts": 1797661592,
+      "updated": "2026-12-19",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 54
+    },
+    {
+      "id": "3845797945",
+      "title": "粑粑小甜心",
+      "brief": "粑粑系列主菜，共 7 种：秘制 / 草莓 / 奥利奥 / 菠萝 / 进口 / 国产 / 黄金。七个主菜系各有一份，开档选哪个菜系都能看到。 吃完有概率被投诉：顾客甩脸色并扣少量金币。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845797945",
+      "category": "玩法机制",
+      "bucket": "玩法机制/粑粑小甜心",
+      "subscriptions": 29,
+      "lifetime_subscriptions": 36,
+      "views": 68,
+      "favorited": 0,
+      "file_size_mb": 1.57,
+      "updated_ts": 1795624249,
+      "updated": "2026-11-26",
+      "tags": [
+        "Dish"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 55
+    },
+    {
+      "id": "3849425013",
+      "title": "更好的时光餐厅：吃货奖励加强",
+      "brief": "每天吃货金币 = 餐厅等级×餐厅档次×系数（默认10000）。按 F5 或点「吃货」悬浮按钮调整，设置自动保存，奶油金棕界面。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849425013",
+      "category": "玩法机制",
+      "bucket": "玩法机制/更好的时光餐厅吃货奖",
+      "subscriptions": 32,
+      "lifetime_subscriptions": 33,
+      "views": 62,
+      "favorited": 0,
+      "file_size_mb": 0.07,
+      "updated_ts": 1796181196,
+      "updated": "2026-12-02",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 56
+    },
+    {
+      "id": "3853253351",
+      "title": "员工续约",
+      "brief": "在员工页面添加续约按钮, 可以花费 5000 金币延长雇期 12 小时，但不改变体力。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853253351",
+      "category": "玩法机制",
+      "bucket": "玩法机制/员工续约",
+      "subscriptions": 20,
+      "lifetime_subscriptions": 21,
+      "views": 53,
+      "favorited": 0,
+      "file_size_mb": 0.03,
+      "updated_ts": 1796793371,
+      "updated": "2026-12-09",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 57
+    },
+    {
+      "id": "3860907214",
+      "title": "雇员少女汐潼",
+      "brief": "基于Mod“鲸鱼娘雇员”的模板制作：名叫汐潼的少女，能当服务员也能当厨师，每名雇期24小时，移速为普通雇员的1.5倍，全店金币和经验各+15%，加成可叠加，也可重复雇佣。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860907214",
+      "category": "玩法机制",
+      "bucket": "玩法机制/雇员少女汐潼",
+      "subscriptions": 11,
+      "lifetime_subscriptions": 13,
+      "views": 20,
+      "favorited": 0,
+      "file_size_mb": 2.36,
+      "updated_ts": 1797932093,
+      "updated": "2026-12-22",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 58
+    }
+  ],
+  "note": "安全版：已剔除 9 个同数值冲突项（22 菜槽整合包 / 26 30x30大厅 / 28 效率助手 / 29 月饼原价 / 35 门控调速 / 43 百人上限 / 50 闽菜示例 / 57 重平衡 / 66 来客调速）",
+  "dropped": [
+    {
+      "rank": 22,
+      "title": "菜槽管理整合包 - 扩容更多菜配菜第三菜系一键加菜"
+    },
+    {
+      "rank": 26,
+      "title": "30×30大厅"
+    },
+    {
+      "rank": 28,
+      "title": "餐厅效率助手"
+    },
+    {
+      "rank": 29,
+      "title": "饮品解锁与月饼上架"
+    },
+    {
+      "rank": 35,
+      "title": "门控调速：自定义来客与行走速度"
+    },
+    {
+      "rank": 43,
+      "title": "提升雇佣上限人数为100人"
+    },
+    {
+      "rank": 50,
+      "title": "示例：新菜系「闽菜」和开局布局"
+    },
+    {
+      "rank": 57,
+      "title": "更好的雇员人数"
+    },
+    {
+      "rank": 66,
+      "title": "来客速度自由调节"
+    }
+  ]
+}

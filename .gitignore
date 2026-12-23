@@ -10,6 +10,10 @@ __pycache__/
 # 日志
 *.log
 
+# 账号凭据（绝对不要提交）
+cookie.txt
+*cookie*.txt
+
 # 系统
 Thumbs.db
 desktop.ini
