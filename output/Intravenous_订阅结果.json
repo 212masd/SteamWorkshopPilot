@@ -58,20 +58,22 @@
     "3456789021",
     "2731173909",
     "2731045894",
-    "3626508153"
+    "3626508153",
+    "2712810335"
   ],
   "already": [],
-  "fail": [
+  "fail": [],
+  "total": 60,
+  "elapsed_sec": 174.7,
+  "note": "ok=本次新订上；already=原本已订；判断依据为 13 字节 {\"success\":1/2} 回执",
+  "recovered_after_retry": [
     {
       "id": "2712810335",
       "title": "Subway Raid",
-      "code": null,
-      "verdict": "error",
-      "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>",
-      "snippet": ""
+      "note": "首次 SSL UNEXPECTED_EOF_WHILE_READING，单条重试一次即 HTTP 200 + 13 字节 {\"success\":1}，详情页回读已订阅=True"
     }
   ],
-  "total": 60,
-  "elapsed_sec": 174.7,
-  "note": "ok=本次新订上；already=原本已订；判断依据为 13 字节 {\"success\":1/2} 回执"
+  "final_ok": 60,
+  "final_total": 60,
+  "all_done": true
 }
