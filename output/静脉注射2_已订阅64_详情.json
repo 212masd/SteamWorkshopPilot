@@ -1,0 +1,1397 @@
+{
+  "appid": "2608270",
+  "count": 64,
+  "items": [
+    {
+      "id": "3443562077",
+      "title": "Vector .45 ACP Conversion",
+      "category": "玩法机制",
+      "bucket": "玩法机制/vector45ac",
+      "subs": 3500,
+      "size_mb": 0.0,
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "DISCLAIMER: You must own the Intravenous 2 Supporter Pack in order to use this attachment, the mod now contains a check to see if you have the Supporter Pack. If you do not have it installed, the script for the new attachment will not fire, preventing any",
+      "score": 85.7,
+      "updated": "2025-08-19",
+      "source": "snapshot",
+      "order": 1
+    },
+    {
+      "id": "3571973056",
+      "title": "Military Vests",
+      "category": "玩法机制",
+      "bucket": "玩法机制/militaryve",
+      "subs": 1606,
+      "size_mb": 0.02,
+      "tags": [
+        "Gameplay",
+        "Miscellaneous",
+        "Objects",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "a few variants of armors for military use moddb page is up: https://www.moddb.com/mods/military-vests",
+      "score": 79.2,
+      "updated": "2025-12-30",
+      "source": "snapshot",
+      "order": 2
+    },
+    {
+      "id": "3489887638",
+      "title": "Katana",
+      "category": "玩法机制",
+      "bucket": "玩法机制/katana",
+      "subs": 1375,
+      "size_mb": 0.22,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Adds in a katana to use as a primary melee weapon. FUTURE PLAN FOR THE KATANA: Reflect bullet on right click",
+      "score": 72.9,
+      "updated": "2025-07-19",
+      "source": "snapshot",
+      "order": 3
+    },
+    {
+      "id": "3383071669",
+      "title": "Penthouse",
+      "category": "音效音乐",
+      "bucket": "音效音乐/penthouse",
+      "subs": 3003,
+      "size_mb": 5.81,
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Tight small map with many ways to sneak through Objectives : Steal the laptop Extract to where you came from Ghost playstyle can be achieved from beginning to end Map Variant : Penthouse Assault https://steamcommunity.com/sharedfiles/filedetails/?id=341638",
+      "score": 79.6,
+      "updated": "2025-01-29",
+      "source": "snapshot",
+      "order": 4
+    },
+    {
+      "id": "3482050298",
+      "title": "Heckler & Koch XM8",
+      "category": "玩法机制",
+      "bucket": "玩法机制/heckler&ko",
+      "subs": 2200,
+      "size_mb": 0.17,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "brief": "Adds the H\\u0026K XM8 to the game A more versatile prototype wapon derived from the G36C, it has a variety of attachments, including an extended barrel, 4x Scope and Drum Mag for DMR/LMG configurations, as well as a (totally balanced) 7.62x51mm conversion that",
+      "score": 79.1,
+      "updated": "2025-05-16",
+      "source": "snapshot",
+      "order": 5
+    },
+    {
+      "id": "3394907574",
+      "title": "SG552",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sg552",
+      "subs": 3576,
+      "size_mb": 0.22,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Mod that brings an SG552 into the game. It has couple of attachments. And one of them is a (fictional) BELTFED conversion. Not only it gives you 150 rounds of ammunition, but it also increases the fire rate above 1000 rpm (for shits and giggles)",
+      "score": 80.2,
+      "updated": "2025-02-17",
+      "source": "snapshot",
+      "order": 6
+    },
+    {
+      "id": "3443561874",
+      "title": "HK51",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hk51",
+      "subs": 3626,
+      "size_mb": 1.02,
+      "tags": [
+        "Weapons",
+        "Audio",
+        "Graphics",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Adds the H\\u0026K HK51 into Intravenous 2. This was my first weapon mod for IV2, and was initially released during the v1.2.0 BETA. Features custom sprites and sound. Balanced to be an inaccurate, very agile but high recoil alternative to the HK417. I hope you",
+      "score": 81.2,
+      "updated": "2025-03-22",
+      "source": "snapshot",
+      "order": 7
+    },
+    {
+      "id": "3473566554",
+      "title": "DS Arms SA58 FAL",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dsarmssa58",
+      "subs": 2848,
+      "size_mb": 0.17,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Adds the DS Arms version of the FN FAL to the game Balanced around being an overall more versatile weapon then the HK417, with slightly worse accuracy/stability stats, but with higher base damage and a greater assortment of attachments,, including a drum m",
+      "score": 81.3,
+      "updated": "2025-05-17",
+      "source": "snapshot",
+      "order": 8
+    },
+    {
+      "id": "3474052846",
+      "title": "Minigun",
+      "category": "玩法机制",
+      "bucket": "玩法机制/minigun",
+      "subs": 2084,
+      "size_mb": 0.12,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "THE THUMBNAIL IS SHIT BECAUSE GAME DOES NOT WANT TO UPLOAD THE ACTUAL THUMBNAIL AND ITS PISSING ME OFF! Anyways... You ever said \\\"oh man.. if only there was something to fuel my bloodthisty and trigger happy urges\\\" while playing the nightclub mission? Well",
+      "score": 81.6,
+      "updated": "2025-07-19",
+      "source": "snapshot",
+      "order": 9
+    },
+    {
+      "id": "3469752632",
+      "title": "Flamethrower",
+      "category": "音效音乐",
+      "bucket": "音效音乐/flamethrow",
+      "subs": 2773,
+      "size_mb": 0.13,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Ever said; \\\"Hmm this game so poopoo because stealth is veeery important\\\"? Well neither did I but I work unlike most of you unemployed people and WANT THIS TO BE FASTER PACED AAAAAAAA Anyways here y'all go. Functional flamethrower mod that also offers attac",
+      "score": 81.7,
+      "updated": "2025-05-01",
+      "source": "snapshot",
+      "order": 10
+    },
+    {
+      "id": "3829272673",
+      "title": "Heat Signature Standard & Concussive Pistols",
+      "category": "玩法机制",
+      "bucket": "玩法机制/heatsignat",
+      "subs": 240,
+      "size_mb": 0.08,
+      "tags": [
+        "Weapons",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Adds the standard Gun and the Concussive Gun from the 2017 roguelike Heat Signature into Intravenous 2, complete with sounds and weapon attachments. The Heat Signature logo and foreground gun sprites in the preview image are owned by Suspicious Development",
+      "score": 81.8,
+      "updated": "2026-12-16",
+      "source": "snapshot",
+      "order": 11
+    },
+    {
+      "id": "3447379547",
+      "title": "METRO",
+      "category": "玩法机制",
+      "bucket": "玩法机制/metro",
+      "subs": 2962,
+      "size_mb": 0.35,
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Stealth level. The story : Steve was careless. He got too close to a secret government agency and was taken captive. Now imprisoned in an old, abandoned subway, he must find a way to escape. ----------------- How to play METRO ? Once the main campaign is f",
+      "score": 81.9,
+      "updated": "2025-03-19",
+      "source": "snapshot",
+      "order": 12
+    },
+    {
+      "id": "3391768573",
+      "title": "The Christmas Story",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thechristm",
+      "subs": 3814,
+      "size_mb": 88.91,
+      "tags": [
+        "Levels",
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "About the mod : It's Christmas soon - and Steve with Sean decide to celebrate it together. What could possibly go wrong? As it turns out, everything. The Christmas Story is a custom campaign consisting of 8 (5 gameplay + 3 hideout) levels. Includes custom",
+      "score": 82.2,
+      "updated": "2025-01-11",
+      "source": "snapshot",
+      "order": 13
+    },
+    {
+      "id": "3491043550",
+      "title": "Staccato P",
+      "category": "玩法机制",
+      "bucket": "玩法机制/staccatop",
+      "subs": 2553,
+      "size_mb": 0.51,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "This mod adds the Staccato P into Intravenous 2. This is an overhaul of the old STI 2011 mod with custom sounds, redesigned sprites and some additional attachments. Available variants: - Modern Staccato P - Staccato P 2019/STI 2011 - Staccato XL - STI Edge",
+      "score": 82.4,
+      "updated": "2025-07-15",
+      "source": "snapshot",
+      "order": 14
+    },
+    {
+      "id": "3489769201",
+      "title": "AMT Hardballer",
+      "category": "音效音乐",
+      "bucket": "音效音乐/amthardbal",
+      "subs": 2129,
+      "size_mb": 0.32,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "This mod adds the AMT Hardballer into Intravenous 2. It is basically an M1911 alternative (like its irl counterpart) for those without the Supporter Pack. A pretty versatile weapon at most ranges thanks to 2 types of caliber conversions (.40S\\u0026W or 10mm), ",
+      "score": 82.5,
+      "updated": "2025-08-23",
+      "source": "snapshot",
+      "order": 15
+    },
+    {
+      "id": "3399573106",
+      "title": "PKM",
+      "category": "玩法机制",
+      "bucket": "玩法机制/pkm",
+      "subs": 4831,
+      "size_mb": 0.29,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "I introduce you to the PKM Mod! it contains: -12 attachments -firerate of 800 rounds per minute -is chambered in 7,62x39mm (cuz me lazy lol) this mod is made by territheterrible on discord Big thanks to Avo for helping my stupid arse \\u003c3",
+      "score": 82.6,
+      "updated": "2025-01-14",
+      "source": "snapshot",
+      "order": 16
+    },
+    {
+      "id": "3833590735",
+      "title": "Akimbo | Dual Wield Pistols",
+      "category": "玩法机制",
+      "bucket": "玩法机制/akimbodual",
+      "subs": 332,
+      "size_mb": 0.71,
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Akimbo | Dual Wield Pistols Adds an Akimbo (Dual Wield) attachment to every pistol except the VP9. Modded pistols get it automatically too, but that may not work 100% correctly. To get it: pick a pistol in the loadout and buy the new Dual Wield attachment.",
+      "score": 82.9,
+      "updated": "2026-11-04",
+      "source": "snapshot",
+      "order": 17
+    },
+    {
+      "id": "3856041273",
+      "title": "Extended Ordnances",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extendedor",
+      "subs": 313,
+      "size_mb": 2.57,
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "More gadgets, more ways to approach a tactical encounter... Extended Ordnances is a mod that adds several gadgets and utility weapons. Each item is designed to expand both your lethal and non-lethal potential. https://i.imgur.com/phYrxFU.png The TC68 is a",
+      "score": 83.6,
+      "updated": "2026-12-21",
+      "source": "snapshot",
+      "order": 18
+    },
+    {
+      "id": "3475373689",
+      "title": "Combat Knife",
+      "category": "玩法机制",
+      "bucket": "玩法机制/combatknif",
+      "subs": 2575,
+      "size_mb": 0.01,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "A tool that will aid you even when guns fail. A must on the battlefield.... The Combat Knife. The Combat Knife is a gear equipment similar to the throwing knife, however it cannot be thrown and it deals more damage (75 total, hand to hand level 3 = +25% dm",
+      "score": 83.7,
+      "updated": "2025-07-19",
+      "source": "snapshot",
+      "order": 19
+    },
+    {
+      "id": "3840263049",
+      "title": "KS-23",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ks23",
+      "subs": 394,
+      "size_mb": 0.25,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "This mod adds USSR-made KS-23 shotgun and 6 different ammo types for it: 1. 4 gauge buckshot 2. \\\"Zvezda\\\" (flashbang ammo) 3. \\\"Cheremuha - 7M\\\" (sleep gas ammo) 4. Dragon breath ammo. 5. Slug ammo that breaks-open doors and pierces through them 6. Non lethal",
+      "score": 84.5,
+      "updated": "2026-12-09",
+      "source": "snapshot",
+      "order": 20
+    },
+    {
+      "id": "3811012675",
+      "title": "Odede Dispute - 2nd Connection",
+      "category": "玩法机制",
+      "bucket": "玩法机制/odededispu",
+      "subs": 450,
+      "size_mb": 98.44,
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "The sequel to Zaibatsu Incident - 1st Connection! https://steamcommunity.com/sharedfiles/filedetails/?id=3561171292 (Upvotes appreciated!) \\\"The balance in Meilien has shattered, and now each Family is in a desperate bid to seize more power following the ca",
+      "score": 85.8,
+      "updated": "2026-11-17",
+      "source": "snapshot",
+      "order": 21
+    },
+    {
+      "id": "3470061134",
+      "title": "Sean's Sprite Fixes",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sean'sspri",
+      "subs": 1416,
+      "size_mb": 0.08,
+      "tags": [
+        "Graphics",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Simply put, this mod fixes some glitchy or odd looking sprites for certain weapons in Intravenous 2. This is done by just replaces the sprites in question with the ones I tweaked myself. The sprites presented in the comparisons aren't the only ones, they a",
+      "score": 86.0,
+      "updated": "2026-02-26",
+      "source": "snapshot",
+      "order": 22
+    },
+    {
+      "id": "3457136488",
+      "title": "LevelPlayStatsMod",
+      "category": "玩法机制",
+      "bucket": "玩法机制/levelplays",
+      "subs": 4848,
+      "size_mb": 0.05,
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "A simple mod that displays in-game kill stats (in game pause menu). The mod displays: how many enemies did the player kill; how many enemies died (not only the player killed); how many enemies stunned; how many civilians the player killed; how many civilia",
+      "score": 86.6,
+      "updated": "2025-04-20",
+      "source": "snapshot",
+      "order": 23
+    },
+    {
+      "id": "3708546782",
+      "title": "VAG 73 - Experimental Soviet Firepower Marvel",
+      "category": "玩法机制",
+      "bucket": "玩法机制/vag73exper",
+      "subs": 1235,
+      "size_mb": 0.57,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "brief": "The Exterminator's Arsenal proudly presents The Gerasimenko VAG-73 Machine Pistol Note: Special thanks to h00st0n for suggesting this gun. The brainchild of one man Ahhh... The VAG-73! Where do I even start? Vladimir Alekseevich Gerasimenko was an engineer",
+      "score": 87.0,
+      "updated": "2026-05-14",
+      "source": "snapshot",
+      "order": 24
+    },
+    {
+      "id": "3750190439",
+      "title": "NVG Variations 2.0",
+      "category": "玩法机制",
+      "bucket": "玩法机制/nvgvariati",
+      "subs": 827,
+      "size_mb": 0.02,
+      "tags": [
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Bored of the greenish NVG? NVG Variations 1.0 doesn't satisfy you, and you want your custom color? This is the mod for you. This mod adds: - A fully customizable NVG shader, with a widget in the pause menu, displaying real-time modifications and saved betw",
+      "score": 88.1,
+      "updated": "2026-08-14",
+      "source": "snapshot",
+      "order": 25
+    },
+    {
+      "id": "3623782679",
+      "title": "Detective - Support Mod",
+      "category": "玩法机制",
+      "bucket": "玩法机制/detectives",
+      "subs": 955,
+      "size_mb": 0.0,
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "This is a support mod, it doesn't impact gameplay and isn't useful if you are not a modder. You want to check if another mod is loaded to adapt your mod's behavior, but there's no built-in way to do it? Detective is here for you. This mod provides: - A sha",
+      "score": 88.7,
+      "updated": "2026-08-14",
+      "source": "snapshot",
+      "order": 26
+    },
+    {
+      "id": "3548922353",
+      "title": "Arena Shootout (Update v1.2)",
+      "category": "玩法机制",
+      "bucket": "玩法机制/arenashoot",
+      "subs": 2684,
+      "size_mb": 28.54,
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "brief": "Created by Avo and TerriTheTerri-Ble, this mod brings a custom campaign called \\\"ARENA SHOOTOUT\\\" to the game. REQUIRES THE \\\"OBJECTS + MOD\\\" AS OF UPDATE v1.2 Fight off your opponents on five different maps, with a unique character on each. Upgrade your equip",
+      "score": 88.7,
+      "updated": "2025-11-07",
+      "source": "snapshot",
+      "order": 27
+    },
+    {
+      "id": "3443562205",
+      "title": "Beretta Duology",
+      "category": "玩法机制",
+      "bucket": "玩法机制/berettaduo",
+      "subs": 5186,
+      "size_mb": 0.08,
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Adds the Beretta 92FS and Beretta M93 Raffica into Intravenous 2. They both have custom sprites, and unique attachments and traits that make them stand out from the other handguns in the game. I hope you enjoy. Please leave any feedback and or suggestions",
+      "score": 89.0,
+      "updated": "2025-08-01",
+      "source": "snapshot",
+      "order": 28
+    },
+    {
+      "id": "3443561786",
+      "title": "Honey Badger Remastered + .300 BLK",
+      "category": "玩法机制",
+      "bucket": "玩法机制/honeybadge",
+      "subs": 7561,
+      "size_mb": 1.36,
+      "tags": [
+        "Weapons",
+        "Gameplay",
+        "Objects",
+        "Audio",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Adds the AAC Honey Badger and .300 Blackout as a new caliber into Intravenous 2. Based on my Honey Badger mod for Intravenous 1, this is essentially a remake with new sprites, sound and more. It is balanced to be a similarish alternative to the AS VAL, and",
+      "score": 89.7,
+      "updated": "2025-05-11",
+      "source": "snapshot",
+      "order": 29
+    },
+    {
+      "id": "3725155979",
+      "title": "HK421 - \"The Promise\"",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hk421\"thep",
+      "subs": 1932,
+      "size_mb": 0.32,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "The Exterminator's Arsenal proudly presents The Heckler \\u0026 Koch HK421 Machine Gun The Promise Come in, my friend, and have a look what I've got for you today! ... You might be wonderin' how I got my hands on a brand-new machine gun. Well, there's a bit of ",
+      "score": 90.7,
+      "updated": "2026-05-14",
+      "source": "snapshot",
+      "order": 30
+    },
+    {
+      "id": "3702625754",
+      "title": "HK G11 - \"Kraut Space Magic\"",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hkg11\"krau",
+      "subs": 2049,
+      "size_mb": 0.63,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "The Exterminator's Arsenal proudly presents The Heckler \\u0026 Koch G11 Caseless Assault Rifle Note: This is my first mod for IV2. It's basically been a case of \\\"Wait, no one has done this yet?! Okay, I'm just gonna do it myself then...\\\" It's some kind of Kr",
+      "score": 90.7,
+      "updated": "2026-04-17",
+      "source": "snapshot",
+      "order": 31
+    },
+    {
+      "id": "3477094617",
+      "title": "Home Depot Dungeon - Crypt Demo Available",
+      "category": "玩法机制",
+      "bucket": "玩法机制/homedepotd",
+      "subs": 1098,
+      "size_mb": 217.55,
+      "tags": [
+        "Gameplay",
+        "Levels",
+        "Objects",
+        "Audio",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "READ THE LATEST UPDATE/PATCH NOTE 21 LEVELS AT THE MOMENT OUT OF 42+ (2.5 out of 5 chapters) It is a random evening.. Sean refused to kiss you, and the only thing that seemed like it would help you out is drugs. Steve finally gives up to the drugs, but he",
+      "score": 91.2,
+      "updated": "2026-08-26",
+      "source": "snapshot",
+      "order": 32
+    },
+    {
+      "id": "3572414147",
+      "title": "JUGGERNAUT ARMOR",
+      "category": "玩法机制",
+      "bucket": "玩法机制/juggernaut",
+      "subs": 969,
+      "size_mb": 0.06,
+      "tags": [
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "YOU ARE UP AGAINST THE WALL AND I AM THE FUCKIN WALL! This mod adds... juggernaut armor!!! - 1000 durability points - 90% damage protection and health regen (unless penetrated) - Special ability \\\"Scorpion mag\\\": every time you shoot, your reserve ammo goes",
+      "score": 92.6,
+      "updated": "2026-12-18",
+      "source": "snapshot",
+      "order": 33
+    },
+    {
+      "id": "3538629449",
+      "title": "Green Eyed Devil - NVGs Modifier",
+      "category": "玩法机制",
+      "bucket": "玩法机制/greeneyedd",
+      "subs": 1667,
+      "size_mb": 0.02,
+      "tags": [
+        "Gameplay",
+        "Graphics",
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "You need to buy a basic AR-15 and other weapons, but your character has from the start of his hitman career military-grade night vision goggles... sounds incorrect. Thanks to the new, more realistic visual effects, you'll feel like an apex predator hunting",
+      "score": 94.3,
+      "updated": "2026-08-14",
+      "source": "snapshot",
+      "order": 34
+    },
+    {
+      "id": "3817658973",
+      "title": "Project Gunfighter",
+      "category": "玩法机制",
+      "bucket": "玩法机制/projectgun",
+      "subs": 1606,
+      "size_mb": 1.14,
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Whether it's for vengeance or to save the life of someone close, you'll need the proper instruments to achieve your gunfighting needs. Enter.... https://imgur.com/tkxOowt.png Project Gunfighter is a weapon-pack for Intravenous 2, it adds five unique firea",
+      "score": 95.1,
+      "updated": "2026-10-12",
+      "source": "snapshot",
+      "order": 35
+    },
+    {
+      "id": "3402840597",
+      "title": "MK22 Hushpuppy",
+      "category": "音效音乐",
+      "bucket": "音效音乐/mk22hushpu",
+      "subs": 4552,
+      "size_mb": 7.18,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "This is an MK22 Hush Puppy from MGS3 Capacity: 8 + 1 Firerate: 169 (nice) Mods (10): glowsights, reddot, laser, laser lr, comfort grip, extended magazine, threaded match barrel, threated barrel, suppressor, manual suppressor (without the booster) The gun e",
+      "score": 83.2,
+      "updated": "2025-01-14",
+      "source": "snapshot",
+      "order": 36
+    },
+    {
+      "id": "3532010478",
+      "title": "Extra Mutators (Update 2)",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extramutat",
+      "subs": 2467,
+      "size_mb": 0.02,
+      "tags": [
+        "Gameplay",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Brand new ways to modify your gameplay! This mod adds a collection of 23 new gameplay mutators that can change up your playthrough in various ways. Anything from minor changes to something more playstyle altering, this mod got you covered. Below is a list",
+      "score": 96.1,
+      "updated": "2026-07-20",
+      "source": "snapshot",
+      "order": 37
+    },
+    {
+      "id": "3392382024",
+      "title": "Elimination of competitors",
+      "category": "修复优化",
+      "bucket": "修复优化/eliminatio",
+      "subs": 243,
+      "size_mb": 0.06,
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "My first map in intravenous 2 !!! Description level : You , an ordinary mercenary Dave who took the order . P.s. Map not perfect and may be bugged",
+      "score": 54.1,
+      "updated": "2024-12-26",
+      "source": "snapshot",
+      "order": 38
+    },
+    {
+      "id": "3748663896",
+      "title": "Bad day: Revelations",
+      "category": "修复优化",
+      "bucket": "修复优化/baddayreve",
+      "subs": 48,
+      "size_mb": 0.49,
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Welcome! This is my first campaign, might be bugs but there shouldnt be any so a little about it 2 maps 1 narrative map cool mini story cool maps also any feedback good! ALSO BIG THANKS TO M1CH43L, without his help this mod wouldn't have been released!!!!",
+      "score": 63.7,
+      "updated": "2026-08-17",
+      "source": "snapshot",
+      "order": 39
+    },
+    {
+      "id": "3857473722",
+      "title": "Body Looting (for version 1.5.0. testing Beta)",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/bodylootin",
+      "subs": 28,
+      "size_mb": 0.04,
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "brief": "Adds a \\\"Search\\\" interaction to knocked-out or eliminated enemies, allowing you to scavenge useful supplies from bodies. V1.02 • Better compatibility with other mods: Fixed conflicts with mods that spawn non-interactable NPCs or infinite waves. • Clearer fe",
+      "score": 65.2,
+      "updated": "2026-12-21",
+      "source": "snapshot",
+      "order": 40
+    },
+    {
+      "id": "3856467179",
+      "title": "Player Barks (In-game voicelines)",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/playerbark",
+      "subs": 52,
+      "size_mb": 0.05,
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Player Barks (In-game voicelines) Sean, Steve, and Gideon are no longer mute and will react to the environment. Enjoy up to 500+ new voice-lines! Main Features: Characters Custom voice-lines will play for Steve, Sean, and Gideons. NPCs can also react to yo",
+      "score": 69.2,
+      "updated": "2026-12-21",
+      "source": "snapshot",
+      "order": 41
+    },
+    {
+      "id": "3747106968",
+      "title": "Bad Day 1",
+      "category": "修复优化",
+      "bucket": "修复优化/badday1",
+      "subs": 152,
+      "size_mb": 0.03,
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "This is my very first map so a little about it I will make map series called Bad day. Im very very new at level making so any bugs or balance im not good on it but if u found bugs or any balance changes type it at comments. Any feedback will be good! What",
+      "score": 71.8,
+      "updated": "2026-06-18",
+      "source": "snapshot",
+      "order": 42
+    },
+    {
+      "id": "3835409140",
+      "title": "Fearless Warrior Suit",
+      "category": "美术立绘",
+      "bucket": "美术立绘/fearlesswa",
+      "subs": 120,
+      "size_mb": 0.03,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "brief": "重装无畏者装甲 + M134 米尼岗 “门是给会敲门的人准备的。” 【重装无畏者装甲】 这东西原本不属于任何一支正规部队。它出现在一间被清空的车库里，挂架上还留着上一个主人的名字，已经被磨得看不清了。整件甲没有留出暴露的部位——不是“防护到位”，是彻底不打算让你受伤：子弹打上来不会穿过去，只会把甲体敲掉一块，力道全部记在金属上。 靴子是整件甲最不讲理的部分。钢头、加厚鞋底、鞋跟还焊了一圈加固条——它不是用来走路的，是用来把门从门框里请出去的。锁着的门也一样，一脚。有些门只挨一脚就散了，有些得再来一下，看它当",
+      "score": 74.6,
+      "updated": "2026-11-07",
+      "source": "snapshot",
+      "order": 43
+    },
+    {
+      "id": "3827905708",
+      "title": "PVP",
+      "category": "修复优化",
+      "bucket": "修复优化/pvp",
+      "subs": 109,
+      "size_mb": 0.15,
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "brief": "PVP for Intravenous 2 IF YOU ARE INTRESTED IN MAKING A PVP MAP LEMME KNOW! Join the discord https://discord.gg/T57qnVpSUs Deathmatch rounds on campaign and custom maps for 2 to 4 players. Requires the 4 Player Online Co-op mod. ⚠ Work in progress! Bugs and",
+      "score": 74.8,
+      "updated": "2026-10-31",
+      "source": "snapshot",
+      "order": 44
+    },
+    {
+      "id": "3528994644",
+      "title": "Extra NPC Visuals (Update 1)",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/extranpcvi",
+      "subs": 2873,
+      "size_mb": 22.44,
+      "tags": [
+        "Miscellaneous",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Expand your roster of NPCs with Extra NPC Visuals! Features: Total of 39 new NPC visuals 24 for goons and 15 for pedestrians. These can be accessed directly from the visual selection menu in the level editor Made Steve and Sean be able to be selected as vi",
+      "score": 85.4,
+      "updated": "2025-08-07",
+      "source": "snapshot",
+      "order": 45
+    },
+    {
+      "id": "3607174666",
+      "title": "OST+  (52+2)",
+      "category": "音效音乐",
+      "bucket": "音效音乐/ost522",
+      "subs": 830,
+      "size_mb": 265.32,
+      "tags": [
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Need more tracks for your maps?? Worry not! For this mod is made for mapmakers that are seeking for that \\\"extra\\\" The number in the title represents how many tracks you get by downloading this mod. The + number displays how many tracks are available as ambi",
+      "score": 88.1,
+      "updated": "2026-09-07",
+      "source": "snapshot",
+      "order": 46
+    },
+    {
+      "id": "3506330855",
+      "title": "HK416",
+      "category": "音效音乐",
+      "bucket": "音效音乐/hk416",
+      "subs": 5726,
+      "size_mb": 0.33,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Sounds, most attachments and their descriptions were inspired or taken from the Urban Decay mod pack for Garry's Mod. https://imgur.com/taWMtbT.png \\\"Created by the German company Heckler \\u0026 Koch, HK416 is one of the most advanced assault rifles. Despite t",
+      "score": 89.3,
+      "updated": "2025-06-29",
+      "source": "snapshot",
+      "order": 47
+    },
+    {
+      "id": "3814521793",
+      "title": "Multiplayer: 4 Player Online Co-op",
+      "category": "音效音乐",
+      "bucket": "音效音乐/multiplaye",
+      "subs": 784,
+      "size_mb": 0.71,
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "4 Player Online Co-op Join the discord https://discord.gg/T57qnVpSUs Play the Intravenous 2 campaign online with up to 3 other players. One player hosts and plays as usual, the others join, even in the middle of a level. ⚠ Work in progress! Desyncs, odd AI",
+      "score": 90.5,
+      "updated": "2026-10-31",
+      "source": "snapshot",
+      "order": 48
+    },
+    {
+      "id": "3778310837",
+      "title": "Ultimate Cheat Trainer | Intravenous 2 | Cheat Menu",
+      "category": "工具修改器",
+      "bucket": "工具修改器/ultimatech",
+      "subs": 1474,
+      "size_mb": 0.07,
+      "tags": [
+        "Gameplay",
+        "Levels",
+        "Objects",
+        "Miscellaneous",
+        "Audio",
+        "Graphics",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Ultimate Cheat Trainer A powerful but easy-to-use in-game cheat menu for Intravenous 2. Everything runs through the official Lua mod system—no external trainer, process injection, or additional executable required. Open the menu, choose your settings, and",
+      "score": 93.3,
+      "updated": "2026-09-24",
+      "source": "snapshot",
+      "order": 49
+    },
+    {
+      "id": "3553127235",
+      "title": "Military EMP-357",
+      "category": "音效音乐",
+      "bucket": "音效音乐/militaryem",
+      "subs": 1162,
+      "size_mb": 0.0,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Previously was low quality replacement mod... now adds separate gadget! This mod adds \\\"MIL-EMP-357\\\": - Costs 10k - Fire (LBM) - turn off all lights on map for ... very very big duration (but alerts all enemies!) - Aim (RMB) - turn on lights back. Check out",
+      "score": 93.6,
+      "updated": "2026-11-29",
+      "source": "snapshot",
+      "order": 50
+    },
+    {
+      "id": "3552980089",
+      "title": "Intravenous 2: Blood Money",
+      "category": "玩法机制",
+      "bucket": "玩法机制/intravenou",
+      "subs": 1847,
+      "size_mb": 64.45,
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "\\\"Its been 3 months since you and Steve killed Jacob and rescued your father. You are trying to lead a straight and narrow life. But there's unfinished business left on the table. Gideon is still out there... And you want his head.\\\" About this Mod/Campaign:",
+      "score": 96.6,
+      "updated": "2026-10-11",
+      "source": "snapshot",
+      "order": 51
+    },
+    {
+      "id": "3479500061",
+      "title": "Objects + (373)",
+      "category": "玩法机制",
+      "bucket": "玩法机制/objects373",
+      "subs": 2750,
+      "size_mb": 1.2,
+      "tags": [
+        "Objects",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Objects + An add-on to the game that brings a new, vast library of objects to your disposal to fulfill your mapmaker needs! The number on the mod title displays the amount of new objects added into the game. To quickly access any of these objects in the ma",
+      "score": 96.9,
+      "updated": "2026-08-10",
+      "source": "snapshot",
+      "order": 52
+    },
+    {
+      "id": "3372884769",
+      "title": "AK-12 & AK-15",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ak12&ak15",
+      "subs": 6624,
+      "size_mb": 1.24,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "This mod adds the AK-12 and AK-15 rifles. By looking at the mod's files you will see how to properly set up the following: - add new weapon mod categories - add new weapon mods - add new weapons - register new reload sounds - register new animations for go",
+      "score": 99.2,
+      "updated": "2026-03-04",
+      "source": "snapshot",
+      "order": 53
+    },
+    {
+      "id": "3561171292",
+      "title": "Zaibatsu Incident - 1st Connection",
+      "category": "玩法机制",
+      "bucket": "玩法机制/zaibatsuin",
+      "subs": 2790,
+      "size_mb": 68.46,
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "\\\"In a distant city that exists in a financial bubble on the coastal edge of a crumbling nation, three families vie for control over the burgeoning metropolis. Over time, a tentative balance has been struck between the information broker Zaibatsu, the ruthl",
+      "score": 100.3,
+      "updated": "2026-10-24",
+      "source": "snapshot",
+      "order": 54
+    },
+    {
+      "id": "3443562308",
+      "title": "Quieter Suppressors",
+      "category": "美术立绘",
+      "bucket": "美术立绘/quietersup",
+      "subs": 3331,
+      "size_mb": 0.0,
+      "tags": [
+        "Gameplay",
+        "Weapons",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "DISCLAIMER: Quieter Suppressors strays away from the IV2's general idea of suppressed weapon balance. It does this for the sake of what the mod is trying to do. It will make stealth easier, and possibly in some cases trivial for some. It is paramount that",
+      "score": 100.6,
+      "updated": "2026-10-11",
+      "source": "snapshot",
+      "order": 55
+    },
+    {
+      "id": "3506989435",
+      "title": "SC-IS Mk. 2 (+OCP)",
+      "category": "玩法机制",
+      "bucket": "玩法机制/scismk2ocp",
+      "subs": 3363,
+      "size_mb": 0.11,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "READ THE F.A.Q The Splinter Cell Integrally Suppressed Handgun (SC-IS HDG) Mk.2 is a fictional pistol based on FN 5.7 USG. As the name implies, it is inherently suppressed and is meant to be the standard sidearm of Splinter Cell operatives (if Ubisoft ever",
+      "score": 101.3,
+      "updated": "2026-11-21",
+      "source": "snapshot",
+      "order": 56
+    },
+    {
+      "id": "3482577368",
+      "title": "Kraken Imports",
+      "category": "玩法机制",
+      "bucket": "玩法机制/krakenimpo",
+      "subs": 3913,
+      "size_mb": 1.63,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "A weapons pack. Aiming to bring exotic, well-known and oddball weapons, into the game. Pistols A gangbanger classic, well suited for close quarters or can be modified into a more long range tool. Renowned law enforcement pistol, highly regarded for its sma",
+      "score": 102.7,
+      "updated": "2026-10-19",
+      "source": "snapshot",
+      "order": 57
+    },
+    {
+      "id": "3494779265",
+      "title": "blackTIE's Extended Arsenal",
+      "category": "玩法机制",
+      "bucket": "玩法机制/blacktie's",
+      "subs": 4396,
+      "size_mb": 7.63,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "A weapon pack made by me. Includes 17 primary weapons (14 rifles, 2 SMGs, 2 shotgun) and 6 secondary weapons. Primary: - AKM - AK-74M - AKS-74u - CQB Carbine - Delisle Carbine - G3A3 - HK33A2 - Ithaca M37 - M16A1 - M16A4 - Mk18 MOD 0 - Omen - Omen Nitemare",
+      "score": 104.4,
+      "updated": "2026-11-27",
+      "source": "snapshot",
+      "order": 58
+    },
+    {
+      "id": "3552555932",
+      "title": "Extra Weapon Mods (V1.2)",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extraweapo",
+      "subs": 6144,
+      "size_mb": 0.15,
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Even more customization Version 1.2: Added new customization to the USP, with custom springs. Added custom world models and names for weapons with certain attachments, as well as expanded availability of existing attachments including compatibility with so",
+      "score": 105.4,
+      "updated": "2026-10-13",
+      "source": "snapshot",
+      "order": 59
+    },
+    {
+      "id": "3473178672",
+      "title": "Customization+",
+      "category": "玩法机制",
+      "bucket": "玩法机制/customizat",
+      "subs": 12055,
+      "size_mb": 0.22,
+      "tags": [
+        "Weapons",
+        "Gameplay",
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Customization, enhanced! Customization+ is a mod for Intravenous 2 that adds numerous attachments into the game. New sights, magazines, foregrips, barrels, caliber conversions, you name it! All new additions have been balanced to fit within the game. New i",
+      "score": 111.7,
+      "updated": "2026-10-12",
+      "source": "snapshot",
+      "order": 60
+    },
+    {
+      "id": "3558964325",
+      "title": "Extra Vocal Goons",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extravocal",
+      "subs": 1304,
+      "size_mb": 11.47,
+      "tags": [
+        "Gameplay",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "Have you ever wished to hear goons call out when they are reloading or just felt awkward without enemies screaming at you? This mod fixes that! This is a mod which adds a collection of mutators which cause goons to yell out voicelines from various games du",
+      "score": 79.6,
+      "updated": "2025-08-31",
+      "source": "snapshot",
+      "order": 61
+    },
+    {
+      "id": "3467852984",
+      "title": "4X VENT SPEED",
+      "category": "玩法机制",
+      "bucket": "玩法机制/4xventspee",
+      "subs": 1828,
+      "size_mb": 0.0,
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "As the title says, this mod gives you 4X speed when using vents.",
+      "score": 69.6,
+      "updated": "2025-04-21",
+      "source": "snapshot",
+      "order": 62
+    },
+    {
+      "id": "3569940060",
+      "title": "Glock-18 attachments!",
+      "category": "玩法机制",
+      "bucket": "玩法机制/glock18att",
+      "subs": 1983,
+      "size_mb": 0.01,
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "brief": "No longer supported Adds some (5) attachments for Glock-18: 1. Stock (reduces recoil) 2. Foregrip (reduces recoil, but takes bottom rail (laser) slot) 3.Extended barrel (for people who like using this) 4. Threaded \\\"Match\\\" barrel (idk why its not here in va",
+      "score": 85.5,
+      "updated": "2025-12-14",
+      "source": "snapshot",
+      "order": 63
+    },
+    {
+      "id": "3594580865",
+      "title": "",
+      "category": "unknown",
+      "bucket": "新上传/快照外",
+      "subs": 0,
+      "size_mb": 0.0,
+      "tags": [],
+      "signals": [],
+      "brief": "",
+      "score": 0,
+      "updated": "",
+      "source": "fresh",
+      "order": 64
+    }
+  ]
+}
