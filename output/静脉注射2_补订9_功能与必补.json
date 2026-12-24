@@ -1,0 +1,93 @@
+{
+  "game": {
+    "name": "静脉注射2",
+    "appid": 2608270
+  },
+  "appid": "2608270",
+  "generated_at": "2026-12-24",
+  "note": "必补 1 + 功能性 8（已按用户指示剔除 3 个硬核难度）",
+  "pick_total": 9,
+  "mods": [
+    {
+      "id": "3811295348",
+      "title": "Odede Dispute - Custom Animations Patch",
+      "subs": 187,
+      "size_mb": 0.19,
+      "tier": "must",
+      "why": "Odede Dispute 的官方补丁。作者原文：没有它，带自定义动画的模组武器会退回默认动画。你订了 98MB 的 Odede 却没订这个补丁",
+      "rank": 1
+    },
+    {
+      "id": "3473295390",
+      "title": "Shoot While Prone",
+      "subs": 1478,
+      "size_mb": 0.0,
+      "tier": "functional",
+      "why": "趴着也能开枪。作者自嘲不平衡、没武器贴图，但战术价值高",
+      "rank": 2
+    },
+    {
+      "id": "3595639521",
+      "title": "Return Fire More",
+      "subs": 687,
+      "size_mb": 0.0,
+      "tier": "functional",
+      "why": "敌人更爱还击、会有友军误伤混战，枪战强度提升",
+      "rank": 3
+    },
+    {
+      "id": "3648027216",
+      "title": "Skarr's BodyArmor Adjustments",
+      "subs": 599,
+      "size_mb": 0.01,
+      "tier": "functional",
+      "why": "把游戏仅有的 3 套护甲做出真正的差异化——正好解决你现在三套护甲抢槽的困惑",
+      "rank": 4
+    },
+    {
+      "id": "3818083478",
+      "title": "mini map",
+      "subs": 356,
+      "size_mb": 0.01,
+      "tier": "functional",
+      "why": "显示地图与敌人位置（需自己绑键）。你现有的 Cheat Trainer 不含小地图",
+      "rank": 5
+    },
+    {
+      "id": "3854317073",
+      "title": "Extra slots",
+      "subs": 148,
+      "size_mb": 0.0,
+      "tier": "functional",
+      "why": "额外 2 个道具槽，中文作者，直接有效",
+      "rank": 6
+    },
+    {
+      "id": "3846769234",
+      "title": "Ammo Expansion",
+      "subs": 69,
+      "size_mb": 0.02,
+      "tier": "functional",
+      "why": "弹夹×4、备弹×8、开局带满，且能自动拦截其他 mod 新增的枪（兼容友好）",
+      "rank": 7
+    },
+    {
+      "id": "3857572897",
+      "title": "Bullet Time / 子弹时间",
+      "subs": 7,
+      "size_mb": 0.04,
+      "tier": "functional",
+      "why": "把吸入器慢动作改成马克思·佩恩式子弹时间 + 跳扑开枪",
+      "rank": 8
+    },
+    {
+      "id": "3414416543",
+      "title": "Hatsune Miku Portrait & Soundtrack",
+      "subs": 593,
+      "size_mb": 3.6,
+      "tier": "functional",
+      "why": "初音立绘 + 配乐，纯外观向",
+      "rank": 9
+    }
+  ]
+}
