@@ -1,0 +1,4217 @@
+{
+  "game": {
+    "name": "统一指挥2",
+    "appid": 809230
+  },
+  "generated_at": "2026-12-24 14:26:03",
+  "workshop_total": 173,
+  "scanned": 173,
+  "with_details": 173,
+  "count": 173,
+  "mods": [
+    {
+      "id": "3742542328",
+      "title": "简体中文翻译（优化版）",
+      "brief": "Unity of Command 2 简体中文翻译优化版 欢迎各位玩家订阅我的物品！！ 由于原版简中翻译是机翻，所以有些地方出现了翻译问题。目前还没有出过简中优化，所以我来改正这些问题，以帮助各位简中玩家拥有更好游戏体验。 这个新的简中翻译解决了我目前遇到的绝大部分问题。但是在游戏体验过程中会有越来越多的问题浮现，所以我希望各位玩家能够继续指点问题，我来修改。 这个物品是我的第一个也是目前唯一一个项目，所以我会格外关注并且持续更新。如果遇到问题或者是有新的建议的话，可以直接在下方评论区或者讨论回复，我会积极",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3742542328",
+      "category": "本地化",
+      "bucket": "本地化/简体中文翻译",
+      "subscriptions": 2072,
+      "lifetime_subscriptions": 2209,
+      "views": 3164,
+      "favorited": 62,
+      "file_size_mb": 2.84,
+      "updated_ts": 1795089971,
+      "updated": "2026-11-19",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 98.0
+    },
+    {
+      "id": "1909253958",
+      "title": "Japanese Translation Mod",
+      "brief": "Unity of Command 2を日本語で遊ぶためのModです。 2025年12月時点の全DLC(Blitzkrieg、Barbarossa、Moscow 41、Stalingrad、Desert Rats、Desert Fox、Don 42、Kursk、Berlin、Ardennes 44)対応済みです。 このゲームはルールについてゲーム内で説明されていない部分が結構あります。なのでマニュアルも訳しておきました。 https://docs.google.com/document/d/1lfaS_hNf",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1909253958",
+      "category": "玩法机制",
+      "bucket": "玩法机制/japanesetr",
+      "subscriptions": 1557,
+      "lifetime_subscriptions": 1818,
+      "views": 5849,
+      "favorited": 131,
+      "file_size_mb": 1.45,
+      "updated_ts": 1765463637,
+      "updated": "2025-12-11",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.8
+    },
+    {
+      "id": "3765781906",
+      "title": "UOC2 Save System Overhaul（自动存档与关卡内读档增强）",
+      "brief": "每个玩家回合开始时自动存档，回合内的行动不会覆盖这份存档。 使用方法 关卡内读档 打开关卡菜单，点击「读取存档」，按战役和关卡选择回合，再点「读取此存档」。若关卡已折叠，点击关卡名展开。 自动存档开关 在关卡菜单「选项」下方点击「自动存档」切换。默认开启，重启后保留设置。关闭后仍可读取已有存档。 首次安装或从 2.0.x 升级 订阅并等下载完成，退出游戏。在 Steam 库目录中打开以下文件夹 steamapps\\\\workshop\\\\content\\\\809230\\\\3765781906 双击 install_f",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3765781906",
+      "category": "工具修改器",
+      "bucket": "工具修改器/uoc2savesy",
+      "subscriptions": 195,
+      "lifetime_subscriptions": 259,
+      "views": 787,
+      "favorited": 13,
+      "file_size_mb": 0.21,
+      "updated_ts": 1797413478,
+      "updated": "2026-12-16",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [
+          "会覆盖"
+        ],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 80.9
+    },
+    {
+      "id": "2070533191",
+      "title": "Recruit Difficulty",
+      "brief": "Takes the sting out of Easy! * 500 prestige at the start of first conference * +25 extra turns on scenario length * +10 extra turns on objectives * +10 extra trucks at the start of scenario * HQ upgrades: 5x cheaper * Losses: own losses MUCH lower * Cards",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2070533191",
+      "category": "美术立绘",
+      "bucket": "美术立绘/recruitdif",
+      "subscriptions": 3575,
+      "lifetime_subscriptions": 4651,
+      "views": 10141,
+      "favorited": 197,
+      "file_size_mb": 0.02,
+      "updated_ts": 1588687135,
+      "updated": "2020-05-05",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.7
+    },
+    {
+      "id": "3828750308",
+      "title": "Actual Outcome Preview",
+      "brief": "版本 3.0.0 | 需手动安装 下令之前，先看清这一仗 准备进攻时，你想知道的不只是“预计损失”，而是这一次究竟会怎样。本 Mod 在预览里直接显示这次交战的实际结果：原版战斗公式原样保留，不改低随机，只是把结果提前告诉你。 两种预览，一个选项 原版预览：游戏原本的概率与期望值。 所见即所得预览：这一次交战的实际结果。 选项在语言选择框右侧，支持英／中／德／俄四种语言。 对结果不满意，就换一个随机数 既然预览显示的就是真实结果，不满意时按游戏原有的 L 键（隐藏地图标签）：它会消耗一个随机值并清掉当前预览",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3828750308",
+      "category": "美术立绘",
+      "bucket": "美术立绘/actualoutc",
+      "subscriptions": 170,
+      "lifetime_subscriptions": 194,
+      "views": 564,
+      "favorited": 13,
+      "file_size_mb": 2.44,
+      "updated_ts": 1797848503,
+      "updated": "2026-12-21",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.4
+    },
+    {
+      "id": "2264849316",
+      "title": "French Translation Mod",
+      "brief": "Français ------------ Traduction française pour Unity of Command 2 - Nouvelle version v6 Cette version contient les 10 DLC existants ( Blitskrieg, Moscou, Barbarossa, Stalingrad, Desert Rats, Desert Fox, Don 42, Kursk, Berlin et Ardennes 44). Bon jeu à tou",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2264849316",
+      "category": "玩法机制",
+      "bucket": "玩法机制/frenchtran",
+      "subscriptions": 794,
+      "lifetime_subscriptions": 865,
+      "views": 1416,
+      "favorited": 25,
+      "file_size_mb": 1.34,
+      "updated_ts": 1766295351,
+      "updated": "2025-12-21",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.2
+    },
+    {
+      "id": "3370482835",
+      "title": "More Turns",
+      "brief": "【适用于存档，需要重新开始当前战斗】 在所有难度下，主要目标和次要目标都提供了额外的10个回合的完成时间，自由发挥策略吧指挥官。 如果订阅了无效的话，可以进我的Q群咨询：218473376 目前猜测到的订阅无效原因之一是, mod检查需要访问steam服务, 所以请打开加速器, 这样MOD才能生效 或者尝试这个方法：可以试试把MOD文件夹，就是那个一串数字名字（3369662531）的那个文件夹，一般位于你的steam目录旁边的创意工坊目录下面（我的电脑是D:\\\\SteamLibrary\\\\steamapps\\\\",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3370482835",
+      "category": "工具修改器",
+      "bucket": "工具修改器/moreturns",
+      "subscriptions": 2201,
+      "lifetime_subscriptions": 2629,
+      "views": 4310,
+      "favorited": 123,
+      "file_size_mb": 0.23,
+      "updated_ts": 1732553298,
+      "updated": "2024-11-26",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 76.2
+    },
+    {
+      "id": "3848469654",
+      "title": "UoC2 Save Editor (Standalone Tool)",
+      "brief": "统一指挥 2 存档修改器 版本 1.7.1 | 独立工具（非游戏内容） 需手动运行 这是一个独立工具，不是游戏 mod：订阅只会下载一个压缩包，不会替你安装，也不需要往游戏目录里装任何东西。 订阅 ≠ 已安装：下载完请自己把压缩包解压出来，再运行里面的 exe。 能改什么 战役进度（声望 / 分数）；单位（经验、战力、移动力 / 行动力、工事等级、补给档位与补给来源、特种兵挂载与压制、作战标记、显示名）；总部（CP、本回合是否已移动、补给卡车、兵库、技能分支与专精）；卡牌与商店（价格、库存、上下架、免费 /",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848469654",
+      "category": "工具修改器",
+      "bucket": "工具修改器/uoc2saveed",
+      "subscriptions": 115,
+      "lifetime_subscriptions": 134,
+      "views": 330,
+      "favorited": 12,
+      "file_size_mb": 10.0,
+      "updated_ts": 1797673439,
+      "updated": "2026-12-19",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [
+          "overwrite"
+        ],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 75.8
+    },
+    {
+      "id": "3696265273",
+      "title": "完全体德军",
+      "brief": "全部德军改为7最大人数3专家槽位，因为原mod已经不更新，而且缺失对党卫军的修改，因此我只好自己更新。 与原mod有什么不同？ 更新到dlc10，并且添加了对党卫军的修改。 兼容？ 不兼容任何修改了德军数值的mod，因为文件会互相覆盖，因此，也不兼容原mod。 更新？ 出现bug或者官方更新dlc时可能会更新，取决于我还有没有在玩这个游戏。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3696265273",
+      "category": "修复优化",
+      "bucket": "修复优化/完全体德军",
+      "subscriptions": 449,
+      "lifetime_subscriptions": 552,
+      "views": 1190,
+      "favorited": 31,
+      "file_size_mb": 0.19,
+      "updated_ts": 1774942559,
+      "updated": "2026-03-31",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.0
+    },
+    {
+      "id": "3853229515",
+      "title": "Undo Everything",
+      "brief": "回合内的每一步都能撤销 版本 0.4.0 本 Mod 让你在回合内做的任何操作都能撤销。 需手动安装 订阅只下载文件，不会自动安装；取消订阅也不会还原安装。 打开下载目录，双击 安装.bat。 详细步骤见包内 安装说明.txt。 无限SL 随机数不还原：撤销后重新执行同一条命令会重新掷骰，这就是允许重来一次的意义。 读档之后不能撤销：这是原版就有的限制。 撤销的边界 回合边界（结束回合、部署开始与结束、投降、结束游戏）之后不能撤销。 进程外的东西收不回，例如 Steam 成就。 与另外两个 Mod 同装 本",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853229515",
+      "category": "玩法机制",
+      "bucket": "玩法机制/undoeveryt",
+      "subscriptions": 106,
+      "lifetime_subscriptions": 123,
+      "views": 201,
+      "favorited": 9,
+      "file_size_mb": 0.84,
+      "updated_ts": 1797650608,
+      "updated": "2026-12-19",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 74.4
+    },
+    {
+      "id": "3589460268",
+      "title": "Arsenal of Destruction",
+      "brief": "AOD, or Arsenal of Destruction, is a personal passion/hobby project of mine for Unity of Command 2 based off of a HOI4 game I played years ago. This mod is a completely fictional campaign covering the first year of the invasion of the USSR. The invasion wa",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3589460268",
+      "category": "玩法机制",
+      "bucket": "玩法机制/arsenalofd",
+      "subscriptions": 320,
+      "lifetime_subscriptions": 592,
+      "views": 2634,
+      "favorited": 56,
+      "file_size_mb": 117.29,
+      "updated_ts": 1765907536,
+      "updated": "2025-12-17",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 74.1
+    },
+    {
+      "id": "3398716819",
+      "title": "Operation Sieg",
+      "brief": "The quote is taken from the Battle of the Bulge. Hitlers Alternate - Peter.G.Tsouras German Headquarters in the West, Ziegenberg, 12 January 1945 Colonel-General Heinz Guderian was the only unhappy German in the Führer command group. Everyone else was drun",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3398716819",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operations",
+      "subscriptions": 156,
+      "lifetime_subscriptions": 217,
+      "views": 902,
+      "favorited": 14,
+      "file_size_mb": 0.44,
+      "updated_ts": 1782470130,
+      "updated": "2026-06-26",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.8
+    },
+    {
+      "id": "3750263698",
+      "title": "Sov Sheet Background Fix",
+      "brief": "游戏中的苏军单位的sheet使用的纹理背景仍然跟盟军一样, 我们为苏军制作了单独的纹理背景 如果订阅了无效的话，可以进我的Q群咨询：218473376 目前猜测到的订阅无效原因之一是, mod检查需要访问steam服务, 所以请打开加速器, 这样MOD才能生效 或者尝试这个方法：可以试试把MOD文件夹，就是那个一串数字名字（3369662531）的那个文件夹，一般位于你的steam目录旁边的创意工坊目录下面（我的电脑是D:\\\\SteamLibrary\\\\steamapps\\\\workshop\\\\content\\\\8",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3750263698",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sovsheetba",
+      "subscriptions": 168,
+      "lifetime_subscriptions": 184,
+      "views": 395,
+      "favorited": 10,
+      "file_size_mb": 0.27,
+      "updated_ts": 1782215226,
+      "updated": "2026-06-23",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.9
+    },
+    {
+      "id": "3853791779",
+      "title": "Quality of Life | Autosave",
+      "brief": "版本 1.1.5｜需手动安装 部署时也能调整阵形了。选中我方单位，在己方控制的范围移动。想沿用原版部署规则，可在「选项 → 玩法」关闭「部署回合允许移动」。 安装与更新 订阅或更新后，请先退出游戏，在下方下载目录中双击 安装.bat。工坊只负责下载文件。详细步骤见 安装说明.txt。 十项体验改进 1. 另存为会创建独立副本，当前战役继续使用原存档。需先开启游戏选项 allow_campaign_save_as。 2. 存档名支持中文、空格、括号、点和连字符，最长 100 个字符。 3. 存档名无效时，提示",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853791779",
+      "category": "玩法机制",
+      "bucket": "玩法机制/qualityofl",
+      "subscriptions": 69,
+      "lifetime_subscriptions": 76,
+      "views": 174,
+      "favorited": 4,
+      "file_size_mb": 0.57,
+      "updated_ts": 1798004211,
+      "updated": "2026-12-23",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 71.5
+    },
+    {
+      "id": "3562674600",
+      "title": "Polish Translation Mod",
+      "brief": "English: Polish translation for the game \\\"Unity of Command II\\\". Includes translated DLCs: - Ardennes 44 - Barbarossa - Berlin - Kursk - Stalingrad - Blitzkrieg - Don 42 - Moscow 41 - Desert Fox - Desert Rats If you encounter any issues, find a mistake, or",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3562674600",
+      "category": "玩法机制",
+      "bucket": "玩法机制/polishtran",
+      "subscriptions": 116,
+      "lifetime_subscriptions": 121,
+      "views": 471,
+      "favorited": 8,
+      "file_size_mb": 1.25,
+      "updated_ts": 1781441296,
+      "updated": "2026-06-14",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.4
+    },
+    {
+      "id": "3757182297",
+      "title": "All Divisions 7 Steps 3 Specialists所有师7个营3个特种营",
+      "brief": "Sets all unit types to max_st 7 and max_spec 3 for base game and DLC divisions. 将所有师调整为7个营上限和3个特种营上限",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3757182297",
+      "category": "玩法机制",
+      "bucket": "玩法机制/alldivisio",
+      "subscriptions": 253,
+      "lifetime_subscriptions": 297,
+      "views": 541,
+      "favorited": 15,
+      "file_size_mb": 0.16,
+      "updated_ts": 1783133409,
+      "updated": "2026-07-04",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.1
+    },
+    {
+      "id": "1913960647",
+      "title": "Invasion Of France (1940) Scenario",
+      "brief": "Probably needs some balancing, but the order of battle for both sides is represented and it is fully playable from the german perspective (probably allied too if you set player 1 as allies but I haven't tested it)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1913960647",
+      "category": "玩法机制",
+      "bucket": "玩法机制/invasionof",
+      "subscriptions": 1023,
+      "lifetime_subscriptions": 1374,
+      "views": 6039,
+      "favorited": 25,
+      "file_size_mb": 0.47,
+      "updated_ts": 1573901953,
+      "updated": "2019-11-16",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.8
+    },
+    {
+      "id": "2426163101",
+      "title": "Bravado! - A Greco-Italian War Micro Campaign",
+      "brief": "A Micro Campaign starring a lesser known front of the Second World War. Lead the Italian Army during its ill fated invasions of Albania and Greece. Start with the initial invasion through the conclusion of Marita. Please provide feedback here or on the UOC",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2426163101",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bravadoagr",
+      "subscriptions": 835,
+      "lifetime_subscriptions": 1247,
+      "views": 3893,
+      "favorited": 65,
+      "file_size_mb": 0.38,
+      "updated_ts": 1628455118,
+      "updated": "2021-08-09",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.4
+    },
+    {
+      "id": "3844310557",
+      "title": "升级 / 降级单位 Unit Upgrade & Downgrade（通用补丁）",
+      "brief": "【功能】把玩家方部队在 步兵 / 机械化 / 装甲 之间改装：能升级，也能降级。 入口：HQ 兵库(force pool)栏的「单位管理」是本 Mod 新增的按钮（官方原版没有），装齐三件套并完全重启后出现；选中部队点开，点「升级单位 / 降级单位」。 · 升级：步兵 → 机械化 → 装甲，不能跨级；扣装备差价声望，额外 +20 威望、+1 指挥点，损失 100 经验。 · 降级：装甲 → 机械化 → 步兵；人员立刻补满，按补充的每点战力 +5 威望、+1 指挥点。 · 同一部队每场景只能改装一次（升级降级",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3844310557",
+      "category": "修复优化",
+      "bucket": "修复优化/升级降级单位unit",
+      "subscriptions": 55,
+      "lifetime_subscriptions": 61,
+      "views": 184,
+      "favorited": 4,
+      "file_size_mb": 37.32,
+      "updated_ts": 1796291721,
+      "updated": "2026-12-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 69.4
+    },
+    {
+      "id": "3718092560",
+      "title": "Operation Autumn Waltz",
+      "brief": "This is an alternative version of Operation Herbststriebel, which was carried out by the Allies in the alternative branch. I was curious to see what would happen if the player attempted to implement this plan by the German General Staff. The forces that th",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3718092560",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationa",
+      "subscriptions": 75,
+      "lifetime_subscriptions": 102,
+      "views": 481,
+      "favorited": 5,
+      "file_size_mb": 0.74,
+      "updated_ts": 1782481489,
+      "updated": "2026-06-26",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.9
+    },
+    {
+      "id": "3849562010",
+      "title": "Extra Specialist Unit Traits",
+      "brief": "给《统一指挥 2》Mod 作者的底座 版本 0.7.0｜Windows 本 Mod 给引擎加上 4 个新的特种兵旗标（mobile／trans／dfire／storm）， 并把原版本来就有的 aa（防空炮）补上实际效果。 本 Mod 自己不改变游戏效果：别的 Mod 在特种兵类型的 flags 里写上这些旗标，引擎才认得。 需手动安装 订阅只下载文件，不会自动安装；取消订阅也不会还原安装。 下载后完整解压，双击 安装.bat（文件名是中文的）。 详细步骤见包内 必看-中文安装说明.txt。 五项旗标能力 m",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849562010",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extraspeci",
+      "subscriptions": 38,
+      "lifetime_subscriptions": 48,
+      "views": 238,
+      "favorited": 6,
+      "file_size_mb": 2.0,
+      "updated_ts": 1796212663,
+      "updated": "2026-12-02",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.4
+    },
+    {
+      "id": "3835382157",
+      "title": "长津湖战役 Chosin Reservoir 1950",
+      "brief": "抗美援朝·长津湖战役——1950 年冬，中国人民志愿军第九兵团临危受命。这支部队原是准备解放台湾的预备主力，却因战局骤变紧急北上，在零下三十余度的极寒绝境中开赴长津湖，对美军陆战一师等“联合国军”精锐实施分割包围。长津湖不是一场轻松的胜利，而是一场钢铁与意志的较量：装备悬殊、天寒地冻，九兵团以难以想象的牺牲，在新兴里全歼“北极熊团”，于柳潭里、下碣隅里层层突破，并在水门桥截击、追歼突围之敌，五场战役惨烈而坚韧。本 MOD 以真实 DEM 数据重建雪原地形，配以专属作战卡牌、全中文本地化与详尽的 HQ 指挥官",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835382157",
+      "category": "本地化",
+      "bucket": "本地化/长津湖战役chosi",
+      "subscriptions": 39,
+      "lifetime_subscriptions": 75,
+      "views": 188,
+      "favorited": 3,
+      "file_size_mb": 134.04,
+      "updated_ts": 1796291577,
+      "updated": "2026-12-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "必须先装"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 67.2
+    },
+    {
+      "id": "3025149104",
+      "title": "Dnieper 43",
+      "brief": "Dnieper 43 This campaign covers the offensive actions taken by the Soviet Union in the winter of 1943/44. Features 13 scenarios and 4 persistent HQs. Please comment with any bugs or other issues and I'll try to remedy them. Credits: 2x2 Games for making Un",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3025149104",
+      "category": "修复优化",
+      "bucket": "修复优化/dnieper43",
+      "subscriptions": 619,
+      "lifetime_subscriptions": 885,
+      "views": 2843,
+      "favorited": 47,
+      "file_size_mb": 2.22,
+      "updated_ts": 1693070679,
+      "updated": "2023-08-27",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.9
+    },
+    {
+      "id": "2649594364",
+      "title": "Status Icons",
+      "brief": "If you like me, always have to click through every unit to figure out if it has moved/attacked, then look no further! This simple little mod changes the vanilla white status icons to: * green arrow: unit has all MPs left * yellow arrow: unit has partial MP",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2649594364",
+      "category": "玩法机制",
+      "bucket": "玩法机制/statusicon",
+      "subscriptions": 714,
+      "lifetime_subscriptions": 817,
+      "views": 1618,
+      "favorited": 60,
+      "file_size_mb": 0.03,
+      "updated_ts": 1636576968,
+      "updated": "2021-11-11",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.8
+    },
+    {
+      "id": "3353771776",
+      "title": "Götterdämmerung 44",
+      "brief": "You are hereby designated as Oberbefehlshaber des Heeres. The Wehrmacht is in a perilious position in 1944, and Germany's enemies are many. While historical losses have been avoided, the potential of the Soviet war machine is immutable, and German forces h",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3353771776",
+      "category": "玩法机制",
+      "bucket": "玩法机制/götterdämm",
+      "subscriptions": 551,
+      "lifetime_subscriptions": 776,
+      "views": 3964,
+      "favorited": 52,
+      "file_size_mb": 20.4,
+      "updated_ts": 1734190173,
+      "updated": "2024-12-14",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 66.7
+    },
+    {
+      "id": "3840750936",
+      "title": "9+5 槽位扩展（通用） 9 Base + 5 Specialist",
+      "brief": "把所有战役所有单位的槽位上限提升到 9 基础战力（红点）+ 5 特种战力。只提升上限、不改当前战力：装上后任何 MOD / 官方战役的单位都可通过 HQ 补员与 reorg 补到 9+5。自带一个迷你测试战役（官方地图），也可直接在其它战役里体验。状态条与卡面详情列已适配 9/5，不闪退、不遮挡。 【本次更新 2026-11-24】修复了一键安装器：此前『一键安装.bat』在部分中文 Windows 上会报d / hell 不是内部或外部命令 导致装不上，现已修正。已订阅的玩家请在 Steam 库里右键本",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3840750936",
+      "category": "修复优化",
+      "bucket": "修复优化/95槽位扩展通用9b",
+      "subscriptions": 43,
+      "lifetime_subscriptions": 51,
+      "views": 99,
+      "favorited": 6,
+      "file_size_mb": 36.81,
+      "updated_ts": 1796291695,
+      "updated": "2026-12-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "必须先装"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 66.7
+    },
+    {
+      "id": "3849237394",
+      "title": "对印自卫反击战 1962 Sino-Indian War 1962",
+      "brief": "1962 年高原边境自卫反击战——东线克节朗、达旺、西山口、瓦弄，西线红山头、班公洛。本 MOD 以《Unity of Command II》呈现这场山地战役：单战役入口、东线/西线两条战线、5 个可玩场景；5 张按真实 DEM 数据重建的高原地图，河谷、山脊与雪线依史实方位铺设。我方补给由支前民工与驮畜沿山间小道前送，不依赖空中输送。营级编制、双方指挥官与 HQ 指挥官笔记、7 张专属作战卡牌、全中英文本地化随包提供。订阅并在游戏内启用即可指挥。 【内容一览 · 2026-12-02 首次发布】 · 克节",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849237394",
+      "category": "本地化",
+      "bucket": "本地化/对印自卫反击战196",
+      "subscriptions": 34,
+      "lifetime_subscriptions": 52,
+      "views": 171,
+      "favorited": 1,
+      "file_size_mb": 408.58,
+      "updated_ts": 1796291752,
+      "updated": "2026-12-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "overwrite"
+        ],
+        "depends": [
+          "依赖",
+          "必须先装"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 66.2
+    },
+    {
+      "id": "3369662531",
+      "title": "Reality Sov in Berlin",
+      "brief": "【注意！需要重新开档！需要开一个新的存档】 【不适用于现有存档！】 同志们，官方为了操蛋的平衡性，把柏林DLC里面红军特种单位的所有数值都大砍一刀，我觉得非常扯淡，因此我把这些单位还原到了其他DLC里的应有水平！！柏林Dlc中的苏军单位将变得一如既往的强大！由于本DLC中，官方没有增强坦克部队，因此我将他们的专家槽拓展到3个，这也算一种小小弥补了。装甲部队，前进！！ 苏军步兵也可以编制7个单位，凭什么不行？！他娘的人力短缺也不影响我编制多大单位，我爱编制多大编制多大 如果订阅了无效的话，可以进我的Q群咨询：",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3369662531",
+      "category": "玩法机制",
+      "bucket": "玩法机制/realitysov",
+      "subscriptions": 575,
+      "lifetime_subscriptions": 726,
+      "views": 2355,
+      "favorited": 51,
+      "file_size_mb": 0.2,
+      "updated_ts": 1733140250,
+      "updated": "2024-12-02",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 66.1
+    },
+    {
+      "id": "2100683475",
+      "title": "Operation Konrad-Axis scenario(outdated)",
+      "brief": "UPDATE: due to the recent update the scenario does not function properly Operation Konrad was initiated on January 1st, 1945. Its goal was to lift the Siege of Budapest, the city which saw one of the most brutal urban combats in ww2. Although operation ini",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2100683475",
+      "category": "音效音乐",
+      "bucket": "音效音乐/operationk",
+      "subscriptions": 547,
+      "lifetime_subscriptions": 772,
+      "views": 2749,
+      "favorited": 16,
+      "file_size_mb": 0.42,
+      "updated_ts": 1589786730,
+      "updated": "2020-05-18",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.0
+    },
+    {
+      "id": "2094812669",
+      "title": "Berlin Offensive- Soviet Union scenario",
+      "brief": "Scenario where you play as a newly added soviets. For challenge play on classic difficulty. I was not able to add scenario briefing, if anyone knows how to do it in editor, help me out! Feedback is appreciated.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2094812669",
+      "category": "玩法机制",
+      "bucket": "玩法机制/berlinoffe",
+      "subscriptions": 702,
+      "lifetime_subscriptions": 978,
+      "views": 2889,
+      "favorited": 24,
+      "file_size_mb": 0.43,
+      "updated_ts": 1589964875,
+      "updated": "2020-05-20",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.9
+    },
+    {
+      "id": "2123869803",
+      "title": "Fall Grau- Axis scenario",
+      "brief": "The winter offensive of 1944 against the Western Allies has succeded beyond the wildest dreams of the German High command. Now, after eliminating the western front, the Germans shift their attention back to the east, where the Soviet juggernaut continues i",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2123869803",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fallgrauax",
+      "subscriptions": 532,
+      "lifetime_subscriptions": 735,
+      "views": 1668,
+      "favorited": 19,
+      "file_size_mb": 0.49,
+      "updated_ts": 1594342004,
+      "updated": "2020-07-10",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.9
+    },
+    {
+      "id": "3379064542",
+      "title": "GER 3 Specialists",
+      "brief": "所有场景包含DLC的德军单位都拥有3个专家槽位，以及7个最大人员上限，享受游戏吧 如果订阅了无效的话，可以进我的Q群咨询：218473376 目前猜测到的订阅无效原因之一是, mod检查需要访问steam服务, 所以请打开加速器, 这样MOD才能生效 或者尝试这个方法：可以试试把MOD文件夹，就是那个一串数字名字（3369662531）的那个文件夹，一般位于你的steam目录旁边的创意工坊目录下面（我的电脑是D:\\\\SteamLibrary\\\\steamapps\\\\workshop\\\\content\\\\809230",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3379064542",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ger3specia",
+      "subscriptions": 451,
+      "lifetime_subscriptions": 659,
+      "views": 1544,
+      "favorited": 30,
+      "file_size_mb": 0.39,
+      "updated_ts": 1733479181,
+      "updated": "2024-12-06",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.9
+    },
+    {
+      "id": "3371489547",
+      "title": "3 specialist slots for the Sov Red Army",
+      "brief": "我们为所有场景（包括莫斯科、顿河、库尔斯克、柏林等几个DLC）的红军部队提供了最多3个专家插槽，前进！ 如果订阅了无效的话，可以进我的Q群咨询：218473376 目前猜测到的订阅无效原因之一是, mod检查需要访问steam服务, 所以请打开加速器, 这样MOD才能生效 或者尝试这个方法：可以试试把MOD文件夹，就是那个一串数字名字（3369662531）的那个文件夹，一般位于你的steam目录旁边的创意工坊目录下面（我的电脑是D:\\\\SteamLibrary\\\\steamapps\\\\workshop\\\\cont",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3371489547",
+      "category": "玩法机制",
+      "bucket": "玩法机制/3specialis",
+      "subscriptions": 484,
+      "lifetime_subscriptions": 599,
+      "views": 1164,
+      "favorited": 32,
+      "file_size_mb": 0.3,
+      "updated_ts": 1733141827,
+      "updated": "2024-12-02",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.8
+    },
+    {
+      "id": "1921166397",
+      "title": "CheatCardMod",
+      "brief": "Buffs Allied Units Infantry now 4 atk 3 def -1 Armor, Armor now 8 atk 6 def +5 Armor, Recon now 8 atk 4 def + 1 Armor, Priest Arty now +3 Arty Shift, M10 now 8 atk 8 def -3 Armor, Firefly now 8 atk 9 def -4 Armor, Hobart's Funnies now 8 atk 8 def +4 Armor",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1921166397",
+      "category": "玩法机制",
+      "bucket": "玩法机制/cheatcardm",
+      "subscriptions": 377,
+      "lifetime_subscriptions": 660,
+      "views": 2127,
+      "favorited": 25,
+      "file_size_mb": 0.01,
+      "updated_ts": 1588808254,
+      "updated": "2020-05-07",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.0
+    },
+    {
+      "id": "3849066436",
+      "title": "一江山岛登陆战 1955 | Yijiangshan Landing",
+      "brief": "【独立场景 · 非完整战役】1955 年 1 月 18 日，浙东沿海首次陆海空协同登陆。玩家指挥解放军登陆营、工兵、喷火组与支援炮兵，进攻南北一江山岛；守军为国民党军守备中队，依托永备工事与四层火力网防守。 【玩法】全场景 6 回合，每回合 2 小时。主要目标 4 个：203 高地、司令部地堡、南一江山主阵地、守岛炮兵阵地，需在 5 回合内夺取并守住，占齐即胜；另有乐清礁、黄岩礁、海门礁、北一江山、南一江山、田岙湾 6 个奖励目标。首回合四支登陆营分别从海门礁、乐清礁、大岙里、田岙湾抢滩，178 团 3 营",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849066436",
+      "category": "玩法机制",
+      "bucket": "玩法机制/一江山岛登陆战195",
+      "subscriptions": 23,
+      "lifetime_subscriptions": 31,
+      "views": 94,
+      "favorited": 1,
+      "file_size_mb": 131.13,
+      "updated_ts": 1796179590,
+      "updated": "2026-12-02",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.6
+    },
+    {
+      "id": "3843306418",
+      "title": "单位重命名 Rename Unit（通用运行时补丁）",
+      "brief": "【功能】给玩家方部队改名字：地图上的短名 + 信息面板的全称。 入口：HQ 兵库(force pool)栏的「单位管理」是本 Mod 新增的按钮（官方原版没有）；选中单位点开，点「重命名单位」。 短名 ≤12 字，全称 ≤40 字；写入战役文档，跨场景和存读档都保留；只对玩家方生效；纯外观改动，不扣指挥点 / 声望，各战役之间不通用。 【本次更新 2026-11-24】集中修三处：① 一键安装器在部分中文 Windows 上报『不是内部或外部命令』装不上，已修；② Mod 总控制器订阅后显示「0 个 Mod",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843306418",
+      "category": "修复优化",
+      "bucket": "修复优化/单位重命名renam",
+      "subscriptions": 24,
+      "lifetime_subscriptions": 24,
+      "views": 72,
+      "favorited": 1,
+      "file_size_mb": 36.95,
+      "updated_ts": 1796291734,
+      "updated": "2026-12-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "必须先装"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 62.4
+    },
+    {
+      "id": "1919223979",
+      "title": "Battle of Tali-Ihantala [not working]",
+      "brief": "For intended challenge, play with Classic difficulty. Situation After lifting the Siege of Leningrad in january, the Stavka started planning an offensive against Finland to end the war on the northern front. Coordinated with the Invasion of Normandy three",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1919223979",
+      "category": "玩法机制",
+      "bucket": "玩法机制/battleofta",
+      "subscriptions": 331,
+      "lifetime_subscriptions": 522,
+      "views": 2326,
+      "favorited": 13,
+      "file_size_mb": 2.15,
+      "updated_ts": 1588186588,
+      "updated": "2020-04-30",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.3
+    },
+    {
+      "id": "2835507721",
+      "title": "Zoom Mod",
+      "brief": "Gives you 1 extra level for zooming in and 6 more levels for zooming out. The performance is possibly not great when fully zoomed out, lower your video settings if needed.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2835507721",
+      "category": "玩法机制",
+      "bucket": "玩法机制/zoommod",
+      "subscriptions": 560,
+      "lifetime_subscriptions": 664,
+      "views": 1966,
+      "favorited": 33,
+      "file_size_mb": 0.02,
+      "updated_ts": 1657889531,
+      "updated": "2022-07-15",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.2
+    },
+    {
+      "id": "3830033999",
+      "title": "Editor Menu Columns",
+      "brief": "Scenario editor: edit-dialog menus wrap into columns, so long specialist lists fit on screen.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830033999",
+      "category": "玩法机制",
+      "bucket": "玩法机制/editormenu",
+      "subscriptions": 49,
+      "lifetime_subscriptions": 60,
+      "views": 353,
+      "favorited": 6,
+      "file_size_mb": 0.1,
+      "updated_ts": 1793354054,
+      "updated": "2026-10-30",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.2
+    },
+    {
+      "id": "2124931626",
+      "title": "Sea Lion Counterattack- Allies scenario",
+      "brief": "Against all odds, German forces have managed to land in Southern England in Operation Sea Lion. After months of heavy fighting Germany has failed to overrun Britain in the same way it swept through France, and the situation of the German troops has become",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2124931626",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sealioncou",
+      "subscriptions": 353,
+      "lifetime_subscriptions": 498,
+      "views": 1360,
+      "favorited": 12,
+      "file_size_mb": 0.35,
+      "updated_ts": 1591730810,
+      "updated": "2020-06-10",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.8
+    },
+    {
+      "id": "3788028110",
+      "title": "풀 한글화(Korean) 번역",
+      "brief": "AI 분석 및 한글화 1. 글자 수 압축을 위해 튜토리얼과 임무시작 안내 UI는 간결한 명령어로 작업했습니다. 테마적으로 맞을겁니다. 튜토리얼이 많은 게임은 아닙니다. 2. 도시 이름들을 고유 명사로 유지하려고 했으나 오브젝트가 직관적이지 않아 음역번역을 진행했습니다. 영문 텍스트로 표현할 수 없는 타 국가 이름들 몇몇은 유니코드화 되어있어서 이것을 분석 후에 음역했는데, 발음과 다른 도시 또는 지역명이 있다면 알려주세요. 3. UI에 벗어나거나 오류가",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3788028110",
+      "category": "玩法机制",
+      "bucket": "玩法机制/풀한글화korean",
+      "subscriptions": 25,
+      "lifetime_subscriptions": 27,
+      "views": 73,
+      "favorited": 2,
+      "file_size_mb": 1.4,
+      "updated_ts": 1793109998,
+      "updated": "2026-10-27",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.5
+    },
+    {
+      "id": "3404565645",
+      "title": "Abyssinia 1935-36",
+      "brief": "The lead-up to the Abyssinian War of 1935-1936 was shaped by a mix of Italian nationalism, colonial ambition, and the weaknesses of international diplomacy. After Italy's defeat at the Battle of Adwa in 1896, where Ethiopian forces repelled Italian colonia",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3404565645",
+      "category": "玩法机制",
+      "bucket": "玩法机制/abyssinia1",
+      "subscriptions": 248,
+      "lifetime_subscriptions": 591,
+      "views": 1974,
+      "favorited": 46,
+      "file_size_mb": 5.78,
+      "updated_ts": 1738233606,
+      "updated": "2025-01-30",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.4
+    },
+    {
+      "id": "2583842398",
+      "title": "Saar Offensive (1939)",
+      "brief": "On 7th September 1939 forty-four divisions of the French Army pushed into German territory... and two weeks later pulled out in embarrassment. Can you use the French army more efficiently? Can you push through to the Kaiserslautern Gap and the Rhine beyond",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2583842398",
+      "category": "玩法机制",
+      "bucket": "玩法机制/saaroffens",
+      "subscriptions": 313,
+      "lifetime_subscriptions": 431,
+      "views": 1113,
+      "favorited": 6,
+      "file_size_mb": 0.37,
+      "updated_ts": 1629820711,
+      "updated": "2021-08-24",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.7
+    },
+    {
+      "id": "3065398996",
+      "title": "Immersive Unit Names",
+      "brief": "Small mod that does three things: 1. Decreases the font size of unit names in the unit card. 2. Adds longer unit names to almost all divisions in the game. 3. Adds official/unofficial nicknames to divisions that had nicknames. Files Edited: 1. localization",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3065398996",
+      "category": "音效音乐",
+      "bucket": "音效音乐/immersiveu",
+      "subscriptions": 293,
+      "lifetime_subscriptions": 397,
+      "views": 1376,
+      "favorited": 34,
+      "file_size_mb": 0.3,
+      "updated_ts": 1698599757,
+      "updated": "2023-10-30",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 60.6
+    },
+    {
+      "id": "1926776531",
+      "title": "Operation Overload (Alternative D-Day)",
+      "brief": "This is my first take at creating a unity of command scenario. Feel free to give me suggestions on how to improve it. The mission and the unit designations are not historically accurate.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1926776531",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationo",
+      "subscriptions": 401,
+      "lifetime_subscriptions": 560,
+      "views": 2057,
+      "favorited": 16,
+      "file_size_mb": 0.35,
+      "updated_ts": 1575309206,
+      "updated": "2019-12-03",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.6
+    },
+    {
+      "id": "3622192258",
+      "title": "The March On Paris-Aftermath",
+      "brief": "The Great Depression hit France HARD. Far-left and Far-right sentiments grew throughout the country. By 1936 France was extremely polarized, all that was needed was the spark. La Cagoule, which was founded that year, assassinated the Maurice Thorez. The PC",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3622192258",
+      "category": "玩法机制",
+      "bucket": "玩法机制/themarchon",
+      "subscriptions": 65,
+      "lifetime_subscriptions": 92,
+      "views": 437,
+      "favorited": 2,
+      "file_size_mb": 0.33,
+      "updated_ts": 1765510733,
+      "updated": "2025-12-12",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.3
+    },
+    {
+      "id": "2149567919",
+      "title": "Spring Awakening-Axis scenario",
+      "brief": "Spring Awakening was one of the last German offensives of ww2. There has been some slightly ahistorical tweaks in this scenario. Namely, historically Germans never manage to lift the siege of Budapest. in this alternative case Germans manage to retain west",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2149567919",
+      "category": "玩法机制",
+      "bucket": "玩法机制/springawak",
+      "subscriptions": 306,
+      "lifetime_subscriptions": 443,
+      "views": 910,
+      "favorited": 10,
+      "file_size_mb": 0.38,
+      "updated_ts": 1593610612,
+      "updated": "2020-07-01",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.2
+    },
+    {
+      "id": "2136349952",
+      "title": "Operation Torch+Run For Tunis. Allies  scenario",
+      "brief": "Operation Torch was invasion of Morocco and Algiers by allied forces. It was initiated on November 8th, 1942. It was followed by operation goal of which was to race towards Tunis and prevent axis forces from reinforcing already present German and Italian t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2136349952",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationt",
+      "subscriptions": 309,
+      "lifetime_subscriptions": 444,
+      "views": 891,
+      "favorited": 12,
+      "file_size_mb": 0.27,
+      "updated_ts": 1592676606,
+      "updated": "2020-06-21",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.2
+    },
+    {
+      "id": "2874016049",
+      "title": "AMD Fix",
+      "brief": "Workaround for AMD driver issues",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2874016049",
+      "category": "玩法机制",
+      "bucket": "玩法机制/amdfix",
+      "subscriptions": 868,
+      "lifetime_subscriptions": 1022,
+      "views": 2523,
+      "favorited": 36,
+      "file_size_mb": 0.03,
+      "updated_ts": 1665577711,
+      "updated": "2022-10-12",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.0
+    },
+    {
+      "id": "2993242131",
+      "title": "Polish Translation Mod",
+      "brief": "English: Add Polish language to the game. Have as much fun as I when I made this. Any support is welcome. Polski: Dodaje język polski do gry. Baw się tak dobrze jak ja kiedy to tworzyłem. Wszelkie wsparcie mile widziane. version alpha 0.1 - early access :)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2993242131",
+      "category": "玩法机制",
+      "bucket": "玩法机制/polishtran",
+      "subscriptions": 278,
+      "lifetime_subscriptions": 329,
+      "views": 975,
+      "favorited": 13,
+      "file_size_mb": 0.88,
+      "updated_ts": 1687481231,
+      "updated": "2023-06-23",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.7
+    },
+    {
+      "id": "1921595209",
+      "title": "Add 80 turns on easy,",
+      "brief": "Add 80 turns on easy,",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1921595209",
+      "category": "玩法机制",
+      "bucket": "玩法机制/add80turns",
+      "subscriptions": 819,
+      "lifetime_subscriptions": 1231,
+      "views": 3024,
+      "favorited": 53,
+      "file_size_mb": 0.0,
+      "updated_ts": 1574796764,
+      "updated": "2019-11-27",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.4
+    },
+    {
+      "id": "3704585092",
+      "title": "korean 한국어 번역",
+      "brief": "한국어 번역입니다. 제가 DLC가 없어서 기본겜 기준으로 번역했습니다. DLC가 포함된건지 알 수가 없습니다 ㅠㅠ \\u003e\\u003e 다른분께서 확인해주셧습니다 DLC번역됨 . ver 2026.04.27",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3704585092",
+      "category": "玩法机制",
+      "bucket": "玩法机制/korean한국어번",
+      "subscriptions": 90,
+      "lifetime_subscriptions": 107,
+      "views": 192,
+      "favorited": 3,
+      "file_size_mb": 1.25,
+      "updated_ts": 1775919726,
+      "updated": "2026-04-11",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.3
+    },
+    {
+      "id": "2634338422",
+      "title": "Styrian Offensive (alt. 1944)",
+      "brief": "It is September 1944 and the Third Reich is doomed. Romania has switched sides, the partisans have liberated Belgrade, the Russian bear storms towards Budapest and the British 8th Army has done the unthinkable and penetrated almost 200 miles from Trieste t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2634338422",
+      "category": "音效音乐",
+      "bucket": "音效音乐/styrianoff",
+      "subscriptions": 269,
+      "lifetime_subscriptions": 375,
+      "views": 885,
+      "favorited": 8,
+      "file_size_mb": 0.42,
+      "updated_ts": 1634923965,
+      "updated": "2021-10-23",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.3
+    },
+    {
+      "id": "1944055973",
+      "title": "Overlord Defence",
+      "brief": "As the Germans try to defend the normandy landings. (edited scenario).",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1944055973",
+      "category": "玩法机制",
+      "bucket": "玩法机制/overlordde",
+      "subscriptions": 614,
+      "lifetime_subscriptions": 822,
+      "views": 2289,
+      "favorited": 21,
+      "file_size_mb": 0.4,
+      "updated_ts": 1577074268,
+      "updated": "2019-12-23",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.0
+    },
+    {
+      "id": "2835646616",
+      "title": "Invasion of British Somaliland 1940",
+      "brief": "\\\"Early August 1940, the Duke of Aosta launches one of his offensives in Italian East Africa. This time against the fairly small and unprepared British garrison in Empire's colony in Somaliland. The British are massivley outnumbered and not even Churchill's",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2835646616",
+      "category": "音效音乐",
+      "bucket": "音效音乐/invasionof",
+      "subscriptions": 240,
+      "lifetime_subscriptions": 337,
+      "views": 1051,
+      "favorited": 13,
+      "file_size_mb": 0.31,
+      "updated_ts": 1664575275,
+      "updated": "2022-10-01",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.9
+    },
+    {
+      "id": "3258080623",
+      "title": "Bagration 1944",
+      "brief": "First phase of Operation Bagration. Scenario includes mod: * added new 3 Soviet and 3 German generals * 4 new specs: 15cm sFH, StuH 42, Jagdpanzer IV (for Wehrmacht) and ISU-122 (for Red Army) * 1 spec modified: IS-2 (stats tune down) DESIGNER NOTE: Soviet",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3258080623",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bagration1",
+      "subscriptions": 234,
+      "lifetime_subscriptions": 334,
+      "views": 1064,
+      "favorited": 9,
+      "file_size_mb": 1.46,
+      "updated_ts": 1717597114,
+      "updated": "2024-06-05",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.7
+    },
+    {
+      "id": "2492334754",
+      "title": "2nd battle of Moscow-  \"what if\" 1941 Soviet Union scenario",
+      "brief": "This is a \\\"what if\\\" scenario. In this timeline, in August of 1941, instead of splitting their mobile forces to south and north Germans prioritize taking Moscow. The capital eventually falls in November. However, war seems far from over. As harsh Russian wi",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2492334754",
+      "category": "玩法机制",
+      "bucket": "玩法机制/2ndbattleo",
+      "subscriptions": 231,
+      "lifetime_subscriptions": 346,
+      "views": 1075,
+      "favorited": 11,
+      "file_size_mb": 0.57,
+      "updated_ts": 1643727389,
+      "updated": "2022-02-01",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.7
+    },
+    {
+      "id": "3844272067",
+      "title": "部队拆分 Split Unit（通用补丁）",
+      "brief": "【功能】把一支满编的精英部队拆成两支。 入口：HQ 兵库(force pool)栏的「单位管理」是本 Mod 新增的按钮（官方原版没有）；选中单位点开，点「拆分单位」。 父单位保留兵力、经验降为 200；子单位满编、经验 100、专家平分（奇数余数给父）；子单位优先落相邻空格，无空格则进预备队（第一战斗回合可部署）；扣声望 = 官方单价×满编战力 + 20；拆出的子单位不可再拆。上限跟随 max_st/max_spec，可与 9+5 槽位扩展共存。只对玩家方生效，本体 + DLC 全部战役通用。 【本次更新",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3844272067",
+      "category": "修复优化",
+      "bucket": "修复优化/部队拆分splitu",
+      "subscriptions": 16,
+      "lifetime_subscriptions": 18,
+      "views": 34,
+      "favorited": 2,
+      "file_size_mb": 37.07,
+      "updated_ts": 1796291706,
+      "updated": "2026-12-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "必须先装"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 58.6
+    },
+    {
+      "id": "2477653201",
+      "title": "Sturdy Engineers",
+      "brief": "This mod moves engineer steps from first to second position. Last Update: 21.11.2024 Let me know if I broke or missed anything.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2477653201",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sturdyengi",
+      "subscriptions": 433,
+      "lifetime_subscriptions": 560,
+      "views": 1766,
+      "favorited": 27,
+      "file_size_mb": 0.59,
+      "updated_ts": 1732195641,
+      "updated": "2024-11-21",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.5
+    },
+    {
+      "id": "2470706473",
+      "title": "Siege of Moscow",
+      "brief": "Having encircled Moscow, German forces now begin the daunting task of taking over the Soviet capitol. Meanwhile, fresh Soviet divisions are launching a counter offensive to relieve the city. Both sides have been almost completely depleted by the fighting,",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2470706473",
+      "category": "音效音乐",
+      "bucket": "音效音乐/siegeofmos",
+      "subscriptions": 228,
+      "lifetime_subscriptions": 337,
+      "views": 1048,
+      "favorited": 9,
+      "file_size_mb": 0.47,
+      "updated_ts": 1619641459,
+      "updated": "2021-04-29",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 58.5
+    },
+    {
+      "id": "2816902059",
+      "title": "UOC2 Traducción al Español.",
+      "brief": "Traducción al español del nuevo DLC: Don 42 Traducción de los DLC: Desert Fox y Desert Rats. Revisión y correcciones en la traducción de los DLC: Blitzkrieg, Barbarossa, Moscow 41 y Stalingrad. Revisión y correcciones en la traducción de la versión \\\"vainil",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2816902059",
+      "category": "玩法机制",
+      "bucket": "玩法机制/uoc2traduc",
+      "subscriptions": 242,
+      "lifetime_subscriptions": 276,
+      "views": 686,
+      "favorited": 20,
+      "file_size_mb": 1.1,
+      "updated_ts": 1685380730,
+      "updated": "2023-05-30",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.2
+    },
+    {
+      "id": "2545862800",
+      "title": "Weserübung-Süd",
+      "brief": "The German invasion of Denmark on the 9th of April 1940 was understandably not featured in Unity of Command 2's Blitzkrieg DLC due to its incredibly short length (the invasion also being known as The Six Hour War). Despite this I thought it would be intere",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2545862800",
+      "category": "玩法机制",
+      "bucket": "玩法机制/weserübung",
+      "subscriptions": 220,
+      "lifetime_subscriptions": 340,
+      "views": 887,
+      "favorited": 10,
+      "file_size_mb": 0.29,
+      "updated_ts": 1626185998,
+      "updated": "2021-07-13",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.0
+    },
+    {
+      "id": "2889526785",
+      "title": "Birthday Present (Karelia 1939)",
+      "brief": "\\\"30th of November... 1939... The soviet guns sing, engines roar and boots drum on the ground, as the colossal beast that the Red Army was begun to move. It's target? Finland. Final destination? Helsinki. The bloody prelude to the war on the Eastern front w",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889526785",
+      "category": "玩法机制",
+      "bucket": "玩法机制/birthdaypr",
+      "subscriptions": 206,
+      "lifetime_subscriptions": 297,
+      "views": 872,
+      "favorited": 6,
+      "file_size_mb": 0.36,
+      "updated_ts": 1670089309,
+      "updated": "2022-12-04",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.6
+    },
+    {
+      "id": "2668582213",
+      "title": "Back to Baku (alt. 1943)",
+      "brief": "The year is 1943 and the Wehrmacht is losing the Caucasus. The overstretched and exhausted 11. Armee cover a front over 500 kilometres in length while the shattered remnants of 4. Panzerarmee holds several weakened defensive lines in front of Baku, praying",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2668582213",
+      "category": "玩法机制",
+      "bucket": "玩法机制/backtobaku",
+      "subscriptions": 218,
+      "lifetime_subscriptions": 308,
+      "views": 698,
+      "favorited": 11,
+      "file_size_mb": 0.36,
+      "updated_ts": 1638226426,
+      "updated": "2021-11-30",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.5
+    },
+    {
+      "id": "2474735558",
+      "title": "Battle of the Alps (1940)",
+      "brief": "June 10th, 1940 Italy vs. France Description: The Italian 1st and 4th Armies must penetrate the French fortifications in the Alps along the Franco-Italian border. Sufficient success will secure Italy a seat at the negotiation tables. Notes: I always loved",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2474735558",
+      "category": "玩法机制",
+      "bucket": "玩法机制/battleofth",
+      "subscriptions": 214,
+      "lifetime_subscriptions": 316,
+      "views": 783,
+      "favorited": 9,
+      "file_size_mb": 0.38,
+      "updated_ts": 1619972291,
+      "updated": "2021-05-03",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.5
+    },
+    {
+      "id": "2662231106",
+      "title": "Armenian Nights (alt. 1943)",
+      "brief": "The year is 1943 and the Wehrmacht has seized the Caucasus from the Black Sea to the Caspian Sea. Not only that but it has pushed from Baku and Tbilisi into Persia leaving the British and remnant Soviet forces there reeling. Von Manstein is the celebrated",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2662231106",
+      "category": "玩法机制",
+      "bucket": "玩法机制/armenianni",
+      "subscriptions": 217,
+      "lifetime_subscriptions": 309,
+      "views": 686,
+      "favorited": 12,
+      "file_size_mb": 0.39,
+      "updated_ts": 1637678860,
+      "updated": "2021-11-23",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.4
+    },
+    {
+      "id": "2522415675",
+      "title": "Invasion of Corisca",
+      "brief": "Here is my ahistorical take and the first scenario in UoC 2. Don't be too harsh for me ;) Any feedback is warmly welcome. Have fun! Meant to be played on normal/classic. Description: \\\"New threat arises! German forces are moing troops to Corisca. They are p",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2522415675",
+      "category": "玩法机制",
+      "bucket": "玩法机制/invasionof",
+      "subscriptions": 206,
+      "lifetime_subscriptions": 301,
+      "views": 772,
+      "favorited": 8,
+      "file_size_mb": 0.26,
+      "updated_ts": 1624211641,
+      "updated": "2021-06-21",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.3
+    },
+    {
+      "id": "3365076080",
+      "title": "Cheaper Unit in Berlin Sov",
+      "brief": "柏林Dlc中的苏军单位将变得更加便宜，售价变为一半，数量翻倍。为什么不呢？苏军在战争末期值得这一切，由于官方不允许修改DLC的内容，因此你需要将这个MOD文件夹的全部文件（MOD通常的目录为：D:\\\\SteamLibrary\\\\steamapps\\\\workshop\\\\content\\\\646570（或者其他数字）\\\\一串mod名字或者数字乱码）， 手动复制里面的全部文件到根目录下的_packages文件夹下（路径一般为：D:\\\\SteamLibrary\\\\steamapps\\\\common\\\\Unity of C",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3365076080",
+      "category": "玩法机制",
+      "bucket": "玩法机制/cheaperuni",
+      "subscriptions": 187,
+      "lifetime_subscriptions": 262,
+      "views": 839,
+      "favorited": 20,
+      "file_size_mb": 0.12,
+      "updated_ts": 1731512837,
+      "updated": "2024-11-13",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.2
+    },
+    {
+      "id": "2157490386",
+      "title": "Vistula-Oder. 1945 Soviet scenario",
+      "brief": "More about this offensive https://en.wikipedia.org/wiki/Vistula%E2%80%93Oder_Offensive Side note: Unfortunately, after I rename soviet units scenario crashes. So they have incomplete names.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2157490386",
+      "category": "玩法机制",
+      "bucket": "玩法机制/vistulaode",
+      "subscriptions": 286,
+      "lifetime_subscriptions": 420,
+      "views": 876,
+      "favorited": 7,
+      "file_size_mb": 0.38,
+      "updated_ts": 1607519489,
+      "updated": "2020-12-09",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.0
+    },
+    {
+      "id": "2289034169",
+      "title": "Ultimatum Albania",
+      "brief": "Italian Invasion of Albania: In April 1939, the Italian Army invaded the nation of Albania. This act of war upon a previously friendly neighbor would be quick and chaotic. The Italians faced next to no resistance from a headless government, which was likel",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2289034169",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ultimatuma",
+      "subscriptions": 196,
+      "lifetime_subscriptions": 316,
+      "views": 726,
+      "favorited": 10,
+      "file_size_mb": 0.21,
+      "updated_ts": 1605520464,
+      "updated": "2020-11-16",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.9
+    },
+    {
+      "id": "2850718328",
+      "title": "Battle of Gazala (1942)",
+      "brief": "The year is 1942 and the desert war is in a constant state of flux. Rommel fights back and forth against a never-ending carousel of British generals, where victories on either side are undone in a matter of months, partially due to incompetence, mostly due",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2850718328",
+      "category": "音效音乐",
+      "bucket": "音效音乐/battleofga",
+      "subscriptions": 189,
+      "lifetime_subscriptions": 273,
+      "views": 763,
+      "favorited": 6,
+      "file_size_mb": 0.32,
+      "updated_ts": 1660834699,
+      "updated": "2022-08-18",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.7
+    },
+    {
+      "id": "2995598327",
+      "title": "Market-Garden",
+      "brief": "Alternate history scenario where the invasion of France is stalling and the southern front becomes the key battlefield. Allied planners come up with a brilliant scheme to use the airborne army to speed up the advance. With the capture of only a few key bri",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2995598327",
+      "category": "玩法机制",
+      "bucket": "玩法机制/marketgard",
+      "subscriptions": 181,
+      "lifetime_subscriptions": 234,
+      "views": 742,
+      "favorited": 2,
+      "file_size_mb": 0.37,
+      "updated_ts": 1687901645,
+      "updated": "2023-06-28",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.4
+    },
+    {
+      "id": "2474983148",
+      "title": "Cherkassy Pocket (1944)",
+      "brief": "January 24th, 1944 Soviets vs Germans The Soviet 1st and 2nd Ukrainian Fronts must successfully take positions along the Bug River, as well as encircle and destroy the forces of the German Army Group South in and around Korsun and Cherkassy. The order of b",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2474983148",
+      "category": "修复优化",
+      "bucket": "修复优化/cherkassyp",
+      "subscriptions": 184,
+      "lifetime_subscriptions": 275,
+      "views": 640,
+      "favorited": 5,
+      "file_size_mb": 0.42,
+      "updated_ts": 1619985883,
+      "updated": "2021-05-03",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.2
+    },
+    {
+      "id": "1953842598",
+      "title": "Japanese Sans-serif Font",
+      "brief": "日本語化Modのフォントをゴシック体に変更するModです。 This is a Japanese sans-serif font for Japanese Translation Mod. It isn't standalone. It uses 源ノ角ゴシック and 源ノ角ゴシック Code under the SIL Open Font License 1.1.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1953842598",
+      "category": "玩法机制",
+      "bucket": "玩法机制/japanesesa",
+      "subscriptions": 254,
+      "lifetime_subscriptions": 282,
+      "views": 836,
+      "favorited": 17,
+      "file_size_mb": 27.83,
+      "updated_ts": 1577777586,
+      "updated": "2019-12-31",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.0
+    },
+    {
+      "id": "2915102852",
+      "title": "Dalmatia or Death (alt 1936)",
+      "brief": "The year is 1936. Earlier in the year Italy launched a rushed occupation of Albania. Relations between the Adriatic slavic state and Fascist Italy further detiriorated. In October Italian troops cross the border. The plan is simple. Secure the major Adriat",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2915102852",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dalmatiaor",
+      "subscriptions": 173,
+      "lifetime_subscriptions": 243,
+      "views": 655,
+      "favorited": 9,
+      "file_size_mb": 0.38,
+      "updated_ts": 1673210655,
+      "updated": "2023-01-09",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.9
+    },
+    {
+      "id": "2724078712",
+      "title": "Caucasus Rush (alt. 1943)",
+      "brief": "The year is 1943 and the Wehrmacht are fleeing the Caucasus. As the siege of Stalingrad is broken and Astrakhan liberated a concurrent, but by no means lesser, conflict has blazed. Trapped against the Caspian Sea, the 4. Panzerarmee has been wiped out by t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2724078712",
+      "category": "玩法机制",
+      "bucket": "玩法机制/caucasusru",
+      "subscriptions": 175,
+      "lifetime_subscriptions": 252,
+      "views": 636,
+      "favorited": 5,
+      "file_size_mb": 0.36,
+      "updated_ts": 1642540888,
+      "updated": "2022-01-19",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.9
+    },
+    {
+      "id": "2971722197",
+      "title": "Liberation of Greece (alt. 1943)",
+      "brief": "The year is 1943 and the Axis are at a crossroads. The successful Allied invasion of Sicily has led to the collapse of the Fascist regime in Italy, while the colossal defeat at Kursk has reverberated throughout Europe. The Allies have all the momentum and",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2971722197",
+      "category": "玩法机制",
+      "bucket": "玩法机制/liberation",
+      "subscriptions": 174,
+      "lifetime_subscriptions": 258,
+      "views": 649,
+      "favorited": 6,
+      "file_size_mb": 0.29,
+      "updated_ts": 1683300816,
+      "updated": "2023-05-05",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.8
+    },
+    {
+      "id": "3247993597",
+      "title": "Battle of Radzymin 1944",
+      "brief": "Operation Bagration is coming to an end. Soviet armored forces reached the outskirts of Warsaw. OKH is preparing a local counterattack to encircle and destroy the 3rd Tank Corps of the Red Army. UPDATE 1: * reworked supply sources and hubs for Soviet * obj",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3247993597",
+      "category": "玩法机制",
+      "bucket": "玩法机制/battleofra",
+      "subscriptions": 166,
+      "lifetime_subscriptions": 230,
+      "views": 691,
+      "favorited": 9,
+      "file_size_mb": 0.58,
+      "updated_ts": 1717262835,
+      "updated": "2024-06-02",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.7
+    },
+    {
+      "id": "2453801273",
+      "title": "Old GPU Shader Fix",
+      "brief": "This is a shader mod that fixes crashes with some older GPUs. If the game is not crashing for you, there is no need to subscribe to it (in fact it will run a little slower, so really don't). The mod is recommended for Mac users with Nvidia GPUs. If it help",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2453801273",
+      "category": "玩法机制",
+      "bucket": "玩法机制/oldgpushad",
+      "subscriptions": 159,
+      "lifetime_subscriptions": 236,
+      "views": 826,
+      "favorited": 7,
+      "file_size_mb": 0.02,
+      "updated_ts": 1618245788,
+      "updated": "2021-04-13",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.7
+    },
+    {
+      "id": "2777596852",
+      "title": "Belgrade Operation 1944",
+      "brief": "After the Jassy–Kishinev offensive in August 1944 Romanian and Bulgarian governments decided the join the Allies and together with Soviet forces attack the Axis in the Balkans. Balanced for Classic.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2777596852",
+      "category": "玩法机制",
+      "bucket": "玩法机制/belgradeop",
+      "subscriptions": 228,
+      "lifetime_subscriptions": 347,
+      "views": 739,
+      "favorited": 7,
+      "file_size_mb": 0.47,
+      "updated_ts": 1647084040,
+      "updated": "2022-03-12",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.6
+    },
+    {
+      "id": "1940099473",
+      "title": "Bulge defence",
+      "brief": "Defend against the start of the Germans Ardennes offensive in this edited version of the BotB scenario.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1940099473",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bulgedefen",
+      "subscriptions": 319,
+      "lifetime_subscriptions": 432,
+      "views": 1471,
+      "favorited": 8,
+      "file_size_mb": 0.57,
+      "updated_ts": 1576718772,
+      "updated": "2019-12-19",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.2
+    },
+    {
+      "id": "2715886573",
+      "title": "Battle of Petrikowka, The Italian Baptism",
+      "brief": "\\\"September 27th, 1941. The CSIR (Corpo di Spedizione Italiano in Russia), under the leadership of Generale Giovanni Messe has been chasing the Soviets from the Bug river to the Dniestr since August, but it seems a proper battle approaches the Italians as t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2715886573",
+      "category": "修复优化",
+      "bucket": "修复优化/battleofpe",
+      "subscriptions": 167,
+      "lifetime_subscriptions": 249,
+      "views": 497,
+      "favorited": 6,
+      "file_size_mb": 0.38,
+      "updated_ts": 1642006606,
+      "updated": "2022-01-13",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.2
+    },
+    {
+      "id": "2632770679",
+      "title": "2nd Kharkov (Soviet)",
+      "brief": "As summer begins in the Donbas, the two largest armies in the world begin to move around the city of Kharkov. STAVKA seeks to mount a great offensive to liberate the city while the Wehrmacht begins putting together forces to clear the region of Soviets for",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2632770679",
+      "category": "玩法机制",
+      "bucket": "玩法机制/2ndkharkov",
+      "subscriptions": 163,
+      "lifetime_subscriptions": 239,
+      "views": 518,
+      "favorited": 5,
+      "file_size_mb": 0.4,
+      "updated_ts": 1634743378,
+      "updated": "2021-10-20",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.1
+    },
+    {
+      "id": "2738353676",
+      "title": "Kuban Climax (alt. 1943)",
+      "brief": "The year is 1943 and the Wehrmacht has lost the Caucasus. Hundreds of miles of retreat has broken the pride and morale of the once triumphant 11. Armee; cornered in the Kuban region, Hitler gives the order to turn Tuapse and Novorossiysk into fortresses, u",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2738353676",
+      "category": "音效音乐",
+      "bucket": "音效音乐/kubanclima",
+      "subscriptions": 156,
+      "lifetime_subscriptions": 243,
+      "views": 561,
+      "favorited": 7,
+      "file_size_mb": 0.34,
+      "updated_ts": 1643656473,
+      "updated": "2022-02-01",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.9
+    },
+    {
+      "id": "3857105090",
+      "title": "【旧版本适配 legacy_2026】统一指挥 II 四合一整合包 v1.0.0",
+      "brief": "内容 这是把以下四个工坊 mod 的稳定版适配到旧版分支后的“四合一”整合包 所见即所得 / Actual Outcome Preview 2.1.0：战斗预览显示实际结果；按 L 可重新抽取预览。 额外特种兵词条 / Extra Specialist Unit Traits 0.7.0：支持 mobile / trans / dfire / storm / aa 旗标与说明。 全可撤销 / Undo Everything 0.3.0：回合内操作与战斗全部可以撤销。 生活质量 / Quality of Li",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857105090",
+      "category": "整合包",
+      "bucket": "整合包/*",
+      "subscriptions": 7,
+      "lifetime_subscriptions": 13,
+      "views": 47,
+      "favorited": 1,
+      "file_size_mb": 1.66,
+      "updated_ts": 1797415232,
+      "updated": "2026-12-16",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "json",
+          "存档"
+        ]
+      },
+      "score": 54.6
+    },
+    {
+      "id": "3199583520",
+      "title": "Donets Campaign",
+      "brief": "EDIT: This battle/campaign was NOT skipped over in DLCs as I had originally thought... whoops. However, now that I have actually looked at the scenario in the game, I feel like it is sufficiently different to not step on the toes of the DLC. With that bein",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3199583520",
+      "category": "玩法机制",
+      "bucket": "玩法机制/donetscamp",
+      "subscriptions": 137,
+      "lifetime_subscriptions": 190,
+      "views": 706,
+      "favorited": 3,
+      "file_size_mb": 0.29,
+      "updated_ts": 1711314598,
+      "updated": "2024-03-25",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.4
+    },
+    {
+      "id": "2903673623",
+      "title": "Cavalcade (alt. 1945)",
+      "brief": "The year is 1945 and the Unthinkable has happened. In Europe, where Patton's lightning capture of Berlin and the fall of the Third Reich should have precipitated worldwide celebrations, a new war has roared onto the scene. Stalin's refusal to move on the i",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2903673623",
+      "category": "玩法机制",
+      "bucket": "玩法机制/cavalcadea",
+      "subscriptions": 134,
+      "lifetime_subscriptions": 195,
+      "views": 764,
+      "favorited": 4,
+      "file_size_mb": 0.35,
+      "updated_ts": 1671402672,
+      "updated": "2022-12-19",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.4
+    },
+    {
+      "id": "3742678918",
+      "title": "塞瓦斯托波尔围攻战V1",
+      "brief": "德军包围了塞瓦斯托波尔，但苏军在后方依然威胁着补给线。你获得了强大的海陆空火力支援，必须快速破城！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3742678918",
+      "category": "玩法机制",
+      "bucket": "玩法机制/塞瓦斯托波尔围攻战v",
+      "subscriptions": 39,
+      "lifetime_subscriptions": 55,
+      "views": 365,
+      "favorited": 2,
+      "file_size_mb": 0.51,
+      "updated_ts": 1781185884,
+      "updated": "2026-06-11",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.3
+    },
+    {
+      "id": "2812904708",
+      "title": "Sturdy Recons",
+      "brief": "This mod moves recon steps from first to second position. Last Update: 21.11.2024 Let me know if I broke or missed anything.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2812904708",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sturdyreco",
+      "subscriptions": 262,
+      "lifetime_subscriptions": 333,
+      "views": 942,
+      "favorited": 15,
+      "file_size_mb": 0.09,
+      "updated_ts": 1732197517,
+      "updated": "2024-11-21",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.0
+    },
+    {
+      "id": "2775727290",
+      "title": "Winter offensive on the Mius. Italian Surgical Prescision",
+      "brief": "\\\"20th of December 1941. The Italians have managed to capture large amounts of soviet equipment on their wild dash across the Ukranian steppe, arriving onto their winter positions along the northern section of the river Mius ahead of time. With these stunni",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2775727290",
+      "category": "玩法机制",
+      "bucket": "玩法机制/winteroffe",
+      "subscriptions": 143,
+      "lifetime_subscriptions": 222,
+      "views": 458,
+      "favorited": 7,
+      "file_size_mb": 0.33,
+      "updated_ts": 1646772042,
+      "updated": "2022-03-09",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.0
+    },
+    {
+      "id": "2177279823",
+      "title": "Operation Solstice+Siege of  Danzig. 1945 Axis Scenario",
+      "brief": "Despite AI hints, it sometimes acts weird.For instacne, it fall backs when it should attack so be sure to give feedback.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2177279823",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operations",
+      "subscriptions": 271,
+      "lifetime_subscriptions": 408,
+      "views": 857,
+      "favorited": 10,
+      "file_size_mb": 0.39,
+      "updated_ts": 1595682457,
+      "updated": "2020-07-25",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.9
+    },
+    {
+      "id": "2916635040",
+      "title": "Operation Blacksmith",
+      "brief": "Meant to be played on CLASSIC difficulty. This scenario is a fictional take on Allies invasion on the French soil. Here is a mission briefing: Allied forces prepared an early invasion on south parts of France, to distract Axis forces from their main avenue",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2916635040",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationb",
+      "subscriptions": 129,
+      "lifetime_subscriptions": 188,
+      "views": 561,
+      "favorited": 3,
+      "file_size_mb": 0.29,
+      "updated_ts": 1673482833,
+      "updated": "2023-01-12",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.7
+    },
+    {
+      "id": "2834578809",
+      "title": "Serafimovich Bridgehead, The defence on the Don",
+      "brief": "\\\"20th of August 1942, artillery begins to sing as shells fall on the Italian defenders along the Don River. The Soviets have begun their counteroffensives and the First defensive battle of the Don begins. The Italian army is faced with overwhelimg force fo",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2834578809",
+      "category": "玩法机制",
+      "bucket": "玩法机制/serafimovi",
+      "subscriptions": 141,
+      "lifetime_subscriptions": 200,
+      "views": 413,
+      "favorited": 5,
+      "file_size_mb": 0.32,
+      "updated_ts": 1657702702,
+      "updated": "2022-07-13",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.7
+    },
+    {
+      "id": "2482413936",
+      "title": "Operation Doppelkopf",
+      "brief": "An ill-prepared German counter-attack in the Baltics in the aftermath of Operation Bagration. Used Barbarossa DLC assets for convenience, first attempt at tackling the scenario editor. Balanced for Classic difficulty.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2482413936",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationd",
+      "subscriptions": 162,
+      "lifetime_subscriptions": 241,
+      "views": 604,
+      "favorited": 6,
+      "file_size_mb": 0.42,
+      "updated_ts": 1620586184,
+      "updated": "2021-05-10",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.7
+    },
+    {
+      "id": "2718795968",
+      "title": "Dash to the Mius, Italian Blitzkrieg (alternate 1941)",
+      "brief": "\\\"End of September 1941 and the Italians have demonstrated how capable they are during the Battle of Petrikowka. The CSIR (Corpo di Spedizione Italiano in Russia) has managed to do much more than anyone expected and with the full support of Rome and brillia",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2718795968",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dashtothem",
+      "subscriptions": 140,
+      "lifetime_subscriptions": 213,
+      "views": 381,
+      "favorited": 6,
+      "file_size_mb": 0.32,
+      "updated_ts": 1642178935,
+      "updated": "2022-01-15",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.6
+    },
+    {
+      "id": "2884211042",
+      "title": "Yugoslavia 1945",
+      "brief": "Continuation of the Belgrade 1944 scenario. Got bored while waiting for Afrika Korps DLC. Experimented with the partisan mechanic since I miss the one from UoC1. Balanced for classic, but weather is still your worst enemy. Have fun!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2884211042",
+      "category": "玩法机制",
+      "bucket": "玩法机制/yugoslavia",
+      "subscriptions": 142,
+      "lifetime_subscriptions": 211,
+      "views": 633,
+      "favorited": 4,
+      "file_size_mb": 0.52,
+      "updated_ts": 1667568139,
+      "updated": "2022-11-04",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.5
+    },
+    {
+      "id": "2723724408",
+      "title": "The Christmas day Battle, Winter on the Mius front",
+      "brief": "\\\"26th of December, Christmas 1941, on the defensive line on the Mius river, the Italians faced their greatest challenge yet. A force of 6 soviet divisions smashed the Italo-German lines and the 3rd Cavalry division \\\"Duce d'Aosta\\\" was pushed back and isolat",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2723724408",
+      "category": "音效音乐",
+      "bucket": "音效音乐/thechristm",
+      "subscriptions": 135,
+      "lifetime_subscriptions": 200,
+      "views": 405,
+      "favorited": 6,
+      "file_size_mb": 0.32,
+      "updated_ts": 1642684790,
+      "updated": "2022-01-20",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.5
+    },
+    {
+      "id": "3088265084",
+      "title": "Jupiter",
+      "brief": "Following the Capture of Stalingrad on the march. The 6th Army and the 4th Pz Army waited for the necessary supplies and continued their offensive along the Volga river towards Kuibyshev. Although this quickly became a disaster. As the German army had once",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3088265084",
+      "category": "玩法机制",
+      "bucket": "玩法机制/jupiter",
+      "subscriptions": 126,
+      "lifetime_subscriptions": 180,
+      "views": 516,
+      "favorited": 2,
+      "file_size_mb": 0.43,
+      "updated_ts": 1700373890,
+      "updated": "2023-11-19",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.4
+    },
+    {
+      "id": "2727743392",
+      "title": "Moscow summer offensive (axis ahistorical scenario)",
+      "brief": "In November 1941, the Wehrmacht was at the gates of Moscow, where it deployed three of of its four valuable tank groups together with Army Group Center under Fedor von Bock. With heavy losses, the main objective of Unternehmen Barbarossa, which had been la",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2727743392",
+      "category": "玩法机制",
+      "bucket": "玩法机制/moscowsumm",
+      "subscriptions": 128,
+      "lifetime_subscriptions": 207,
+      "views": 475,
+      "favorited": 7,
+      "file_size_mb": 0.37,
+      "updated_ts": 1642945608,
+      "updated": "2022-01-23",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.3
+    },
+    {
+      "id": "2715883241",
+      "title": "Pavlohrad to Stalino, Italians in Ukraine",
+      "brief": "\\\"Following the victory at Petrikowka, the Corpo di Spedizione Italiano in Russia has little time to celebrate. They may have gained the respect of their German allies and love of the higher-ups in Rome, but the Soviets are not beaten yet. The German Panzer",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2715883241",
+      "category": "玩法机制",
+      "bucket": "玩法机制/pavlohradt",
+      "subscriptions": 136,
+      "lifetime_subscriptions": 207,
+      "views": 352,
+      "favorited": 5,
+      "file_size_mb": 0.31,
+      "updated_ts": 1642068611,
+      "updated": "2022-01-13",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.2
+    },
+    {
+      "id": "2496497647",
+      "title": "Crimea '44",
+      "brief": "Soviet 1944 spring offensive in the Crimea. Used Barbarossa assets. Objective timings made as tight as possible with regards to adverese weather. Balanced for Classic difficulty.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2496497647",
+      "category": "玩法机制",
+      "bucket": "玩法机制/crimea'44",
+      "subscriptions": 186,
+      "lifetime_subscriptions": 267,
+      "views": 654,
+      "favorited": 5,
+      "file_size_mb": 0.4,
+      "updated_ts": 1621852865,
+      "updated": "2021-05-24",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.2
+    },
+    {
+      "id": "2888319285",
+      "title": "Operazione Legione (alt. 1942)",
+      "brief": "2nd of July... 1942. Fall Blau is in full swing. And the time of the Italian army is coming. As the CSIR and now ARMIR has made a name for it self on the bloody battlefield of the Soviet union, it's great hour approached. The great moment of Triumph for th",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2888319285",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operazione",
+      "subscriptions": 123,
+      "lifetime_subscriptions": 175,
+      "views": 479,
+      "favorited": 5,
+      "file_size_mb": 0.33,
+      "updated_ts": 1668371554,
+      "updated": "2022-11-14",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.1
+    },
+    {
+      "id": "2304705690",
+      "title": "Epirus Offensive",
+      "brief": "Initial Italian Offensive in Greece: With the successes of the invasions of Albania and France Mussolini set his sights on Greece. It was on the radar of the allies as well and with both Italian and British pressure mounting the country was stuck in the sa",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2304705690",
+      "category": "玩法机制",
+      "bucket": "玩法机制/epirusoffe",
+      "subscriptions": 126,
+      "lifetime_subscriptions": 196,
+      "views": 445,
+      "favorited": 8,
+      "file_size_mb": 0.33,
+      "updated_ts": 1607737920,
+      "updated": "2020-12-12",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.1
+    },
+    {
+      "id": "3086516974",
+      "title": "Battle of Debrecen - 1944 [Axis]",
+      "brief": "This is my first scenario and time using the editor, so please do share suggestions/bugs in the comments! Note: This scenario might require certain DLCs to function as intended, as I have used various Unit Types from mainly the Kursk DLC, however you can s",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3086516974",
+      "category": "修复优化",
+      "bucket": "修复优化/battleofde",
+      "subscriptions": 117,
+      "lifetime_subscriptions": 170,
+      "views": 571,
+      "favorited": 5,
+      "file_size_mb": 0.41,
+      "updated_ts": 1701195575,
+      "updated": "2023-11-29",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.0
+    },
+    {
+      "id": "2346216283",
+      "title": "Spring Offensive (Macedonia Plan)",
+      "brief": "Metsovo Break Out: Alternate History (Ioannina taken and held) After successfully taking Ioannina in the initial offensive the Italians have managed to retain their hold on eastern Epirus through the Greek counterattack. The front stabilized through the re",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2346216283",
+      "category": "玩法机制",
+      "bucket": "玩法机制/springoffe",
+      "subscriptions": 113,
+      "lifetime_subscriptions": 182,
+      "views": 574,
+      "favorited": 10,
+      "file_size_mb": 0.28,
+      "updated_ts": 1609584986,
+      "updated": "2021-01-02",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.8
+    },
+    {
+      "id": "2043260058",
+      "title": "1024 Pixels",
+      "brief": "UI mod for players with low-resolution screens Map view buttons were removed to make room on the game bar, so you will need to use keyboard shortcuts instead: B - enemy supply view V - supply view T - terrain view G - weather view M - movement view The but",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2043260058",
+      "category": "玩法机制",
+      "bucket": "玩法机制/1024pixels",
+      "subscriptions": 89,
+      "lifetime_subscriptions": 178,
+      "views": 1279,
+      "favorited": 7,
+      "file_size_mb": 0.04,
+      "updated_ts": 1588687414,
+      "updated": "2020-05-05",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.6
+    },
+    {
+      "id": "3052717234",
+      "title": "3rd Bialystok",
+      "brief": "Miraculously, the Fuhrer was convinced to take a backhand stance to the shift of strategic initiative on the Eastern Front towards the Soviet Union. Heersgruppe Mitte was permitted to retreat in the face of Operation Bagration, allowing it to preserve its",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3052717234",
+      "category": "玩法机制",
+      "bucket": "玩法机制/3rdbialyst",
+      "subscriptions": 109,
+      "lifetime_subscriptions": 163,
+      "views": 571,
+      "favorited": 3,
+      "file_size_mb": 0.7,
+      "updated_ts": 1697526113,
+      "updated": "2023-10-17",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.5
+    },
+    {
+      "id": "2842505584",
+      "title": "Whirlwind (alt. 1942)",
+      "brief": "The year is 1942 and the Rzhev meat-grinder continues to grind. While great gains are made in the south, the vulnerable position of Army Group Centre has led to repeated Soviet offensives intent on breaking the stretched German defences. Although these off",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2842505584",
+      "category": "玩法机制",
+      "bucket": "玩法机制/whirlwinda",
+      "subscriptions": 116,
+      "lifetime_subscriptions": 176,
+      "views": 422,
+      "favorited": 4,
+      "file_size_mb": 0.41,
+      "updated_ts": 1659202768,
+      "updated": "2022-07-31",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.5
+    },
+    {
+      "id": "2350272182",
+      "title": "Spring Offensive (Western Plan)",
+      "brief": "Race to Athens: Alternate History (Preveza taken and held) After successfully taking coastal Epirus in the initial offensive the Italians have managed to retain their hold on it through the Greek counterattack. The front stabilized through the rest of wint",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2350272182",
+      "category": "玩法机制",
+      "bucket": "玩法机制/springoffe",
+      "subscriptions": 107,
+      "lifetime_subscriptions": 162,
+      "views": 544,
+      "favorited": 8,
+      "file_size_mb": 0.35,
+      "updated_ts": 1609817487,
+      "updated": "2021-01-05",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.4
+    },
+    {
+      "id": "2971482914",
+      "title": "Kuban 1943",
+      "brief": "Re-uploaded version of Kuban 1943. In the summer of 1942, the Wehrmacht invaded the Caucasus in order to overrun critical oil production facilities at Maikop, Grozny and Baku. However, the Red Army stopped the Germans short of their objectives and then lau",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2971482914",
+      "category": "玩法机制",
+      "bucket": "玩法机制/kuban1943",
+      "subscriptions": 110,
+      "lifetime_subscriptions": 162,
+      "views": 466,
+      "favorited": 1,
+      "file_size_mb": 0.3,
+      "updated_ts": 1683922620,
+      "updated": "2023-05-13",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.3
+    },
+    {
+      "id": "2344363485",
+      "title": "Greek Riposte (Italian Perspective)",
+      "brief": "Greek Counter Offensive: After their resounding failures at the battles of Pindus and Kalpaki the Italian army was completely exhausted. They had failed to reach any of their initial goals and supplies were running out. The Greeks, who had been moving divi",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2344363485",
+      "category": "音效音乐",
+      "bucket": "音效音乐/greekripos",
+      "subscriptions": 112,
+      "lifetime_subscriptions": 170,
+      "views": 427,
+      "favorited": 7,
+      "file_size_mb": 0.33,
+      "updated_ts": 1609547963,
+      "updated": "2021-01-02",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.2
+    },
+    {
+      "id": "2817335407",
+      "title": "Terrain Weather Text - Vanilla",
+      "brief": "I was unsure what each terrain and weather icon was compared to the terrain types list presented in the manual, so I labeled each icon for clarity.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2817335407",
+      "category": "玩法机制",
+      "bucket": "玩法机制/terrainwea",
+      "subscriptions": 184,
+      "lifetime_subscriptions": 218,
+      "views": 723,
+      "favorited": 16,
+      "file_size_mb": 0.37,
+      "updated_ts": 1654448944,
+      "updated": "2022-06-06",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.1
+    },
+    {
+      "id": "2831452672",
+      "title": "Pigeon Shoot (alt. 1942)",
+      "brief": "The year is 1942 and all is quiet on the brutal yet oft-forgotten part of the Eastern Front that stretches from Vitebsk to Staraja Russa. The Soviet failures to close both the Demyansk and Kholm pockets have allowed the Germans to solidify their positions",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2831452672",
+      "category": "玩法机制",
+      "bucket": "玩法机制/pigeonshoo",
+      "subscriptions": 107,
+      "lifetime_subscriptions": 167,
+      "views": 475,
+      "favorited": 5,
+      "file_size_mb": 0.39,
+      "updated_ts": 1657134721,
+      "updated": "2022-07-07",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.1
+    },
+    {
+      "id": "2831818315",
+      "title": "Arras 1940 (a-historical)",
+      "brief": "An a-historical scenario based on the idea that the allies launched a full-scale counter-attack at Arras, thus preventing the encirclement at Dunkirk. Balanced for classic, used Blitzkireg assets.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2831818315",
+      "category": "玩法机制",
+      "bucket": "玩法机制/arras1940a",
+      "subscriptions": 141,
+      "lifetime_subscriptions": 196,
+      "views": 548,
+      "favorited": 8,
+      "file_size_mb": 0.42,
+      "updated_ts": 1657205256,
+      "updated": "2022-07-07",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.8
+    },
+    {
+      "id": "3009407212",
+      "title": "Operation Mincemeat",
+      "brief": "Historically, Operation Mincemeat was a deception operation. The goal was to convince the Axis that the Allies planned to invade Greece and that an invasion of Sicily was a feint. This scenario will allow you to conduct the operation as proposed in the dec",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3009407212",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationm",
+      "subscriptions": 99,
+      "lifetime_subscriptions": 136,
+      "views": 495,
+      "favorited": 2,
+      "file_size_mb": 0.3,
+      "updated_ts": 1690245611,
+      "updated": "2023-07-25",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.7
+    },
+    {
+      "id": "2873308519",
+      "title": "Gondar (1941)",
+      "brief": "The year is 1941 and Italian East Africa has been dismantled - the old fashioned way. From Massawa to Mogadishu, Italian forces have either been completely destroyed or melted into the brush. With no way to escape and no help coming, whatever is left has m",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2873308519",
+      "category": "玩法机制",
+      "bucket": "玩法机制/gondar1941",
+      "subscriptions": 101,
+      "lifetime_subscriptions": 136,
+      "views": 473,
+      "favorited": 4,
+      "file_size_mb": 0.38,
+      "updated_ts": 1665336748,
+      "updated": "2022-10-10",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.7
+    },
+    {
+      "id": "1908692473",
+      "title": "All Units Scenario",
+      "brief": "Scenario containing all in game units and HQs",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1908692473",
+      "category": "玩法机制",
+      "bucket": "玩法机制/allunitssc",
+      "subscriptions": 228,
+      "lifetime_subscriptions": 339,
+      "views": 2708,
+      "favorited": 11,
+      "file_size_mb": 0.44,
+      "updated_ts": 1573483850,
+      "updated": "2019-11-11",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.7
+    },
+    {
+      "id": "3825580963",
+      "title": "AstraCAN!",
+      "brief": "Are you tired of grinding your way through Astrakhan? Of the bad supply, the surprise Soviet counterattacks that you don't see coming, of the tight deadlines, the pain and suffering? Then look no further than AstraCAN! A therapeutic variant of Astrakhan de",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825580963",
+      "category": "玩法机制",
+      "bucket": "玩法机制/astracan",
+      "subscriptions": 4,
+      "lifetime_subscriptions": 15,
+      "views": 129,
+      "favorited": 0,
+      "file_size_mb": 1.12,
+      "updated_ts": 1793031949,
+      "updated": "2026-10-27",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.5
+    },
+    {
+      "id": "3015546575",
+      "title": "Zhitomir-Berdichev Offensive",
+      "brief": "December, 1943. Nikolai Vatutin has prepared a Christmas gift for the Germans. The First Ukrainian Front will strike hard and fast from Kiev with the aim of reaching the Southern Bug River. Opposing them is the battle-hardened Fourth Panzer Army, and later",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3015546575",
+      "category": "修复优化",
+      "bucket": "修复优化/zhitomirbe",
+      "subscriptions": 100,
+      "lifetime_subscriptions": 134,
+      "views": 397,
+      "favorited": 1,
+      "file_size_mb": 0.39,
+      "updated_ts": 1691271284,
+      "updated": "2023-08-06",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.4
+    },
+    {
+      "id": "2888042701",
+      "title": "Verchnij Mamon Bend, The Osetrovka crossing",
+      "brief": "In Aughust 1942 on the river Don, the Italian 8th army struggles to stand ground against determined Soviet attacks. As the Italians are tied up around Serafimovich, the Ravenna division also comes under attack and another bloody struggle follows. Will the",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2888042701",
+      "category": "玩法机制",
+      "bucket": "玩法机制/verchnijma",
+      "subscriptions": 102,
+      "lifetime_subscriptions": 145,
+      "views": 383,
+      "favorited": 4,
+      "file_size_mb": 0.29,
+      "updated_ts": 1668330914,
+      "updated": "2022-11-13",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.4
+    },
+    {
+      "id": "3348925133",
+      "title": "Siege of Novorossiysk part II: The Northward Thrust",
+      "brief": "In this second missions, we cover the norther flank where the Axis try to reach the city proper. This is the main effort, with the bulk of the XLIXth Mountain Corps, supported by the reinforced Rychla Diviza and the 4 divisions of the Vth Romanian Corps ta",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3348925133",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeofnov",
+      "subscriptions": 94,
+      "lifetime_subscriptions": 127,
+      "views": 439,
+      "favorited": 5,
+      "file_size_mb": 0.36,
+      "updated_ts": 1729005378,
+      "updated": "2024-10-15",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.1
+    },
+    {
+      "id": "3779859489",
+      "title": "UoC2 한국어 번역 모드",
+      "brief": "Unity of Command 2 한국어 번역 모드입니다. 원래는 개인적으로 사용하던 한글 패치라 부담없이 적당히 만들어 쓰고 있었는데요. 계속 수정하고 보완하다보니 다른 분들에게 공유해도 될 정도의 수준이 된 것 같아 올려보게 되었습니다. 1) 모드 소개 AI 번역을 이용해 DLC 포함 모든 텍스트 번역을 진행했습니다. 그 중 처음 하시는 분들이 게임 룰을 이해하기 위해 필수적으로 거치는 튜토리얼과, 게임을 하다보면 반복해서 보게 되는 각종 기능과 툴팁",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779859489",
+      "category": "玩法机制",
+      "bucket": "玩法机制/uoc2한국어번역모",
+      "subscriptions": 8,
+      "lifetime_subscriptions": 11,
+      "views": 39,
+      "favorited": 1,
+      "file_size_mb": 5.4,
+      "updated_ts": 1787058832,
+      "updated": "2026-08-18",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.1
+    },
+    {
+      "id": "3860880083",
+      "title": "Scenario Creator Enhanced (Standalone Editor)",
+      "brief": "SCE 0.1 Beta 想把一次突围、一次夺桥或一次大胆的奔袭做成自己的关卡？ SCE 是《统一指挥 2》的非官方独立场景编辑器，适用于 Windows 64 位。用自己安装的原版地图，框选战场，摆好双方部队，为进攻方设定目标，再把关卡分享给大家。 订阅后需手动解压运行 1. 等 Steam 下载完成，在对应 Steam 库的 steamapps/workshop/content/809230/3860880083 下搜索 SCE-0.1-Beta-Win64.zip。 2. 将全部内容解压到工坊和游戏目",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860880083",
+      "category": "工具修改器",
+      "bucket": "工具修改器/scenariocr",
+      "subscriptions": 4,
+      "lifetime_subscriptions": 4,
+      "views": 33,
+      "favorited": 1,
+      "file_size_mb": 51.94,
+      "updated_ts": 1797922230,
+      "updated": "2026-12-22",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "json"
+        ]
+      },
+      "score": 51.0
+    },
+    {
+      "id": "3859052869",
+      "title": "模组管理器 · 启动器（UOC2 Mod Manager）",
+      "brief": "开游戏前，先选模组。从 Steam 启动游戏时先打开一个小窗口，开关模组后点「开始游戏」即可，无需进游戏后再重启。 功能 资源包、创意工坊模组、存档系统重制、性能补丁、R11 扩展一键开关 冲突提示：同名资源内容不同、补丁重叠等 遵循 R11 共存协议的模组标「R11」 需要安装才能生效的模组标「待安装」或「可更新」，开始游戏前自动运行它自带的安装程序 按住 Shift 启动可跳过窗口 安装 订阅并等待下载完成，完全退出游戏。在 Steam 库目录中打开 steamapps\\\\workshop\\\\content",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859052869",
+      "category": "玩法机制",
+      "bucket": "玩法机制/模组管理器启动器uo",
+      "subscriptions": 5,
+      "lifetime_subscriptions": 6,
+      "views": 14,
+      "favorited": 0,
+      "file_size_mb": 0.15,
+      "updated_ts": 1797700788,
+      "updated": "2026-12-20",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [
+          "冲突"
+        ],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 50.8
+    },
+    {
+      "id": "2985325778",
+      "title": "Leningrad; Fall Grün 1 (ahistorisches Szenario)",
+      "brief": "Nachdem die Rote Armee in ihrer Offensive im Winter 1941/42 auch die Landverbindung nach Leningrad wiederherstellen konnte und in grenzenloser Euphorie schwebt, wurde sie hierzulande nun von der deutschen Frühjahrsoffensive komplett überrascht. Erneut verf",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2985325778",
+      "category": "玩法机制",
+      "bucket": "玩法机制/leningrad;",
+      "subscriptions": 83,
+      "lifetime_subscriptions": 126,
+      "views": 419,
+      "favorited": 0,
+      "file_size_mb": 0.44,
+      "updated_ts": 1685976238,
+      "updated": "2023-06-05",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.2
+    },
+    {
+      "id": "3138548534",
+      "title": "Gazala Variant",
+      "brief": "The allies have reorganised their defensive line and have abandoned the somewhat exposed boxes that were vulnerable to axis encirclement. Knowing how difficult it will be for us to advance without first denying allied use of Tobruk, the allies have formed",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3138548534",
+      "category": "玩法机制",
+      "bucket": "玩法机制/gazalavari",
+      "subscriptions": 82,
+      "lifetime_subscriptions": 111,
+      "views": 412,
+      "favorited": 2,
+      "file_size_mb": 0.4,
+      "updated_ts": 1705164899,
+      "updated": "2024-01-14",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.1
+    },
+    {
+      "id": "1973637734",
+      "title": "Kasserine Pass",
+      "brief": "I was kinda sad we never got to see this in game, so I made it myself. Enjoy!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1973637734",
+      "category": "玩法机制",
+      "bucket": "玩法机制/kasserinep",
+      "subscriptions": 194,
+      "lifetime_subscriptions": 276,
+      "views": 850,
+      "favorited": 9,
+      "file_size_mb": 0.37,
+      "updated_ts": 1579464674,
+      "updated": "2020-01-20",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.9
+    },
+    {
+      "id": "2973294589",
+      "title": "Corinth Counter Attack",
+      "brief": "The British army has once again been cast into the sea and although Cunningham may have preserved his tradition, Greece is about to lose theirs. Despite a seemingly unstoppable German advance Churchill has refused to admit defeat and has ordered the Britis",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2973294589",
+      "category": "玩法机制",
+      "bucket": "玩法机制/corinthcou",
+      "subscriptions": 82,
+      "lifetime_subscriptions": 110,
+      "views": 346,
+      "favorited": 1,
+      "file_size_mb": 0.32,
+      "updated_ts": 1683566871,
+      "updated": "2023-05-09",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.8
+    },
+    {
+      "id": "2811760733",
+      "title": "Traducción al Español",
+      "brief": "Traducción completa al español del juego base y los siguientes dlcs: - Stalingrad - Moscow 41 - Barbarossa - Blitzkrieg Traducción revisada",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2811760733",
+      "category": "玩法机制",
+      "bucket": "玩法机制/traducción",
+      "subscriptions": 152,
+      "lifetime_subscriptions": 185,
+      "views": 419,
+      "favorited": 7,
+      "file_size_mb": 1.0,
+      "updated_ts": 1653321923,
+      "updated": "2022-05-24",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.6
+    },
+    {
+      "id": "3625115663",
+      "title": "Traducción al español",
+      "brief": "Traduccion completa al español",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3625115663",
+      "category": "玩法机制",
+      "bucket": "玩法机制/traducción",
+      "subscriptions": 55,
+      "lifetime_subscriptions": 65,
+      "views": 214,
+      "favorited": 3,
+      "file_size_mb": 0.96,
+      "updated_ts": 1767370509,
+      "updated": "2026-01-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.6
+    },
+    {
+      "id": "2995092732",
+      "title": "Dragoon Pivot",
+      "brief": "It is 1944 and the d-day landings have met with disaster, unseasonably bad storms and a surprisingly tenuous German defence have thrown the whole liberation of France into question. As a consequence the Dragoon landings have taking on greater importance, a",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2995092732",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dragoonpiv",
+      "subscriptions": 80,
+      "lifetime_subscriptions": 105,
+      "views": 273,
+      "favorited": 0,
+      "file_size_mb": 0.38,
+      "updated_ts": 1687806188,
+      "updated": "2023-06-27",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.3
+    },
+    {
+      "id": "3256489088",
+      "title": "Italian Translation Mod",
+      "brief": "⚠️ Traduzione parziale e sempre in costante aggiornamento ⚠️ La traduzione è in corso di sviluppo, se volete vedere cosa è stato tradotto, guardate le note di rilascio in alto a destra. Piano piano, riuscirò a tradurre tutto, grazie per la comprensione ❤️",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3256489088",
+      "category": "音效音乐",
+      "bucket": "音效音乐/italiantra",
+      "subscriptions": 80,
+      "lifetime_subscriptions": 89,
+      "views": 268,
+      "favorited": 1,
+      "file_size_mb": 1.09,
+      "updated_ts": 1722863174,
+      "updated": "2024-08-05",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.2
+    },
+    {
+      "id": "2892537608",
+      "title": "UoC2 World Map",
+      "brief": "A full view of the entire world map to date. Warning; long load times.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2892537608",
+      "category": "玩法机制",
+      "bucket": "玩法机制/uoc2worldm",
+      "subscriptions": 157,
+      "lifetime_subscriptions": 227,
+      "views": 1017,
+      "favorited": 13,
+      "file_size_mb": 0.38,
+      "updated_ts": 1669303019,
+      "updated": "2022-11-24",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 48.5
+    },
+    {
+      "id": "2995600811",
+      "title": "Normandy Rescue",
+      "brief": "Alternate history scenario where the battle of Normandy is locked in stalemate until broken by reinforcing forces from the southern offensive.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2995600811",
+      "category": "玩法机制",
+      "bucket": "玩法机制/normandyre",
+      "subscriptions": 109,
+      "lifetime_subscriptions": 145,
+      "views": 432,
+      "favorited": 2,
+      "file_size_mb": 0.36,
+      "updated_ts": 1687902070,
+      "updated": "2023-06-28",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.5
+    },
+    {
+      "id": "3861441006",
+      "title": "Unit Counters | NATO & Realistic",
+      "brief": "CNT 1.0.1｜需手动安装 想把《统一指挥 2》变成桌面兵棋？安装后，打开选项 → 通用 → 单位显示，即可在三种样式之间切换。首次默认使用原版模型，游戏会记住你的选择。 两套兵牌 1. 北约算子 用兵种符号区分单位。把地图拉远，也能看清前线的兵力分布。 2. 写实兵牌 采用游戏单位面板的插画和带浅压纹的纸板。底色按每步基础兵力所需的装甲点数分为三档。同一阵营内，步兵保留常规底色，机动和装甲部队的底色逐档加深。分档看兵力构成，不看师名。 怎么看兵牌 行动方的“28-5”表示攻击力 28、剩余移动力 5。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861441006",
+      "category": "美术立绘",
+      "bucket": "美术立绘/unitcounte",
+      "subscriptions": 2,
+      "lifetime_subscriptions": 2,
+      "views": 24,
+      "favorited": 1,
+      "file_size_mb": 0.65,
+      "updated_ts": 1797994957,
+      "updated": "2026-12-23",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.1
+    },
+    {
+      "id": "3345504498",
+      "title": "Siege of Novorosiysk part I: the Westward thrust.",
+      "brief": "First part in a series of scenarios covering the Axis capture of Novorossiysk. This is not a historically accurate scenario, but rather an attempt at getting a fun experience.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3345504498",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeofnov",
+      "subscriptions": 88,
+      "lifetime_subscriptions": 125,
+      "views": 358,
+      "favorited": 6,
+      "file_size_mb": 0.32,
+      "updated_ts": 1728491092,
+      "updated": "2024-10-10",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.1
+    },
+    {
+      "id": "2052430769",
+      "title": "German Rhine",
+      "brief": "German Rhine",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2052430769",
+      "category": "玩法机制",
+      "bucket": "玩法机制/germanrhin",
+      "subscriptions": 176,
+      "lifetime_subscriptions": 227,
+      "views": 764,
+      "favorited": 6,
+      "file_size_mb": 0.32,
+      "updated_ts": 1586302455,
+      "updated": "2020-04-08",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 46.5
+    },
+    {
+      "id": "1872321623",
+      "title": "Shader edit example",
+      "brief": "An example mod showing how to override the game's shaders with your own. This mod is not meant to be used, it just shows how to mod the shaders. If you subscribe to it your game will look like it does in the screenshots above, and will be virtually unplaya",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1872321623",
+      "category": "玩法机制",
+      "bucket": "玩法机制/shaderedit",
+      "subscriptions": 31,
+      "lifetime_subscriptions": 81,
+      "views": 1788,
+      "favorited": 4,
+      "file_size_mb": 0.82,
+      "updated_ts": 1573479628,
+      "updated": "2019-11-11",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 46.3
+    },
+    {
+      "id": "2995598899",
+      "title": "Race to the Loire",
+      "brief": "Alternative history scenario where the invasion of France is stalling except for a push up the west coast.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2995598899",
+      "category": "玩法机制",
+      "bucket": "玩法机制/racetothel",
+      "subscriptions": 99,
+      "lifetime_subscriptions": 128,
+      "views": 374,
+      "favorited": 0,
+      "file_size_mb": 0.33,
+      "updated_ts": 1687901749,
+      "updated": "2023-06-28",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 45.2
+    },
+    {
+      "id": "2840898054",
+      "title": "Battle for Istria",
+      "brief": "An ahistorical scenario based on the events of the Operation Unthinkable Scenario.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2840898054",
+      "category": "玩法机制",
+      "bucket": "玩法机制/battlefori",
+      "subscriptions": 96,
+      "lifetime_subscriptions": 135,
+      "views": 358,
+      "favorited": 1,
+      "file_size_mb": 0.32,
+      "updated_ts": 1658878910,
+      "updated": "2022-07-27",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 44.0
+    },
+    {
+      "id": "1974003359",
+      "title": "africa",
+      "brief": "africa",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1974003359",
+      "category": "玩法机制",
+      "bucket": "玩法机制/africa",
+      "subscriptions": 110,
+      "lifetime_subscriptions": 155,
+      "views": 485,
+      "favorited": 4,
+      "file_size_mb": 0.37,
+      "updated_ts": 1583800691,
+      "updated": "2020-03-10",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 42.3
+    },
+    {
+      "id": "2348175799",
+      "title": "Revised Battle for Bavaria (Updated Unit Roster)",
+      "brief": "Updates the Unit Roster for US 3rd Army and 7th Army to reflect a more likely arrangement of units than the in-use historical order of Battle.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2348175799",
+      "category": "音效音乐",
+      "bucket": "音效音乐/revisedbat",
+      "subscriptions": 55,
+      "lifetime_subscriptions": 90,
+      "views": 255,
+      "favorited": 2,
+      "file_size_mb": 0.54,
+      "updated_ts": 1609689901,
+      "updated": "2021-01-04",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 42.1
+    },
+    {
+      "id": "3724726919",
+      "title": "001",
+      "brief": "001",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3724726919",
+      "category": "玩法机制",
+      "bucket": "玩法机制/001",
+      "subscriptions": 11,
+      "lifetime_subscriptions": 14,
+      "views": 147,
+      "favorited": 0,
+      "file_size_mb": 0.34,
+      "updated_ts": 1778597520,
+      "updated": "2026-05-12",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 41.9
+    },
+    {
+      "id": "2727646342",
+      "title": "Moskauer Sommeroffensive (ahistorisches Szenario der Wehrmacht)",
+      "brief": "Im November 1941 stand die Wehrmacht vor den Toren Moskaus, wo sie drei ihrer vier wertvollen Panzergruppen zusammen mit der Heeresgruppe Mitte unter Fedor von Bock zusammen gezogen hatte. Unter hohen Verlusten konnte das Hauptziel des im Sommer gestartete",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2727646342",
+      "category": "玩法机制",
+      "bucket": "玩法机制/moskauerso",
+      "subscriptions": 31,
+      "lifetime_subscriptions": 44,
+      "views": 135,
+      "favorited": 0,
+      "file_size_mb": 0.44,
+      "updated_ts": 1642946007,
+      "updated": "2022-01-23",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 41.9
+    },
+    {
+      "id": "3847939650",
+      "title": "繁體中文翻譯 Traditional Chinese Translation",
+      "brief": "繁體中文翻譯 《Unity of Command II》的繁體中文（中性用語）翻譯模組。 特色 以官方簡體中文文字為基礎，經 OpenCC 簡轉繁，再套用社群用詞表與逐條修正 涵蓋本體與所有 DLC的文字（沒有購買 DLC 也不影響） 內附思源黑體繁體版（Noto Sans CJK TC），以標準繁體字形、無襯線字體顯示中文 使用方式 訂閱本模組 啟動遊戲，進入 選項 → 語言，選擇 繁體中文 重新啟動遊戲 注意：與簡體中文模組衝突 本模組取代遊戲原本的「中文」語言欄位，因此不能與同樣取代該欄位的簡體中文模",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847939650",
+      "category": "玩法机制",
+      "bucket": "玩法机制/繁體中文翻譯trad",
+      "subscriptions": 1,
+      "lifetime_subscriptions": 1,
+      "views": 7,
+      "favorited": 0,
+      "file_size_mb": 65.11,
+      "updated_ts": 1795951307,
+      "updated": "2026-11-29",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 41.7
+    },
+    {
+      "id": "2829446493",
+      "title": "Plan R5",
+      "brief": "Alt history: Allies push the axis out of scandinavia. If it crashes try the beta version of the game.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2829446493",
+      "category": "玩法机制",
+      "bucket": "玩法机制/planr5",
+      "subscriptions": 62,
+      "lifetime_subscriptions": 92,
+      "views": 296,
+      "favorited": 3,
+      "file_size_mb": 0.39,
+      "updated_ts": 1656789457,
+      "updated": "2022-07-03",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 41.5
+    },
+    {
+      "id": "1964638011",
+      "title": "Breakout",
+      "brief": "Breakout",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1964638011",
+      "category": "玩法机制",
+      "bucket": "玩法机制/breakout",
+      "subscriptions": 93,
+      "lifetime_subscriptions": 139,
+      "views": 553,
+      "favorited": 2,
+      "file_size_mb": 0.37,
+      "updated_ts": 1583549268,
+      "updated": "2020-03-07",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 41.5
+    },
+    {
+      "id": "3773594480",
+      "title": "ES",
+      "brief": "WDEFRG",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3773594480",
+      "category": "玩法机制",
+      "bucket": "玩法机制/es",
+      "subscriptions": 7,
+      "lifetime_subscriptions": 12,
+      "views": 97,
+      "favorited": 0,
+      "file_size_mb": 0.36,
+      "updated_ts": 1785281342,
+      "updated": "2026-07-29",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 41.2
+    },
+    {
+      "id": "2089907698",
+      "title": "race  to berlin",
+      "brief": "race to berlin",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2089907698",
+      "category": "玩法机制",
+      "bucket": "玩法机制/racetoberl",
+      "subscriptions": 86,
+      "lifetime_subscriptions": 126,
+      "views": 530,
+      "favorited": 3,
+      "file_size_mb": 0.36,
+      "updated_ts": 1588986250,
+      "updated": "2020-05-09",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 41.2
+    },
+    {
+      "id": "2652831132",
+      "title": "Steiners Angriff",
+      "brief": "Ein ausgedachtes Szenario, in dem der hochgepriesene Angriff Steiners das Kriegsgeschehen wendet :)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2652831132",
+      "category": "玩法机制",
+      "bucket": "玩法机制/steinersan",
+      "subscriptions": 54,
+      "lifetime_subscriptions": 85,
+      "views": 288,
+      "favorited": 0,
+      "file_size_mb": 0.45,
+      "updated_ts": 1640964404,
+      "updated": "2021-12-31",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 40.5
+    },
+    {
+      "id": "3597473421",
+      "title": "Crusader for PVP",
+      "brief": "Only for multiplayer,waiting for test. Glad to see any suggestions : )",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3597473421",
+      "category": "玩法机制",
+      "bucket": "玩法机制/crusaderfo",
+      "subscriptions": 12,
+      "lifetime_subscriptions": 19,
+      "views": 176,
+      "favorited": 2,
+      "file_size_mb": 4.41,
+      "updated_ts": 1765428458,
+      "updated": "2025-12-11",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 40.4
+    },
+    {
+      "id": "1989809491",
+      "title": "cassino",
+      "brief": "cassino",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1989809491",
+      "category": "玩法机制",
+      "bucket": "玩法机制/cassino",
+      "subscriptions": 86,
+      "lifetime_subscriptions": 120,
+      "views": 303,
+      "favorited": 3,
+      "file_size_mb": 0.38,
+      "updated_ts": 1583447566,
+      "updated": "2020-03-06",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 40.0
+    },
+    {
+      "id": "2231037810",
+      "title": "RUHR",
+      "brief": "RUHR",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2231037810",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ruhr",
+      "subscriptions": 78,
+      "lifetime_subscriptions": 120,
+      "views": 467,
+      "favorited": 2,
+      "file_size_mb": 0.37,
+      "updated_ts": 1600318739,
+      "updated": "2020-09-17",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.9
+    },
+    {
+      "id": "2880900038",
+      "title": "Breaking Vichy",
+      "brief": "An Ahistorical Allied invasion of Morroco, designed for balanced multiplayer fun",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2880900038",
+      "category": "玩法机制",
+      "bucket": "玩法机制/breakingvi",
+      "subscriptions": 56,
+      "lifetime_subscriptions": 82,
+      "views": 264,
+      "favorited": 1,
+      "file_size_mb": 0.32,
+      "updated_ts": 1666949715,
+      "updated": "2022-10-28",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.8
+    },
+    {
+      "id": "2348173334",
+      "title": "Revised Ruhr Assault (Unit Rosters)",
+      "brief": "Updates Unit Rosters to reflect a more likely arrangement than the in-use historical Orders of Battle for the US Armies.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2348173334",
+      "category": "音效音乐",
+      "bucket": "音效音乐/revisedruh",
+      "subscriptions": 48,
+      "lifetime_subscriptions": 83,
+      "views": 191,
+      "favorited": 2,
+      "file_size_mb": 0.51,
+      "updated_ts": 1609689795,
+      "updated": "2021-01-04",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.8
+    },
+    {
+      "id": "1956431003",
+      "title": "sOUTHERN ITALY",
+      "brief": "SOUTHERN ITALY",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1956431003",
+      "category": "玩法机制",
+      "bucket": "玩法机制/southernit",
+      "subscriptions": 81,
+      "lifetime_subscriptions": 117,
+      "views": 285,
+      "favorited": 3,
+      "file_size_mb": 0.47,
+      "updated_ts": 1583645515,
+      "updated": "2020-03-08",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.7
+    },
+    {
+      "id": "2036657703",
+      "title": "KASSERINE",
+      "brief": "KASSERINE",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2036657703",
+      "category": "玩法机制",
+      "bucket": "玩法机制/kasserine",
+      "subscriptions": 79,
+      "lifetime_subscriptions": 111,
+      "views": 288,
+      "favorited": 3,
+      "file_size_mb": 0.26,
+      "updated_ts": 1585275855,
+      "updated": "2020-03-27",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.4
+    },
+    {
+      "id": "2010811195",
+      "title": "bocage",
+      "brief": "bocage",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2010811195",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bocage",
+      "subscriptions": 79,
+      "lifetime_subscriptions": 114,
+      "views": 313,
+      "favorited": 4,
+      "file_size_mb": 0.38,
+      "updated_ts": 1583027111,
+      "updated": "2020-03-01",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.4
+    },
+    {
+      "id": "2100609527",
+      "title": "Russians",
+      "brief": "Russians",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2100609527",
+      "category": "玩法机制",
+      "bucket": "玩法机制/russians",
+      "subscriptions": 67,
+      "lifetime_subscriptions": 108,
+      "views": 525,
+      "favorited": 3,
+      "file_size_mb": 0.44,
+      "updated_ts": 1589777678,
+      "updated": "2020-05-18",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.3
+    },
+    {
+      "id": "2973293135",
+      "title": "Miracle on the vistula",
+      "brief": "Random thing i was messing around with",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2973293135",
+      "category": "玩法机制",
+      "bucket": "玩法机制/miracleont",
+      "subscriptions": 63,
+      "lifetime_subscriptions": 85,
+      "views": 265,
+      "favorited": 0,
+      "file_size_mb": 0.36,
+      "updated_ts": 1683566686,
+      "updated": "2023-05-09",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 38.9
+    },
+    {
+      "id": "1966806238",
+      "title": "from the toe",
+      "brief": "from the toe",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1966806238",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fromthetoe",
+      "subscriptions": 67,
+      "lifetime_subscriptions": 103,
+      "views": 267,
+      "favorited": 3,
+      "file_size_mb": 0.28,
+      "updated_ts": 1583473048,
+      "updated": "2020-03-06",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 38.3
+    },
+    {
+      "id": "2348170920",
+      "title": "Revised Saar-Vosges Offensive",
+      "brief": "Updated Unit Roster to bring US 44th, 26th, and 100th Divisions",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2348170920",
+      "category": "音效音乐",
+      "bucket": "音效音乐/revisedsaa",
+      "subscriptions": 52,
+      "lifetime_subscriptions": 87,
+      "views": 193,
+      "favorited": 2,
+      "file_size_mb": 0.5,
+      "updated_ts": 1609689697,
+      "updated": "2021-01-04",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 38.1
+    },
+    {
+      "id": "1960306286",
+      "title": "ruhr",
+      "brief": "ruhr",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1960306286",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ruhr",
+      "subscriptions": 62,
+      "lifetime_subscriptions": 92,
+      "views": 205,
+      "favorited": 2,
+      "file_size_mb": 0.42,
+      "updated_ts": 1584074327,
+      "updated": "2020-03-13",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 37.0
+    },
+    {
+      "id": "1947346726",
+      "title": "goth",
+      "brief": "italy",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1947346726",
+      "category": "玩法机制",
+      "bucket": "玩法机制/goth",
+      "subscriptions": 57,
+      "lifetime_subscriptions": 89,
+      "views": 261,
+      "favorited": 2,
+      "file_size_mb": 0.35,
+      "updated_ts": 1583982970,
+      "updated": "2020-03-12",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 36.9
+    },
+    {
+      "id": "2348168574",
+      "title": "Revised Push to the Ruhr - (US VIII Corps Present)",
+      "brief": "Adds US VIII Corps and US 9th Army",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2348168574",
+      "category": "玩法机制",
+      "bucket": "玩法机制/revisedpus",
+      "subscriptions": 50,
+      "lifetime_subscriptions": 82,
+      "views": 183,
+      "favorited": 2,
+      "file_size_mb": 0.49,
+      "updated_ts": 1609689592,
+      "updated": "2021-01-03",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 36.6
+    },
+    {
+      "id": "2822335975",
+      "title": "Operation_Borscht",
+      "brief": "Just messing around with the scenartio editor untill the dlc drops part 2",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2822335975",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationb",
+      "subscriptions": 37,
+      "lifetime_subscriptions": 60,
+      "views": 207,
+      "favorited": 2,
+      "file_size_mb": 0.3,
+      "updated_ts": 1655499492,
+      "updated": "2022-06-18",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 36.4
+    },
+    {
+      "id": "3858821952",
+      "title": "denmark1940",
+      "brief": "平波惊雷_威悉演习南_v1.0",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858821952",
+      "category": "玩法机制",
+      "bucket": "玩法机制/denmark194",
+      "subscriptions": 2,
+      "lifetime_subscriptions": 3,
+      "views": 13,
+      "favorited": 0,
+      "file_size_mb": 1.77,
+      "updated_ts": 1797680544,
+      "updated": "2026-12-19",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 36.3
+    },
+    {
+      "id": "2822334067",
+      "title": "Operation_Botch",
+      "brief": "Just playing around with the scenario editor for a bit to pass the time untill the next dlc",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2822334067",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationb",
+      "subscriptions": 30,
+      "lifetime_subscriptions": 51,
+      "views": 180,
+      "favorited": 2,
+      "file_size_mb": 0.33,
+      "updated_ts": 1655499194,
+      "updated": "2022-06-18",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.5
+    },
+    {
+      "id": "2822339141",
+      "title": "Operation_Bosh",
+      "brief": "Messing around with the scenario editor part 3",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2822339141",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationb",
+      "subscriptions": 38,
+      "lifetime_subscriptions": 58,
+      "views": 193,
+      "favorited": 2,
+      "file_size_mb": 0.33,
+      "updated_ts": 1655500021,
+      "updated": "2022-06-18",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.4
+    },
+    {
+      "id": "3482981165",
+      "title": "23",
+      "brief": "2",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3482981165",
+      "category": "玩法机制",
+      "bucket": "玩法机制/23",
+      "subscriptions": 20,
+      "lifetime_subscriptions": 26,
+      "views": 319,
+      "favorited": 0,
+      "file_size_mb": 0.28,
+      "updated_ts": 1747486293,
+      "updated": "2025-05-17",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.1
+    },
+    {
+      "id": "2094033431",
+      "title": "bavaria p",
+      "brief": "p",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2094033431",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bavariap",
+      "subscriptions": 45,
+      "lifetime_subscriptions": 74,
+      "views": 241,
+      "favorited": 2,
+      "file_size_mb": 0.47,
+      "updated_ts": 1589292521,
+      "updated": "2020-05-12",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.1
+    },
+    {
+      "id": "3292412297",
+      "title": "boring",
+      "brief": "haha",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3292412297",
+      "category": "玩法机制",
+      "bucket": "玩法机制/boring",
+      "subscriptions": 18,
+      "lifetime_subscriptions": 24,
+      "views": 235,
+      "favorited": 0,
+      "file_size_mb": 0.38,
+      "updated_ts": 1721389120,
+      "updated": "2024-07-19",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 29.3
+    },
+    {
+      "id": "3264209095",
+      "title": "1",
+      "brief": "1",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3264209095",
+      "category": "玩法机制",
+      "bucket": "玩法机制/1",
+      "subscriptions": 15,
+      "lifetime_subscriptions": 23,
+      "views": 145,
+      "favorited": 0,
+      "file_size_mb": 0.36,
+      "updated_ts": 1717920070,
+      "updated": "2024-06-09",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 27.2
+    }
+  ]
+}

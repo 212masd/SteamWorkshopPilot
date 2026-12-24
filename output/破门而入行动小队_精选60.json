@@ -1,0 +1,1778 @@
+{
+  "game": {
+    "name": "破门而入行动小队",
+    "appid": 686200
+  },
+  "generated_at": "2026-12-24 12:52:56",
+  "workshop_total": 292,
+  "scanned": 292,
+  "target": 60,
+  "count": 60,
+  "category_stat": {
+    "音效音乐": 5,
+    "玩法机制": 44,
+    "美术立绘": 4,
+    "修复优化": 7
+  },
+  "how_it_works": [
+    "先按热度抓工坊列表，再批量拉详情（订阅数/标签/体积/更新时间/完整描述）。",
+    "按「改动目标」分桶：同一目标（如同一剧情线、同一个修改器）只保留分数最高的一个。",
+    "按类别配额分配名额，配额未满时从落选池补足。",
+    "冲突结论只基于公开信息（描述声明 + 改动目标重叠），实机仍需逐组验证。"
+  ],
+  "mods": [
+    {
+      "id": "1585016158",
+      "title": "Achievement/EXP Farm Level",
+      "brief": "For help with a variety of achievements, as well as EXP grinding. Idealy for \\\"100%-ing\\\" the game. I found myself still grinding to rescue hostages and get kills even after I had completed all the missions. So, I created this mission to kind of speed things",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1585016158",
+      "category": "音效音乐",
+      "bucket": "音效音乐/achievemen",
+      "subscriptions": 39574,
+      "lifetime_subscriptions": 50329,
+      "views": 63012,
+      "favorited": 761,
+      "file_size_mb": 0.07,
+      "updated_ts": 1546453818,
+      "updated": "2019-01-03",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Help",
+        "Achievement",
+        "Secret"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 100.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 1
+    },
+    {
+      "id": "1970000194",
+      "title": "Weapons Pack [2022 UPDATE]",
+      "brief": "Major Update: Now works with the latest game version! Contains 13 custom items: 8 new guns, 2 new shields, a melee replacement for Agent, a new gear item for Recon, and a minor retexture for ODG. Includes the 3 new guns from Hoba's Heavy Armaments. Also in",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1970000194",
+      "category": "玩法机制",
+      "bucket": "玩法机制/weaponspac",
+      "subscriptions": 25277,
+      "lifetime_subscriptions": 36841,
+      "views": 41642,
+      "favorited": 918,
+      "file_size_mb": 3.97,
+      "updated_ts": 1665069839,
+      "updated": "2022-10-06",
+      "tags": [
+        "Weapons",
+        "Gear"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 2
+    },
+    {
+      "id": "2300690464",
+      "title": "Rainbow Six Siege Pack",
+      "brief": "RECOMENDED MOD: Operation: R6s RECOMENDED Other MAP ------------------------------------------------------------------------------------------------------ Based on the first 12 maps from Rainbow Six Siege. Hitman maps - you must subscribe separately. Speci",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2300690464",
+      "category": "玩法机制",
+      "bucket": "玩法机制/rainbowsix",
+      "subscriptions": 20526,
+      "lifetime_subscriptions": 26743,
+      "views": 42805,
+      "favorited": 550,
+      "file_size_mb": 1.95,
+      "updated_ts": 1737909956,
+      "updated": "2025-01-27",
+      "tags": [
+        "Addon",
+        " Missions",
+        " Levels",
+        " DLC",
+        " Campaign"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突",
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.0,
+      "conflict_note": "作者声明存在不兼容：冲突、conflict",
+      "compatibility": "有声明冲突",
+      "rank": 3
+    },
+    {
+      "id": "1966413133",
+      "title": "Siege - Bank",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1966413133",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegebank",
+      "subscriptions": 15594,
+      "lifetime_subscriptions": 20421,
+      "views": 20457,
+      "favorited": 277,
+      "file_size_mb": 0.87,
+      "updated_ts": 1737908702,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 4
+    },
+    {
+      "id": "2064023518",
+      "title": "EXP Farm",
+      "brief": "EXP Farm with working Ladder. Yes, you can stand on the box! To make your character appear, free Civvies/kill enemies. The Editor for Action Squad is really meh and confusing at first, but I do plan on eventually working on making some awesome maps later!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2064023518",
+      "category": "玩法机制",
+      "bucket": "玩法机制/expfarm",
+      "subscriptions": 14589,
+      "lifetime_subscriptions": 18800,
+      "views": 17985,
+      "favorited": 315,
+      "file_size_mb": 0.09,
+      "updated_ts": 1587117142,
+      "updated": "2020-04-17",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 5
+    },
+    {
+      "id": "2732820602",
+      "title": "Squillen's Custom Weapon Collection",
+      "brief": "I decided to make our door kickers more tactical. I hope ya'll enjoy! --- Replaces the sound and art of the following: Recon's marksman rifle -\\u003e CZ P10C Shield's SMG Assault -\\u003e Vector 45ACP Assaulter's MCX -\\u003e Honeybadger Recon's CBJ -\\u003e M4A1",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2732820602",
+      "category": "美术立绘",
+      "bucket": "美术立绘/squillen's",
+      "subscriptions": 11562,
+      "lifetime_subscriptions": 16145,
+      "views": 19069,
+      "favorited": 400,
+      "file_size_mb": 1.55,
+      "updated_ts": 1643256265,
+      "updated": "2022-01-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 6
+    },
+    {
+      "id": "1626662411",
+      "title": "World War II Armory",
+      "brief": "WORK IN PROGRESS, DOES NOT WORK Attempting to use this mod will cause your game to crash if you try to start any levels while it's enabled. It probably will stay broken/incomplete for a while, because this mod isn't really a priority for me right now. http",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1626662411",
+      "category": "玩法机制",
+      "bucket": "玩法机制/worldwarii",
+      "subscriptions": 12199,
+      "lifetime_subscriptions": 19081,
+      "views": 24962,
+      "favorited": 315,
+      "file_size_mb": 0.41,
+      "updated_ts": 1547669172,
+      "updated": "2019-01-17",
+      "tags": [
+        "Game Changer",
+        " Mod",
+        " Buzz",
+        " Saw",
+        " LMG",
+        " Machine gun",
+        " gun",
+        " weapon",
+        " mg42",
+        " mg",
+        " 42"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 7
+    },
+    {
+      "id": "1961657354",
+      "title": "Siege - Plane",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961657354",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeplane",
+      "subscriptions": 10859,
+      "lifetime_subscriptions": 14422,
+      "views": 8527,
+      "favorited": 191,
+      "file_size_mb": 1.11,
+      "updated_ts": 1737908604,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 8
+    },
+    {
+      "id": "2121317218",
+      "title": "Hitman - A House of Cards",
+      "brief": "Based on the maps: «A House of Cards» \\u0026 «Traditions of the Trade» from the HITMAN series. • Please read the screenshots carefully! За основу взяты карты: «Карточный домик» и «Торговые традиции» из серии HITMAN. • Пожалуйста, внимательно изучите скриншоты!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2121317218",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hitmanahou",
+      "subscriptions": 6157,
+      "lifetime_subscriptions": 8600,
+      "views": 6810,
+      "favorited": 131,
+      "file_size_mb": 0.58,
+      "updated_ts": 1747392483,
+      "updated": "2025-05-16",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 9
+    },
+    {
+      "id": "3482348429",
+      "title": "Hitman - You Better Watch Out",
+      "brief": "Based on the map: «You Better Watch Out...», «Isle of Sgàil», «Haven Island» \\u0026 «Ambrose Island» from the HITMAN series. За основу взяты карты: «Смотри в оба...», «Остров Тени», «Остров Гавань» и «Остров Эмброуз» из серии HITMAN. Recommended mods / Рекомен",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3482348429",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hitmanyoub",
+      "subscriptions": 1111,
+      "lifetime_subscriptions": 1362,
+      "views": 2059,
+      "favorited": 38,
+      "file_size_mb": 0.42,
+      "updated_ts": 1781346059,
+      "updated": "2026-06-13",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 10
+    },
+    {
+      "id": "1804414396",
+      "title": "[UPDATED] M4A1 Shorty Suppressed for Recon",
+      "brief": "Check out the new custom weapon collection including this one and four more like it! https://steamcommunity.com/sharedfiles/filedetails/?id=2732820602 --- Switches out the CBJ-65 for a more tactical and classy Suppressed M4A1 Shorty. Exact same stats, new",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1804414396",
+      "category": "玩法机制",
+      "bucket": "玩法机制/updatedm4a",
+      "subscriptions": 9488,
+      "lifetime_subscriptions": 14064,
+      "views": 10605,
+      "favorited": 208,
+      "file_size_mb": 0.44,
+      "updated_ts": 1643251205,
+      "updated": "2022-01-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 11
+    },
+    {
+      "id": "1564922764",
+      "title": "Red Storm: 01 Hitting the Hideout",
+      "brief": "The first mission for my upcoming campaign: Red Storm. Please let me know if you find any bugs or exploits. ===PREMISE=== Forces from the Red Dragon Coalition have invaded Nowhere City! With our military forces crippled, and the Reds in town, it’s down to",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1564922764",
+      "category": "修复优化",
+      "bucket": "修复优化/redstorm01",
+      "subscriptions": 8793,
+      "lifetime_subscriptions": 12073,
+      "views": 13646,
+      "favorited": 138,
+      "file_size_mb": 0.09,
+      "updated_ts": 1542224466,
+      "updated": "2018-11-15",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 12
+    },
+    {
+      "id": "1961972265",
+      "title": "Siege - House",
+      "brief": "Based on the map «House» from the Rainbow Six Siege. New version: «House Rework» За основу взята карта «Дом» из Rainbow 6 Siege. Новая версия: «House Rework» Recommended mods / Рекомендуемые моды: «Rainbow Six Siege Pack» Next map: «Oregon»",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961972265",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegehouse",
+      "subscriptions": 9753,
+      "lifetime_subscriptions": 12945,
+      "views": 6928,
+      "favorited": 147,
+      "file_size_mb": 0.98,
+      "updated_ts": 1737907676,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 13
+    },
+    {
+      "id": "2457339988",
+      "title": "Siege - Kafe Dostoyevsky",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2457339988",
+      "category": "音效音乐",
+      "bucket": "音效音乐/siegekafed",
+      "subscriptions": 5113,
+      "lifetime_subscriptions": 7042,
+      "views": 3542,
+      "favorited": 100,
+      "file_size_mb": 1.17,
+      "updated_ts": 1737908978,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 14
+    },
+    {
+      "id": "1570949480",
+      "title": "Red Storm: 02 The Invasion",
+      "brief": "The second mission for my upcoming campaign: Red Storm. Please let me know if you find any bugs or exploits. ===PREMISE=== Forces from the Red Dragon Coalition have invaded Nowhere City! With our military forces crippled, and the Reds in town, it’s down to",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1570949480",
+      "category": "修复优化",
+      "bucket": "修复优化/redstorm02",
+      "subscriptions": 4979,
+      "lifetime_subscriptions": 6923,
+      "views": 2901,
+      "favorited": 70,
+      "file_size_mb": 0.1,
+      "updated_ts": 1542923571,
+      "updated": "2018-11-23",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 15
+    },
+    {
+      "id": "1901529782",
+      "title": "Red Storm 06: Barracks Bedlam",
+      "brief": "The sixth mission for my upcoming campaign: Red Storm. Please let me know if you find any bugs or exploits. ===PREMISE=== Forces from the Red Dragon Coalition have invaded Nowhere City! With our military forces crippled, and the Reds in town, it’s down to",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1901529782",
+      "category": "修复优化",
+      "bucket": "修复优化/redstorm06",
+      "subscriptions": 4477,
+      "lifetime_subscriptions": 6245,
+      "views": 4235,
+      "favorited": 79,
+      "file_size_mb": 0.12,
+      "updated_ts": 1572333474,
+      "updated": "2019-10-29",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 16
+    },
+    {
+      "id": "1571712452",
+      "title": "Red Storm 03: The Landing",
+      "brief": "The third mission for my upcoming campaign: Red Storm. Please let me know if you find any bugs or exploits. ===PREMISE=== Forces from the Red Dragon Coalition have invaded Nowhere City! With our military forces crippled, and the Reds in town, it’s down to",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1571712452",
+      "category": "修复优化",
+      "bucket": "修复优化/redstorm03",
+      "subscriptions": 4910,
+      "lifetime_subscriptions": 6881,
+      "views": 2776,
+      "favorited": 71,
+      "file_size_mb": 0.1,
+      "updated_ts": 1542957759,
+      "updated": "2018-11-23",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 17
+    },
+    {
+      "id": "1897462311",
+      "title": "Red Storm 05: Precinct Throwdown",
+      "brief": "The fifth mission for my upcoming campaign: Red Storm. Please let me know if you find any bugs or exploits. ===PREMISE=== Forces from the Red Dragon Coalition have invaded Nowhere City! With our military forces crippled, and the Reds in town, it’s down to",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1897462311",
+      "category": "修复优化",
+      "bucket": "修复优化/redstorm05",
+      "subscriptions": 3978,
+      "lifetime_subscriptions": 5597,
+      "views": 3143,
+      "favorited": 74,
+      "file_size_mb": 0.12,
+      "updated_ts": 1571926109,
+      "updated": "2019-10-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 18
+    },
+    {
+      "id": "1978717509",
+      "title": "Music - Katana Zero",
+      "brief": "Restart the game after enabling. Replaces the in-game music with tracks from the sublime Katana Zero OST. I made this to have more tense music playing during Haru Moritaka's Siege levels. Menus Bill Kiley - Kill Your TV Bill Kiley - Sneaky Driver Added in",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1978717509",
+      "category": "音效音乐",
+      "bucket": "音效音乐/musickatan",
+      "subscriptions": 3265,
+      "lifetime_subscriptions": 4783,
+      "views": 5372,
+      "favorited": 144,
+      "file_size_mb": 30.0,
+      "updated_ts": 1580066994,
+      "updated": "2020-01-27",
+      "tags": [
+        "Levels",
+        "Music",
+        "Sound"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.0,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 19
+    },
+    {
+      "id": "1897373243",
+      "title": "Red Storm 04: Railway Reds",
+      "brief": "The fourth mission for my upcoming campaign: Red Storm. Please let me know if you find any bugs or exploits. ===PREMISE=== Forces from the Red Dragon Coalition have invaded Nowhere City! With our military forces crippled, and the Reds in town, it’s down to",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1897373243",
+      "category": "修复优化",
+      "bucket": "修复优化/redstorm04",
+      "subscriptions": 3787,
+      "lifetime_subscriptions": 5375,
+      "views": 2291,
+      "favorited": 63,
+      "file_size_mb": 0.12,
+      "updated_ts": 1571916150,
+      "updated": "2019-10-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 20
+    },
+    {
+      "id": "2379931334",
+      "title": "Payday Crime War",
+      "brief": "MAJOR UPDATE COMING SOON This is a global mod that changes skins for the player and for enemies. 1 player is a representative of the Zeal team 2 the player is a representative of the Swat team The enemies are clowns from the game PAYDAY 2 (hostages-Ethan a",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2379931334",
+      "category": "音效音乐",
+      "bucket": "音效音乐/paydaycrim",
+      "subscriptions": 2044,
+      "lifetime_subscriptions": 3039,
+      "views": 5973,
+      "favorited": 168,
+      "file_size_mb": 3.34,
+      "updated_ts": 1636111130,
+      "updated": "2021-11-05",
+      "tags": [
+        "Enemies",
+        " skins"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.1,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 21
+    },
+    {
+      "id": "3404520065",
+      "title": "Noir Mod",
+      "brief": "RECOMENDED MOD: Dark Clubbing Electro Mix I made this mod a long time ago, but it was of poor quality. Finally I got around to making a remake. The visuals aren't perfect, but I tried to keep important details visible. 我很久以前就制作了这个模组，但质量很差。最后我终于有时间重制它了。视觉效果",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3404520065",
+      "category": "美术立绘",
+      "bucket": "美术立绘/noirmod",
+      "subscriptions": 655,
+      "lifetime_subscriptions": 944,
+      "views": 2695,
+      "favorited": 36,
+      "file_size_mb": 5.44,
+      "updated_ts": 1736520698,
+      "updated": "2025-01-10",
+      "tags": [
+        "Textures"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 22
+    },
+    {
+      "id": "1936972739",
+      "title": "L4D Louis - Recon Replacer",
+      "brief": "This mod replaces the Recon character with Louis from Left 4 Dead. As well as reworking the sprite sheet I also replaced the sound files and updated the sprites for the Recons special weapons replacing the sniper rifle with the hunting rifle from L4D and t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1936972739",
+      "category": "美术立绘",
+      "bucket": "美术立绘/l4dlouisre",
+      "subscriptions": 458,
+      "lifetime_subscriptions": 812,
+      "views": 1153,
+      "favorited": 43,
+      "file_size_mb": 1.69,
+      "updated_ts": 1576368882,
+      "updated": "2019-12-15",
+      "tags": [
+        " Sprites",
+        " Game Changer",
+        " Sound",
+        "Left 4 Dead",
+        "Ttextures",
+        " Louis"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.3,
+      "conflict_note": "作者声明存在不兼容：conflict",
+      "compatibility": "有声明冲突",
+      "rank": 23
+    },
+    {
+      "id": "2885671041",
+      "title": "Granny Squisher",
+      "brief": "You know what you have to do, and you know you have the strength to do it",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2885671041",
+      "category": "美术立绘",
+      "bucket": "美术立绘/grannysqui",
+      "subscriptions": 12,
+      "lifetime_subscriptions": 28,
+      "views": 66,
+      "favorited": 0,
+      "file_size_mb": 0.0,
+      "updated_ts": 1667828281,
+      "updated": "2022-11-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 27.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 24
+    },
+    {
+      "id": "1961665570",
+      "title": "Siege - Yacht",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961665570",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeyacht",
+      "subscriptions": 8686,
+      "lifetime_subscriptions": 11612,
+      "views": 4758,
+      "favorited": 155,
+      "file_size_mb": 1.14,
+      "updated_ts": 1737908918,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.6,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 25
+    },
+    {
+      "id": "2610097848",
+      "title": "Payday Crime War (but it's SWAT time)",
+      "brief": "This is my last mod (PAYDAY CRIME WAR) , but I changed the skins for the 1st and 2nd places. There are only skins for the 1st player and clowns (enemies). In the future, I will fix some bugs and add several separate parts of the mod to make it comfortable",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2610097848",
+      "category": "修复优化",
+      "bucket": "修复优化/paydaycrim",
+      "subscriptions": 637,
+      "lifetime_subscriptions": 1057,
+      "views": 2724,
+      "favorited": 33,
+      "file_size_mb": 3.04,
+      "updated_ts": 1632488608,
+      "updated": "2021-09-24",
+      "tags": [
+        "Enemies",
+        " Payday",
+        " Police",
+        " Voice lines"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.9,
+      "reason": "修复优化 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 26
+    },
+    {
+      "id": "2095474439",
+      "title": "Street Ways",
+      "brief": "Story Officer, There's a gang that makes drugs and sell. Police Department took a report about that gang hides in Istiklâl Street, the gang heard about that report. They captured the all Istiklâl neighborhood, taking the city people as hostages. People are",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2095474439",
+      "category": "音效音乐",
+      "bucket": "音效音乐/streetways",
+      "subscriptions": 526,
+      "lifetime_subscriptions": 792,
+      "views": 781,
+      "favorited": 15,
+      "file_size_mb": 0.35,
+      "updated_ts": 1589403044,
+      "updated": "2020-05-14",
+      "tags": [
+        "Levels",
+        " Enemies",
+        " Map",
+        " City",
+        " Night"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.5,
+      "reason": "音效音乐 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 27
+    },
+    {
+      "id": "1805450233",
+      "title": "[UPDATED] Vector 45ACP Ultimate for Shield",
+      "brief": "Check out the new custom weapon collection including this one and four more like it! https://steamcommunity.com/sharedfiles/filedetails/?id=2732820602 --- Switches out the SMG Assault for a more tactical and classy Kriss Vector. Exact same stats, new custo",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1805450233",
+      "category": "玩法机制",
+      "bucket": "玩法机制/updatedvec",
+      "subscriptions": 8314,
+      "lifetime_subscriptions": 12476,
+      "views": 9216,
+      "favorited": 201,
+      "file_size_mb": 0.97,
+      "updated_ts": 1643253621,
+      "updated": "2022-01-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 28
+    },
+    {
+      "id": "2063175785",
+      "title": "Siege - Chalet",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2063175785",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegechale",
+      "subscriptions": 7934,
+      "lifetime_subscriptions": 10514,
+      "views": 5028,
+      "favorited": 142,
+      "file_size_mb": 1.13,
+      "updated_ts": 1737908864,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 29
+    },
+    {
+      "id": "1961661066",
+      "title": "Siege - Consulate",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961661066",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeconsu",
+      "subscriptions": 8074,
+      "lifetime_subscriptions": 10820,
+      "views": 3189,
+      "favorited": 143,
+      "file_size_mb": 1.32,
+      "updated_ts": 1737908658,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 30
+    },
+    {
+      "id": "2215689721",
+      "title": "The New West",
+      "brief": "(NEW Version 2.6) = A FULL 12 MAPS STORY CAMPAIGN (DLC) FOR DOOR KICKERS: ACTION SQUAD! _________________The New West ________________ It's the year 2025, the world is in chaos, terrorist and criminals are expanding their power and grip on humanity! It's l",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2215689721",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thenewwest",
+      "subscriptions": 6839,
+      "lifetime_subscriptions": 9400,
+      "views": 12178,
+      "favorited": 185,
+      "file_size_mb": 1.55,
+      "updated_ts": 1675689115,
+      "updated": "2023-02-06",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 31
+    },
+    {
+      "id": "1961645284",
+      "title": "Siege - Oregon",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961645284",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeorego",
+      "subscriptions": 7739,
+      "lifetime_subscriptions": 10353,
+      "views": 2830,
+      "favorited": 119,
+      "file_size_mb": 0.62,
+      "updated_ts": 1737908442,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 32
+    },
+    {
+      "id": "3176012218",
+      "title": "2024 Weapons Pack Tweaks",
+      "brief": "Tweaks I made to darkly77's Weapons Pack 2022 **I do not know how to program or sprite so if I can do this anyone can.** https://steamcommunity.com/sharedfiles/filedetails/?id=1970000194\\u0026searchtext= Revolver sprite by DreamRunner https://pixeljoint.com/pi",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3176012218",
+      "category": "玩法机制",
+      "bucket": "玩法机制/2024weapon",
+      "subscriptions": 6339,
+      "lifetime_subscriptions": 7777,
+      "views": 9660,
+      "favorited": 191,
+      "file_size_mb": 3.8,
+      "updated_ts": 1710228035,
+      "updated": "2024-03-12",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 33
+    },
+    {
+      "id": "2884842928",
+      "title": "Siege - Coastline",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2884842928",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegecoast",
+      "subscriptions": 2808,
+      "lifetime_subscriptions": 3653,
+      "views": 2576,
+      "favorited": 43,
+      "file_size_mb": 1.19,
+      "updated_ts": 1755019615,
+      "updated": "2025-08-13",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.5,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 34
+    },
+    {
+      "id": "1961767180",
+      "title": "Siege - Clubhouse",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961767180",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeclubh",
+      "subscriptions": 7121,
+      "lifetime_subscriptions": 9558,
+      "views": 2721,
+      "favorited": 115,
+      "file_size_mb": 1.05,
+      "updated_ts": 1737908549,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 35
+    },
+    {
+      "id": "1660156309",
+      "title": "Payday 2 Cloaker [Defunct]",
+      "brief": "As of now I am discontinuing development for the mod There is currently on a new mod available and, though incomplete, looks more promising. Here is a link to the new mod: https://steamcommunity.com/workshop/filedetails/?id=1941075764 Replaces Agent Fergie",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1660156309",
+      "category": "玩法机制",
+      "bucket": "玩法机制/payday2clo",
+      "subscriptions": 5100,
+      "lifetime_subscriptions": 7741,
+      "views": 12116,
+      "favorited": 161,
+      "file_size_mb": 2.31,
+      "updated_ts": 1572037183,
+      "updated": "2019-10-26",
+      "tags": [
+        "Payday 2",
+        " Cloaker",
+        " Sprites",
+        " Audio",
+        " Game Changer",
+        " Sound",
+        " Textures"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 36
+    },
+    {
+      "id": "1961651801",
+      "title": "Siege - Hereford TGL",
+      "brief": "Based on the map «Hereford base - The Grand Larceny» from the Rainbow Six Siege. New version: «Hereford Base Rework» За основу взята карта «База Херефорд - Превосходное ограбление» из Rainbow 6 Siege. Новая версия: «Hereford Base Rework» Recommended mods /",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961651801",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeheref",
+      "subscriptions": 6628,
+      "lifetime_subscriptions": 9037,
+      "views": 2130,
+      "favorited": 110,
+      "file_size_mb": 0.78,
+      "updated_ts": 1737907804,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 37
+    },
+    {
+      "id": "1803270754",
+      "title": "[UPDATED] Suppressed Pistol Recon",
+      "brief": "Check out the new custom weapon collection including this one and four more like it! https://steamcommunity.com/sharedfiles/filedetails/?id=2732820602 --- Switches out the marksman rifle for a more tactical and classy suppressed CZ P10C. Exact same stats,",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1803270754",
+      "category": "玩法机制",
+      "bucket": "玩法机制/updatedsup",
+      "subscriptions": 6254,
+      "lifetime_subscriptions": 9721,
+      "views": 4905,
+      "favorited": 131,
+      "file_size_mb": 1.48,
+      "updated_ts": 1643252167,
+      "updated": "2022-01-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 38
+    },
+    {
+      "id": "2215601824",
+      "title": "Hitman - The Graveyard Shift",
+      "brief": "Based on the maps: «Basement Killing», «The Graveyard Shift» \\u0026 «The Jacuzzi Job» from the HITMAN series + my personal ideas. За основу взяты карты: «Убийство в Подвале», «Ночная Смена» \\u0026 «Работа в Джакузи» из серии HITMAN + мои личные наработки. Reco",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2215601824",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hitmantheg",
+      "subscriptions": 4687,
+      "lifetime_subscriptions": 6627,
+      "views": 3730,
+      "favorited": 99,
+      "file_size_mb": 0.23,
+      "updated_ts": 1737908169,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 39
+    },
+    {
+      "id": "1973847853",
+      "title": "REBALANCE",
+      "brief": "BROKEN SINCE LAST UPDATE Use Weapons Pack for now, that mod has been updated to be compatible with the latest game version, and it includes everything in REBALANCE. https://steamcommunity.com/sharedfiles/filedetails/?id=1970000194 A massive mod that re-bal",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1973847853",
+      "category": "玩法机制",
+      "bucket": "玩法机制/rebalance",
+      "subscriptions": 3935,
+      "lifetime_subscriptions": 8065,
+      "views": 13860,
+      "favorited": 277,
+      "file_size_mb": 1.34,
+      "updated_ts": 1621185131,
+      "updated": "2021-05-17",
+      "tags": [
+        "Weapons",
+        "Gear"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "overwrite"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "作者声明存在不兼容：overwrite",
+      "compatibility": "有声明冲突",
+      "rank": 40
+    },
+    {
+      "id": "1896397285",
+      "title": "[UPDATED] SG553 for Assaulter",
+      "brief": "Switches out the MCX-300 for a more tactical and classy SG553. Exact same stats, new custom sound and art. Restart required after enabling mod for new sounds to take effect. --- Join the Door Kickers: Action Squad community discord server! https://discord.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1896397285",
+      "category": "玩法机制",
+      "bucket": "玩法机制/updatedsg5",
+      "subscriptions": 5482,
+      "lifetime_subscriptions": 8597,
+      "views": 3872,
+      "favorited": 124,
+      "file_size_mb": 0.45,
+      "updated_ts": 1643254067,
+      "updated": "2022-01-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 41
+    },
+    {
+      "id": "2880301872",
+      "title": "Siege - Skycraper",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2880301872",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeskycr",
+      "subscriptions": 4128,
+      "lifetime_subscriptions": 5279,
+      "views": 5234,
+      "favorited": 92,
+      "file_size_mb": 0.86,
+      "updated_ts": 1737909141,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.8,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 42
+    },
+    {
+      "id": "2060575396",
+      "title": "Siege - Kanal",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2060575396",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegekanal",
+      "subscriptions": 5085,
+      "lifetime_subscriptions": 6902,
+      "views": 2185,
+      "favorited": 82,
+      "file_size_mb": 0.69,
+      "updated_ts": 1737908762,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 43
+    },
+    {
+      "id": "2461578819",
+      "title": "Hotline Miami 1+2 Sound",
+      "brief": "RESTART YOUR GAME AFTER ENABLING THIS MOD 启用此MOD后重新启动游戏 このMODを有効にした後、ゲームを再開してください ПЕРЕЗАГРУЗИТЕ ИГРУ ДЛЯ АКТИВАЦИИ ДАННОГО МОДА ------------------------------------------------------------------------------------------------------ You can only activate one",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2461578819",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hotlinemia",
+      "subscriptions": 3023,
+      "lifetime_subscriptions": 4685,
+      "views": 5570,
+      "favorited": 135,
+      "file_size_mb": 137.74,
+      "updated_ts": 1741624271,
+      "updated": "2025-03-11",
+      "tags": [
+        "Music",
+        " Sounds"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 44
+    },
+    {
+      "id": "1805506279",
+      "title": "[UPDATED] Honeybadger for Assaulter",
+      "brief": "Check out the new custom weapon collection including this one and four more like it! https://steamcommunity.com/sharedfiles/filedetails/?id=2732820602 --- Switches out the MCX-300 for a more tactical and classy Honeybadger. Exact same stats, new custom sou",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1805506279",
+      "category": "玩法机制",
+      "bucket": "玩法机制/updatedhon",
+      "subscriptions": 4978,
+      "lifetime_subscriptions": 7855,
+      "views": 3524,
+      "favorited": 110,
+      "file_size_mb": 0.43,
+      "updated_ts": 1643250349,
+      "updated": "2022-01-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 45
+    },
+    {
+      "id": "1806092699",
+      "title": "[UPDATED] Beretta M9 for Agent Fergie",
+      "brief": "Check out the new custom weapon collection including this one and four more like it! https://steamcommunity.com/sharedfiles/filedetails/?id=2732820602 --- Switches out the M1076 for a more tactical and classy Beretta M9. Exact same stats, new custom sound",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1806092699",
+      "category": "玩法机制",
+      "bucket": "玩法机制/updatedber",
+      "subscriptions": 4981,
+      "lifetime_subscriptions": 7921,
+      "views": 3118,
+      "favorited": 107,
+      "file_size_mb": 0.5,
+      "updated_ts": 1643249688,
+      "updated": "2022-01-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 46
+    },
+    {
+      "id": "1649562768",
+      "title": "Efficient",
+      "brief": "A simple first attempt at level editing. The following achievements should be very easy to get on this map. Heating up the Night Warming Up The Thin Blue Line Good Breach Cleanse by Fire Cavalry is Here Bad Eyesight Pest Control Warrant Server Ninja Effici",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1649562768",
+      "category": "玩法机制",
+      "bucket": "玩法机制/efficient",
+      "subscriptions": 4142,
+      "lifetime_subscriptions": 5756,
+      "views": 5578,
+      "favorited": 88,
+      "file_size_mb": 0.58,
+      "updated_ts": 1550204683,
+      "updated": "2019-02-15",
+      "tags": [
+        "Achievements",
+        "Levels",
+        "Enemies",
+        "Easy",
+        "XP",
+        "Donuts"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 47
+    },
+    {
+      "id": "2497509370",
+      "title": "The Raid",
+      "brief": "The Raid 1 RUTHLESS CRIME LORD, 15 FLOORS OF CHAOS Based on 2011 action movie of the same name. Traverse the high rise building in the slums of Jakarta to locate and bring to justice the crime lord Tama Riyadi. • 1 Ruthless Crime Lord • 8 Collectables • 15",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2497509370",
+      "category": "玩法机制",
+      "bucket": "玩法机制/theraid",
+      "subscriptions": 3850,
+      "lifetime_subscriptions": 5229,
+      "views": 6237,
+      "favorited": 130,
+      "file_size_mb": 0.46,
+      "updated_ts": 1621949360,
+      "updated": "2021-05-25",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Custom",
+        "Raid",
+        "Movie"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 48
+    },
+    {
+      "id": "2871400017",
+      "title": "Hitman - Shogun Showdown",
+      "brief": "Based on the maps: «Hidden Valley», «At the Gates» \\u0026 «Shogun Showdown» from the HITMAN series. • Please read the screenshots carefully! • The lasers will not kill you, but will call for reinforcements. You can't turn off the lasers. ----------------------",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2871400017",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hitmanshog",
+      "subscriptions": 2387,
+      "lifetime_subscriptions": 3140,
+      "views": 2137,
+      "favorited": 38,
+      "file_size_mb": 0.8,
+      "updated_ts": 1747392431,
+      "updated": "2025-05-16",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 49
+    },
+    {
+      "id": "1564438380",
+      "title": "Showcase Level 1",
+      "brief": "Contains many goodies to help you get started with the editor.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1564438380",
+      "category": "玩法机制",
+      "bucket": "玩法机制/showcasele",
+      "subscriptions": 9142,
+      "lifetime_subscriptions": 12229,
+      "views": 17551,
+      "favorited": 174,
+      "file_size_mb": 0.29,
+      "updated_ts": 1542147280,
+      "updated": "2018-11-14",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 50
+    },
+    {
+      "id": "2115303267",
+      "title": "Siege - Bartlett U.",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2115303267",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegebartl",
+      "subscriptions": 4182,
+      "lifetime_subscriptions": 5689,
+      "views": 1718,
+      "favorited": 70,
+      "file_size_mb": 1.17,
+      "updated_ts": 1737908813,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.0,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 51
+    },
+    {
+      "id": "2646332086",
+      "title": "Siege - Favela (Old)",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2646332086",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegefavel",
+      "subscriptions": 3301,
+      "lifetime_subscriptions": 4636,
+      "views": 3212,
+      "favorited": 66,
+      "file_size_mb": 1.01,
+      "updated_ts": 1737909088,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.5,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 52
+    },
+    {
+      "id": "1906813495",
+      "title": "EFT - Zavod",
+      "brief": "Перенес карту Завод из игры Escape from Tarkov. Получилось не достоверно, но играбельно. В будущем планируем перенести санаторий с Берега и один сюрприз. Moved the Zavod map from the game Escape from Tarkov. It turned out not reliably, but playable. In the",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1906813495",
+      "category": "玩法机制",
+      "bucket": "玩法机制/eftzavod",
+      "subscriptions": 3054,
+      "lifetime_subscriptions": 4386,
+      "views": 7218,
+      "favorited": 91,
+      "file_size_mb": 0.45,
+      "updated_ts": 1572960207,
+      "updated": "2019-11-05",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 53
+    },
+    {
+      "id": "2399375716",
+      "title": "L4D Bill - Assaulter Replacer",
+      "brief": "This mod replaces The Assaulter with Bill from Left 4 Dead. New custom character sprite. New character voice lines imported from Left 4 Dead's game files. Changed firing sounds for MP5, M4 and M249 (Light Machine Gun Ultimate.) with respective Left 4 Dead",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2399375716",
+      "category": "玩法机制",
+      "bucket": "玩法机制/l4dbillass",
+      "subscriptions": 3006,
+      "lifetime_subscriptions": 4786,
+      "views": 6765,
+      "favorited": 168,
+      "file_size_mb": 2.68,
+      "updated_ts": 1613612407,
+      "updated": "2021-02-18",
+      "tags": [
+        "Character Reskin"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 54
+    },
+    {
+      "id": "2934235928",
+      "title": "Siege - Outback",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2934235928",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeoutba",
+      "subscriptions": 2793,
+      "lifetime_subscriptions": 3575,
+      "views": 3854,
+      "favorited": 46,
+      "file_size_mb": 1.31,
+      "updated_ts": 1737909510,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.7,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 55
+    },
+    {
+      "id": "3247905246",
+      "title": "SQUAD MODE",
+      "brief": "The entire Police Department is under your command ! Mod Version: 3.0 Single CO-OP with bots ( from 1 - 6 ). Only for original game ! Please note, the AI might not be perfectly.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3247905246",
+      "category": "玩法机制",
+      "bucket": "玩法机制/squadmode",
+      "subscriptions": 3903,
+      "lifetime_subscriptions": 4934,
+      "views": 8149,
+      "favorited": 209,
+      "file_size_mb": 6.51,
+      "updated_ts": 1718295243,
+      "updated": "2024-06-14",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Interface",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.8,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 56
+    },
+    {
+      "id": "2475685535",
+      "title": "Sewer City Shakedown",
+      "brief": "Mission Objective A terrorist faction known as The Statesmen of formidable size has taken over an apartment block on Marlington Plaza and is believed to be in possession of a nuclear bomb and a large arsenal to level out the city. The leader of this factio",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2475685535",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sewercitys",
+      "subscriptions": 2546,
+      "lifetime_subscriptions": 3467,
+      "views": 5391,
+      "favorited": 64,
+      "file_size_mb": 0.39,
+      "updated_ts": 1620048786,
+      "updated": "2021-05-03",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 57
+    },
+    {
+      "id": "1901717663",
+      "title": "Red Storm 07: A Bump in the Night",
+      "brief": "The seventh mission in my upcoming campaign: Red Storm ===PREMISE=== Forces from the Red Dragon Coalition have invaded Nowhere City! With our military forces crippled, and the Reds in town, it’s down to the SWAT team to lock, load and kick some doors, for",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1901717663",
+      "category": "玩法机制",
+      "bucket": "玩法机制/redstorm07",
+      "subscriptions": 3358,
+      "lifetime_subscriptions": 4751,
+      "views": 1738,
+      "favorited": 58,
+      "file_size_mb": 0.08,
+      "updated_ts": 1572358276,
+      "updated": "2019-10-29",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 58
+    },
+    {
+      "id": "2648307688",
+      "title": "Operation: R6s",
+      "brief": "THE MODIFICATION IS UNDER DEVELOPMENT! The Rainbow team is back in business! This time, the \\\"White Masks\\\" returned, and spread their influence to many areas. Harry has already selected and trained the best six operatives for this operation. In this modific",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2648307688",
+      "category": "玩法机制",
+      "bucket": "玩法机制/operationr",
+      "subscriptions": 2347,
+      "lifetime_subscriptions": 3251,
+      "views": 6080,
+      "favorited": 107,
+      "file_size_mb": 4.83,
+      "updated_ts": 1636278733,
+      "updated": "2021-11-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.1,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 59
+    },
+    {
+      "id": "1879218578",
+      "title": "Dance With the Doors",
+      "brief": "RESTART YOUR GAME AFTER ENABLING THIS MOD Replaces in-game and menu music with Dance With the Dead - The B-Sides vol 1 album Main Menu themes: Blood Moon, The Awakening. Halloween theme: Venom. In-game themes: Get Out, Banshee, That House , The Man Who Mad",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1879218578",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dancewitht",
+      "subscriptions": 2214,
+      "lifetime_subscriptions": 3337,
+      "views": 7002,
+      "favorited": 89,
+      "file_size_mb": 62.57,
+      "updated_ts": 1577211724,
+      "updated": "2019-12-25",
+      "tags": [
+        "Game Changer",
+        " Music",
+        " Sounds"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 60
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+# 时光超市 · 43 个模组订阅清单
+# 格式：序号 | 名称 | 订阅数 | 链接
+
+ 1 | 秒客Mod.v2.3.8 | 26423 | https://steamcommunity.com/sharedfiles/filedetails/?id=3680382684
+ 2 | 批量升级/镶嵌/换货 v2.3.0 | 13577 | https://steamcommunity.com/sharedfiles/filedetails/?id=3685711384
+ 3 | 需求统计Mod.v2.3.6 | 21609 | https://steamcommunity.com/sharedfiles/filedetails/?id=3681163352
+ 4 | Time Supermarket Trainer | 2016 | https://steamcommunity.com/sharedfiles/filedetails/?id=3814582319
+ 5 | 无限特殊顾客 & 大亨 | 10871 | https://steamcommunity.com/sharedfiles/filedetails/?id=3688589239
+ 6 | 无限顾客模组 | 7155 | https://steamcommunity.com/sharedfiles/filedetails/?id=3683577066
+ 7 | 秒客Mod加速 | 7106 | https://steamcommunity.com/sharedfiles/filedetails/?id=3706800725
+ 8 | 进货免费&道具商店购买无上限 | 6515 | https://steamcommunity.com/sharedfiles/filedetails/?id=3682443992
+ 9 | 随时出售 | 4813 | https://steamcommunity.com/sharedfiles/filedetails/?id=3679945483
+10 | 时光超市 · 在线模式 | 948 | https://steamcommunity.com/sharedfiles/filedetails/?id=3814122532
+11 | 新七店 | 1576 | https://steamcommunity.com/sharedfiles/filedetails/?id=3679686963
+12 | 变异秒客Mod | 3170 | https://steamcommunity.com/sharedfiles/filedetails/?id=3681788850
+13 | BigwigGreeterMod v0.0.2 | 1883 | https://steamcommunity.com/sharedfiles/filedetails/?id=3684866905
+14 | 轻松的货架OP版 | 3019 | https://steamcommunity.com/sharedfiles/filedetails/?id=3683628770
+15 | 威力加强版 | 755 | https://steamcommunity.com/sharedfiles/filedetails/?id=3679822233
+16 | 自动迎客补货 | 501 | https://steamcommunity.com/sharedfiles/filedetails/?id=3794330409
+17 | 多面宝石合成 | 1447 | https://steamcommunity.com/sharedfiles/filedetails/?id=3796574603
+18 | 连锁加强版 | 1247 | https://steamcommunity.com/sharedfiles/filedetails/?id=3681059521
+19 | 室内地面装饰自由摆放 | 1676 | https://steamcommunity.com/sharedfiles/filedetails/?id=3713969864
+20 | 超级启动模组 | 1312 | https://steamcommunity.com/sharedfiles/filedetails/?id=3683470683
+21 | 硬核加强版 | 406 | https://steamcommunity.com/sharedfiles/filedetails/?id=3688389683
+22 | 轻松的货架 | 1432 | https://steamcommunity.com/sharedfiles/filedetails/?id=3683558642
+23 | 时光超市全自动经营·智能布局 | 381 | https://steamcommunity.com/sharedfiles/filedetails/?id=3827752305
+24 | 理货员管理/理货员上限提升 | 237 | https://steamcommunity.com/sharedfiles/filedetails/?id=3846126116
+25 | 太空店 | 667 | https://steamcommunity.com/sharedfiles/filedetails/?id=3688423179
+26 | 加强版支线一 | 87 | https://steamcommunity.com/sharedfiles/filedetails/?id=3763982715
+27 | 自定义店铺测试模组 | 325 | https://steamcommunity.com/sharedfiles/filedetails/?id=3673799386
+28 | ChallengeEdition | 285 | https://steamcommunity.com/sharedfiles/filedetails/?id=3723415901
+29 | 新店主线1 | 219 | https://steamcommunity.com/sharedfiles/filedetails/?id=3712428935
+30 | 货架上限100级（原版曲线） | 45 | https://steamcommunity.com/sharedfiles/filedetails/?id=3854852042
+31 | 口碑无上限（原版成长曲线延伸） | 39 | https://steamcommunity.com/sharedfiles/filedetails/?id=3854953561
+32 | 宝石上限20级（逐级合成） | 35 | https://steamcommunity.com/sharedfiles/filedetails/?id=3854852185
+33 | 时光超市 · 公会与排行榜 | 23 | https://steamcommunity.com/sharedfiles/filedetails/?id=3855558217
+34 | 旅行路线（1期） | 193 | https://steamcommunity.com/sharedfiles/filedetails/?id=3724553203
+35 | 太空店挑战版 | 104 | https://steamcommunity.com/sharedfiles/filedetails/?id=3806160645
+36 | 一键自动进货 | 167 | https://steamcommunity.com/sharedfiles/filedetails/?id=3846084652
+37 | 连锁店挑战版 | 68 | https://steamcommunity.com/sharedfiles/filedetails/?id=3815689056
+38 | 购买数量上限突破 | 116 | https://steamcommunity.com/sharedfiles/filedetails/?id=3796566189
+39 | 测试Mod | 205 | https://steamcommunity.com/sharedfiles/filedetails/?id=3673799097
+40 | 万象宝石（三属性·三槽通用·20级） | 40 | https://steamcommunity.com/sharedfiles/filedetails/?id=3854958731
+41 | 白领收银员10星（原版成长扩展） | 34 | https://steamcommunity.com/sharedfiles/filedetails/?id=3854837927
+42 | 客流消费增强（购买与产出联动） | 36 | https://steamcommunity.com/sharedfiles/filedetails/?id=3854852318
+43 | 道具置换与特殊揽客卡 | 28 | https://steamcommunity.com/sharedfiles/filedetails/?id=3854957939

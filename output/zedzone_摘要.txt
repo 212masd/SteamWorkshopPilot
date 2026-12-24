@@ -1,0 +1,163 @@
+### 1. 隔离区 · 生存者工具箱 | 属性/生命编辑 + 带图鉴刷物品  (id 3852349081)
+  订阅 186 ｜ 0.38 MB ｜ 标签  ｜ 【依赖】BepInEx / 必须 / 前置 / 需要【作弊向】
+  描述: [h1]隔离区 · 生存者工具箱 v1.0[/h1] [b]这是代码 MOD，必须先安装前置加载器！[/b] [h2]前置[/h2] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3834614258]ZED ZONE code mod loader (BepInEx IL2CPP / DLL Mods)[/url] 订阅前置后，打开它的物品文件夹，双击 install.cmd 安装
+
+### 2. 自动拾取 / Auto Loot  (id 3852250936)
+  订阅 356 ｜ 0.05 MB ｜ 标签  ｜ 【依赖】BepInEx / 需要
+  描述: [h1]自动拾取[/h1] 为游戏添加自动拾取，仅单机可用（主要是可能出现多名玩家同时拾取造成错误或崩溃）。打开面板勾选想要的物品后，经过附近的地面掉落物和尸体时，会自动将符合条件的物品放进背包。 [h2]安装与使用[/h2] [olist] [*] 进入游戏存档后，按 [b]Ctrl+Shift+F9[/b] 打开拾取设置面板。可自行选取需要的物品进行拾取，支持搜索和MOD物品。 [*] 点击物品加入拾取白名单，液体拾取已经被屏蔽。 [*] 按 [b]C
+
+### 3. Chinese Weapon Series : Type 64 Silenced Submachine Gun, Type 79 Light Submachine Gun, and Type 85 Submachine Gun.V2  (id 3841967743)
+  订阅 547 ｜ 0.28 MB ｜ 标签 RangedWeapon,ModPack,Magazine,Ammo,GunPart ｜ 【冲突词】conflict
+  描述: 隔离区 · 中式枪械包 本包收录 64 式微声冲锋枪、79 式冲锋枪（轻型与战术改）以及 85 式冲锋枪（轻型与微声），并配有对应弹匣、7.62x25 弹药与弹壳。贴图按游戏内规格绘制，枪口朝右，长边 256 像素。 武器简介： 64 式微声冲锋枪：1960 年代初按侦察兵隐蔽作战需求研制，李正凡主持，1964 年设计定型。配套专用 64 式 7.62mm 微声弹（亚音速），亦可应急使用 51 式手枪弹；配 20/30 发弧形弹匣。主要列装侦察兵，并装备伞
+
+### 4. 超级太阳能充电箱 | Super Solar Box  (id 3836312275)
+  订阅 5597 ｜ 0.08 MB ｜ 标签  ｜ 【依赖】前置 / BepInEx / 必须 / Require / require
+  描述: [h1]超级太阳能充电箱 / Super Solar Charging Box[/h1] [b]1.1.4 · 游戏更新兼容修复 / Compatibility Update[/b] [hr][/hr] [h2]中文介绍[/h2] 把原版太阳能充电箱扩展为小、中、大三种型号的车载充电与储物工具。已有超级箱保留为大型；新生成的太阳能箱会分配型号。 [h3]本次更新 · 1.1.4（2026-11-20）[/h3] [list] [*]修复游戏更新后提示框接口
+
+### 5. 快捷键预览 / Hotkey Preview  (id 3844804155)
+  订阅 74 ｜ 0.25 MB ｜ 标签  ｜ 【依赖】BepInEx / 需要 / 依赖【冲突词】Conflict / 冲突
+  描述: [h1]快捷键预览 / Hotkey Preview[/h1] [b]给《隔离区 / ZED ZONE》用的按键排查工具：一张键盘布局图，看清楚每个键到底被谁占着。[/b] [h2]它做什么[/h2] [list] [*]游戏设置菜单里会多出一颗【快捷键预览】按钮，点开就是一张完整的键盘布局图（104 键主键区 + 导航键 + 小键盘 + 鼠标键）。 [*]鼠标停在任意按键上，立刻看到这个键绑定的[b]全部功能[/b]：游戏原生动作 + 各个模组注册的热键
+
+### 6. 地图传送 · TpScroll  (id 3836846906)
+  订阅 757 ｜ 0.06 MB ｜ 标签 ModPack,BepInEx ｜ 【依赖】BepInEx / 需要
+  描述: 按 M 打开地图，左键点击支持的唯一地标或玩家重生点，在导航菜单中选择“传送”。地标传送至区域外约 200～300 米，重生点精确传送。无需先探索，免费、不消耗物品。只在当前地图内传送，不跨岛。需要 BepInEx IL2CPP 代码模组加载器。 唯一地標為: 普通随机地图，包括图 1 实验室、工厂、武器工厂、武器试验场 第二岛固定地点，港口、商场、生物实验室、军械库、汽车工厂、核电站、61 区／堡垒、湖畔、机场、军营 第二岛额外单处设施，武器试验场、武器
+
+### 7. 天数与时间显示  (id 3836055178)
+  订阅 486 ｜ 0.01 MB ｜ 标签  ｜ 
+  描述: 在左上角添加时间。
+
+### 8. Learn by Doing  (id 3843524295)
+  订阅 7668 ｜ 8.57 MB ｜ 标签  ｜ 【依赖】BepInEx / Require / require
+  描述: [b]Languages[/b]: Simplified Chinese, English, Korean, Russian (Korean and Russian are AI translations, not proofread) [h2]Recommended together[/h2] [img]https://images.steamusercontent.com/ugc/17075565186887933236/195BFF64B565D41
+
+### 9. Loot Merge  (id 3846489035)
+  订阅 1064 ｜ 0.07 MB ｜ 标签  ｜ 【依赖】BepInEx / Require / require
+  描述: [h1]Loot Merge[/h1] [b]Requires: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3840409345]ZoneModManager[/url][/b] [h2]What it's for[/h2] Hose down a forest or blow up a few cars and you can easily get hundreds of it
+
+### 10. 通用消音器  (id 3796933369)
+  订阅 2518 ｜ 0.01 MB ｜ 标签 GunPart ｜ 
+  描述: 100000耐久度，强化了一些参数。
+
+### 11. ZoneModManager  (id 3840409345)
+  订阅 1326 ｜ 35.19 MB ｜ 标签  ｜ 【依赖】BepInEx
+  描述: A mod prerequisite: once installed, [b]mods that need it[/b] will run, and an in-game mod manager opens on [b]F8[/b]. It does not change any game content by itself; mods the game already supports keep working as before. [h2]Featur
+
+### 12. 浮动搜刮窗口 · Floating Loot Windows  (id 3836655689)
+  订阅 11746 ｜ 0.05 MB ｜ 标签  ｜ 【依赖】BepInEx / 必须 / 前置 / 需要
+  描述: [h1]浮动搜刮窗口[/h1] 让"容器里的容器"以独立可拖动窗口打开，不再顶掉当前搜刮页面。 [h2]它解决什么问题[/h2] 原版游戏中，如果你在已打开的容器里再点开一个背包，新的搜刮页面会替换掉上一个页面，你没法同时看到两个容器，也没法在两个页面之间来回拖东西。游玩体验较差（玩塔科夫套包玩的）。 装上本模组后： [list] [*]打开容器中的背包 → 生成一个新的【浮动搜刮窗口】，原来的页面仍然保留 [*]背包里还有背包 → 继续生成第二个、第三个
+
+### 13. 配件耐久十万  (id 3747621745)
+  订阅 12482 ｜ 0.27 MB ｜ 标签 ModPack,GunPart ｜ 
+  描述: 耐久增加
+
+### 14. 弹匣不消耗耐久  (id 3698792960)
+  订阅 19307 ｜ 0.13 MB ｜ 标签 ModPack,Magazine ｜ 
+  描述: 弹匣不消耗耐久
+
+### 15. Chinese Weapon Series: Complete Collection  (id 3848889994)
+  订阅 231 ｜ 1.89 MB ｜ 标签  ｜ 【依赖】必须 / 需要 / BepInEx / REQUIRE / require
+  描述: 隔离区 · 中式武器系列完整大合集 订阅这一个包，即可获得目前已发布的中国武器、战术配件，以及弹匣绑定、桥夹装弹、折叠刺刀、战利品注入器等代码功能。 【重要 / 必需项】 本包含代码模组，必须额外订阅并安装「ZED ZONE 代码模组加载器」（编码器）才能运行代码功能： https://steamcommunity.com/sharedfiles/filedetails/?id=3834614258 （英文页标题：ZED ZONE code mod loa
+
+### 16. 拉姆·塞戈尔主战坦克（ZedTank）  (id 3850637323)
+  订阅 173 ｜ 56.57 MB ｜ 标签  ｜ 【依赖】BepInEx / 前置
+  描述: 拉姆·塞戈尔主战坦克 —— 1.384 完整更新。\n\n【前置 · 必装】\nZED ZONE 代码模组加载器（BepInEx IL2CPP / DLL Mods）：\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3834614258\n\n【本次更新】\n- 热成像瞄准：在坦克上并点火后按 G 开启/关闭，下车或熄火自动关闭；开启时激光保持红色。\n- 坦克烟雾弹：X 发射 28 枚，按
+
+### 17. Heavy Titan Modular Mech v2.3.4 (17 HD 3D Parts · Gantry · 3D Paint · Radar · MP Sync)  (id 3849251744)
+  订阅 921 ｜ 29.27 MB ｜ 标签  ｜ 【依赖】Require
+  描述: [quote][b]📢 Open-Source & Maintenance Notice (2026-12-16)[/b]: The author is moving on to develop an original game. This mod series is now feature-complete for ZED ZONE V1.1.0. All original source code (including WIP mods) and our
+
+### 18. Eat Well at World's End: Cooking, Brewing, Farming and Ranching  (id 3849427060)
+  订阅 2746 ｜ 16.15 MB ｜ 标签  ｜ 【依赖】BepInEx / Require
+  描述: [b]Languages[/b]: Simplified Chinese, English, Korean, Russian (Korean and Russian, in game and on these pages, are AI translations, not proofread) [img]https://gl.imgbin.cn/18872/2026/12/19/6b264d5860d99.jpg[/img] [img]https://gl
+
+### 19. 更好的自动驾驶 / Better Autopilot  (id 3851657402)
+  订阅 1667 ｜ 0.28 MB ｜ 标签  ｜ 【依赖】Require / 前置 / 必须 / 需要 / BepInEx / 依赖【冲突词】conflict
+  描述: [h1]告别钻林子、撞墙卡死与过弯乱刹！全面升级《隔离区》自动驾驶与科幻 AR 导航[/h1] 本模组为 [b]100% 纯客户端[/b]（MIT 开源，安装即生效），单人或加入未装本模组的房主联机均可使用，不改存档、随时可卸载。 [h2]【核心体验升级】[/h2] [list] [*][b]解除原版龟速限制，绝大部分路程满速巡航[/b]：原版自驾在宽阔公路上也常常跑不满车速、走走停停。本模组按车辆真实物理极速释放巡航性能，绝大部分时间稳稳满速飞驰，仅在急
+
+### 20. 末日房车｜移动生存基地 · v3.2.6 全车共享材料版  (id 3842730326)
+  订阅 11988 ｜ 1.98 MB ｜ 标签 BepInEx,Mod,Gameplay,Vehicles ｜ 【依赖】BepInEx / Require
+  描述: [h1]Wasteland Motorhome[/h1] [b]v3.2.6 | vehicle-wide shared materials · central warehouse · multiplayer[/b] [b][color=#E6A23C]⚠ Network protocol is now v25 — host and teammates must run the same version. Old saves work as-is.[/co
+
+### 21. Custom Starting Points  (id 3840226694)
+  订阅 3429 ｜ 0.01 MB ｜ 标签  ｜ 【依赖】BepInEx / Require
+  描述: [b]Languages[/b] Simplified Chinese and English [h2]Custom Starting Points[/h2] When you create a new character, it starts with the attribute, skill and trait points you set. [b]Requires[/b]: ZED ZONE Code Mod Loader (BepInEx IL2C
+
+### 22. Battlefield-Style Kill Confirm  (id 3841490143)
+  订阅 2575 ｜ 1.08 MB ｜ 标签  ｜ 【依赖】BepInEx / Require
+  描述: [h1]Battlefield-style kill confirmation: hit markers, kill panel, kill sounds[/h1] Every shot gives feedback. A white hit marker flashes at your cursor when you hit; on a kill it turns red, a kill panel pops in and a kill confirma
+
+### 23. Tendou Aris (Maid) Full-Body Skin + Broom Idle + Japanese Voice  (id 3842034776)
+  订阅 1657 ｜ 11.07 MB ｜ 标签  ｜ 【依赖】BepInEx / Require
+  描述: [b]Languages[/b]: Simplified Chinese, English [h1]Maid Aris[/h1] [b]Regular Aris skin + her signature weapon, the Sword of Light: Super Nova[/b]: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841446259]open the Work
+
+### 24. 修改器运行库  (id 3835932000)
+  订阅 5779 ｜ 6.87 MB ｜ 标签 Food ｜ 【依赖】前置 / BepInEx / 必须 / 需要 / Require / require【作弊向】
+  描述: 【本次更新 1.7.10 / 配套修改器 1.5.10】 - 联机聊天静默：自动从聊天记录清除的协议消息（/zslc · /zslh · ZPERM · ZSLUA）；Net.Channel=off 现在会真正停发的全部聊天协议消息（权限心跳 / 沙威 hello / Lua 通道） - 修复无限弹药 - 适配 ZED ZONE 1.1.2；其余功能同 1.7.8（实体接管 / 承伤 / 规则账本 / 联机诊断 / 诊断页） 给《隔离区》的 Lua 平台与
+
+### 25. Item Spawner (物品生成器)  (id 3837262844)
+  订阅 3207 ｜ 0.05 MB ｜ 标签  ｜ 【依赖】BepInEx / Require / 必须 / 先装【冲突词】冲突【作弊向】
+  描述: [b]English[/b] Press F8 in-game to open an item panel and spawn anything straight into your backpack. The panel is bilingual and follows your game language. [h2]Features[/h2] [list] [*]Full item list: read live from the game's reg
+
+### 26. 更好的换弹：一键压弹 · 自动换弹 · 弹匣归位 / Better Reload  (id 3842785960)
+  订阅 4657 ｜ 0.06 MB ｜ 标签  ｜ 【依赖】Require / BepInEx / 前置 / 依赖
+  描述: [h1]告别开背包右键装弹匣，一站式优化《隔离区》枪械换弹与压弹体验！[/h1] 本模组为[b]纯客户端换弹增强套件[/b]，所有功能均可独立开关，[b]加入未安装本模组的房主世界也可正常联机使用[/b]。 [h2]【四大核心功能】[/h2] [list] [*][b]快捷键一键压弹（默认 Alt + R）[/b]：无需打开背包，直接从背包及多层套包中智能挑选未满弹匣并触发原版压弹动作；压满后自动连压下一个弹匣（按原版 F 随时取消），屏蔽组合键对原版 R
+
+### 27. 0.75英寸爆弹  (id 3815201156)
+  订阅 2703 ｜ 0.05 MB ｜ 标签 Ammo ｜ 
+  描述: 0.75英寸爆弹，中口径爆弹，常用于普通爆弹枪和爆弹手枪。
+
+### 28. 爆弹手枪弹匣  (id 3815201669)
+  订阅 2715 ｜ 0.12 MB ｜ 标签 Magazine ｜ 
+  描述: 装填10发.75英寸爆弹的爆弹手枪弹匣
+
+### 29. 爆弹手枪（已修复）  (id 3690755411)
+  订阅 4098 ｜ 0.06 MB ｜ 标签 RangedWeapon ｜ 
+  描述: 这把武器本不该存在于此处。它沉重、古朴，装饰着无法理解的鹰徽与骷髅，与现代枪械的简约美学格格不入。它发射的自推进爆弹威力骇人，足以将目标的上半身彻底蒸发，但每次开火带来的恐怖后坐力，也清晰地诉说着它并非为凡人之躯设计。至于它为何会出现在这里，流传于少数幸存者间的低语揭示了一个毛骨悚然的真相：据称，是遥远黄金王座上的一个意识，感知到了此界沸腾的灵能波动与无尽战乱，于是将它——连同一份无法拒绝的契约——投送到了此地。使用它，便是认可了条款：你的灵魂已被标记。当
+
+### 30. 无人机伙伴 / Drone Companion  (id 3840221697)
+  订阅 2105 ｜ 0.93 MB ｜ 标签  ｜ 【依赖】Require / BepInEx / 必须 / 前置【冲突词】冲突
+  描述: [h1]无人机伙伴 / Drone Companion[/h1] 一群环绕在你身边的无人机：自动跟随、自动索敌，还会帮你捡东西、搜刮、修基地、种地、补炮塔。每架独立配置，最多 12 架，全部使用游戏原版的特效与音效。 [b]⚠ 前置：必须先安装[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3834614258]ZED ZONE 代码模组加载器[/url] [b]（按它的页面
+
+### 31. 内置修改器  (id 3835938514)
+  订阅 4959 ｜ 4.28 MB ｜ 标签 Food ｜ 【依赖】Require / 必须 / 前置 / 需要【作弊向】
+  描述: 《隔离区》内置修改器：按 / 打开面板，页签覆盖状态/角色/物品/背包/词条/传送/世界/设施/载具/宠物/存档/权限/更多/设置；全界面中英双语。原生状态栏也有入口按钮。 【本次更新 1.5.10 / 配套运行库 1.7.10】 - 配套运行库 1.7.10：联机聊天静默（聊天记录清理；Net.Channel=off 真正停发聊天协议） - 修复无限弹药对内置弹仓武器无效（按枪种写对应弹药槽） - 最低需要运行库 1.7.10 前置（都必须装） 1) Z
+
+### 32. Zedtool - ZED Net Bridge v1.2.2  (id 3836289060)
+  订阅 16744 ｜ 0.03 MB ｜ 标签  ｜ 【依赖】Require / 前置 / 必须 / 需要 / BepInEx / 依赖
+  描述: [h1]ZED Net Bridge v1.2 · 联机消息桥前置[/h1] [b]v1.2 新增[/b] [list] [*][b]运行时状态同步[/b]：物品属性等运行时数据也能由主机下发 [*][b]加入即同步[/b]：客机进房自动索取全量，无需重启 [*][b]键级排除[/b]：ExcludeKeys 只排除热键/语言/端口等本地项 [*][b]双份保护[/b]：与「更好的游戏体验 v1.8」内嵌副本共存时，独立版优先 [/list] [b]BET
+
+### 33. Zedtool-模组设置 v1.4.2  (id 3838476805)
+  订阅 21785 ｜ 0.07 MB ｜ 标签  ｜ 【依赖】BepInEx / 依赖 / 先装
+  描述: [h1]Zedtool-Mod Settings v1.4.1[/h1] [b]一个面板，管理所有代码模组的设置。[/b]游戏本身没有配置入口，每个模组的选项只能去 BepInEx\config 翻 cfg 手改；这个模组把正在运行的所有代码模组列成一个面板，点开哪个改哪个，改完立即写盘。 [h2]功能[/h2] [list] [*]自动列出所有已加载的代码模组（本地 Mods 与工坊订阅一视同仁） [*]开关、数值、枚举、按键都能就地修改；按键按 Del
+
+### 34. Zedtool - Better Game Experience v2.0.2  (id 3835627598)
+  订阅 21267 ｜ 0.62 MB ｜ 标签  ｜ 【依赖】BepInEx / 先装
+  描述: [h1]Zedtool-更好的游戏体验 v2.0[/h1] [h2]安装[/h2] 先装 [b]ZED ZONE 代码模组加载器[/b]并运行 install.cmd，再从 Steam 启动；主菜单显示 ZED MODS 即生效。本包只带 2 个 DLL。 [h2]v2.0 大更新[/h2] - 6 个 DLL 合并成 2 个，BepInEx 插件入口也只保留 2 个（ZED ZONE Tool / Zedtool-扩展功能）。 - 全部配置统一到 com
+
+### 35. 弹药箭矢堆叠X1000零重量  (id 3817132565)
+  订阅 11010 ｜ 0.08 MB ｜ 标签 ModPack,Ammo,Arrow ｜ 
+  描述: 把弹药和箭矢堆叠到了1000，并对制作的配方和产出做出了一定的调整,弹药零重量
+
+### 36. 流萤全身外观 · Firefly  (id 3836854664)
+  订阅 15367 ｜ 2.93 MB ｜ 标签 ModPack,HeadDecoration,BepInEx ｜ 【依赖】BepInEx / 前置 / 需要
+  描述: 我另外發佈了一個卡芙卡皮膚替換mod哦~快去品品! [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3837901905][h1]快去![/h1][/url] 還有葉瞬光的! [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3845477963][h1]也快去![/h1][/url] 流萤全身外观合集，包含配套角色
+
+### 37. 远征保鲜背包｜告别套娃·智能分类·2000格独立分页 [2.8.5]  (id 3837676256)
+  订阅 14642 ｜ 0.18 MB ｜ 标签 BepInEx,Gameplay,Mod ｜ 【依赖】Require / BepInEx【冲突词】conflict
+  描述: [h1]Expedition Backpack 2.8.5 | No More Nested Bags · Smart Auto-Sorting[/h1] [b]Stop stuffing backpacks inside backpacks. Stop manually sorting loot after every expedition.[/b] This is not just a bigger backpack - it is a complet
+
+### 38. Weapon Rarity  (id 3840341446)
+  订阅 15819 ｜ 3.03 MB ｜ 标签  ｜ 【依赖】BepInEx / Require【冲突词】conflict
+  描述: [b]Languages[/b]: Simplified Chinese, English [h2]Recommended together[/h2] [img]https://gl.imgbin.cn/18872/2026/12/19/6b2650d406f52.jpg[/img] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841767583]Weapon Case Open
+
+### 39. 命中显示伤害数字 - Damage Numbers  (id 3835960803)
+  订阅 15936 ｜ 0.01 MB ｜ 标签  ｜ 【依赖】前置 / 需要
+  描述: 打中敌对生物时，会显示伤害数字,模组在联机的时候无需房主添加。 【需要前置】请先订阅并安装 ZedModsLoader，它会自动加载本模组。
+
+### 40. 敌人血条显示 - Enemy Health Bar  (id 3835884410)
+  订阅 25512 ｜ 0.04 MB ｜ 标签  ｜ 【依赖】Require
+  描述: Health bars appear above enemies and are only visible when enemies are within the player's view. The display range adapts to the game's dynamic view. This mod works in multiplayer; the host does not need to install it separately. 
+
+### 41. ZED ZONE code mod loader (BepInEx IL2CPP / DLL Mods)  (id 3834614258)
+  订阅 60724 ｜ 34.86 MB ｜ 标签  ｜ 【依赖】BepInEx / require
+  描述: [What This Is] Adds a code mod loader to zed Zone - Zombie Apocalypse Survival (ZED ZONE). The game's built-in Mods only support data mods (.json / .zedmod, changing item values) and cannot run code. This item installs BepInEx 6 (

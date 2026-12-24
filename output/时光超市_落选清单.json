@@ -1,0 +1,91 @@
+{
+  "game": {
+    "name": "时光超市",
+    "appid": 3687810
+  },
+  "generated_at": "2026-12-24 14:12:48",
+  "count": 3,
+  "mods": [
+    {
+      "id": "3776252360",
+      "title": "旅行路线（3期）",
+      "brief": "①本mod超市店铺难度较1期与2期有所提升，进行了大量数值修改。注意此Mod为独立存档，与原版数据不互通。 ②店铺结构：1-5店为常规店铺，6-7店为附加（挑战）店铺 ③万能货架已禁用，在超市里无法使用万能货架 ④店铺解锁没有等级限制，用户可根据自己的爱好游玩店铺 ⑤附加（挑战）店铺（6-7店）13口碑扩地价格昂贵（地不需要扩） ⑥店铺口碑需求大幅下降，常规店铺初期顾客需求量较低，中期需求量大幅度上升，到后期持续稳定 ⑦货架最高等级为100级，单面售货量最高为1000 ⑧6-7店地图，7店数据由网友sile",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776252360",
+      "category": "玩法机制",
+      "bucket": "玩法机制/旅行路线3期",
+      "subscriptions": 102,
+      "lifetime_subscriptions": 112,
+      "views": 236,
+      "favorited": 1,
+      "file_size_mb": 0.52,
+      "updated_ts": 1786013291,
+      "updated": "2026-08-06",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 70.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3747044645",
+      "title": "旅行路线（2期）",
+      "brief": "①本mod超市店铺难度较1期有所降低，进行了大量数值修改。注意此Mod为独立存档，与原版数据不互通。 ②店铺结构：1-7店均为常规店铺 ③万能货架正常使用，在超市里可以使用万能货架 ④升级奖励丰厚，玩法刺激，适合新手入门，入门速度快，欢迎大家来体验。 ⑤货架最高等级为100级，单面售货量最高为1050 ⑥7店地图由网友silence提供 ⑦5-7店补货较为频繁，建议把货物准备充足在迎接客人，避免频繁砸店 ⑧在游玩过程中，如有任何问题，可随时联系我",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3747044645",
+      "category": "玩法机制",
+      "bucket": "玩法机制/旅行路线2期",
+      "subscriptions": 134,
+      "lifetime_subscriptions": 144,
+      "views": 233,
+      "favorited": 0,
+      "file_size_mb": 0.45,
+      "updated_ts": 1782791363,
+      "updated": "2026-06-30",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 69.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3728981087",
+      "title": "加强版主线一",
+      "brief": "这是“威力加强版”系列的第一个主线mod，本mod有七张完全原创的地图。 店铺mod为独立存档，与原版数据不互通。 个人难度评级： 地图：非常困难 数值：困难 节奏：中等 本mod的地图难度较大，请谨慎挑战。 请注意，本mod店铺13口碑的需求会略高于12口碑的需求，需要扩建后重新布置。 每个店铺的第8名特殊顾客的需求基数和普通顾客的13口碑需求量一致。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3728981087",
+      "category": "玩法机制",
+      "bucket": "玩法机制/加强版主线一",
+      "subscriptions": 158,
+      "lifetime_subscriptions": 176,
+      "views": 288,
+      "favorited": 1,
+      "file_size_mb": 0.24,
+      "updated_ts": 1780980530,
+      "updated": "2026-06-09",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 68.2,
+      "reason": "玩法机制 配额已满"
+    }
+  ]
+}

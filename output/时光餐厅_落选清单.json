@@ -3,7 +3,7 @@
     "name": "时光餐厅",
     "appid": 4399360
   },
-  "generated_at": "2026-12-24 02:51:24",
+  "generated_at": "2026-12-24 14:09:05",
   "count": 3,
   "mods": [
     {
@@ -13,9 +13,9 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837398605",
       "category": "玩法机制",
       "bucket": "玩法机制/新菜系楚菜",
-      "subscriptions": 1227,
-      "lifetime_subscriptions": 1289,
-      "views": 1328,
+      "subscriptions": 1230,
+      "lifetime_subscriptions": 1292,
+      "views": 1333,
       "favorited": 10,
       "file_size_mb": 5.24,
       "updated_ts": 1794326532,
@@ -38,9 +38,9 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835841642",
       "category": "玩法机制",
       "bucket": "玩法机制/新菜系滇菜",
-      "subscriptions": 992,
-      "lifetime_subscriptions": 1050,
-      "views": 919,
+      "subscriptions": 994,
+      "lifetime_subscriptions": 1052,
+      "views": 921,
       "favorited": 8,
       "file_size_mb": 42.02,
       "updated_ts": 1794148406,
@@ -63,9 +63,9 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853903954",
       "category": "玩法机制",
       "bucket": "玩法机制/新菜系沪菜",
-      "subscriptions": 203,
-      "lifetime_subscriptions": 213,
-      "views": 229,
+      "subscriptions": 205,
+      "lifetime_subscriptions": 215,
+      "views": 233,
       "favorited": 4,
       "file_size_mb": 5.12,
       "updated_ts": 1796915273,
@@ -78,7 +78,7 @@
         "depends": [],
         "resource": []
       },
-      "score": 74.1,
+      "score": 74.2,
       "reason": "玩法机制 配额已满"
     }
   ]

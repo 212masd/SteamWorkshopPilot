@@ -1,0 +1,1245 @@
+{
+  "game": {
+    "name": "时光超市",
+    "appid": 3687810
+  },
+  "generated_at": "2026-12-24 14:12:48",
+  "workshop_total": 46,
+  "scanned": 46,
+  "target": 43,
+  "count": 43,
+  "category_stat": {
+    "修复优化": 3,
+    "工具修改器": 8,
+    "玩法机制": 27,
+    "美术立绘": 1,
+    "剧情扩展": 4
+  },
+  "how_it_works": [
+    "先按热度抓工坊列表，再批量拉详情（订阅数/标签/体积/更新时间/完整描述）。",
+    "按「改动目标」分桶：同一目标（如同一剧情线、同一个修改器）只保留分数最高的一个。",
+    "按类别配额分配名额，配额未满时从落选池补足。",
+    "冲突结论只基于公开信息（描述声明 + 改动目标重叠），实机仍需逐组验证。"
+  ],
+  "mods": [
+    {
+      "id": "3680382684",
+      "title": "秒客Mod.v2.3.8",
+      "brief": "订阅了记得在游戏的mod管理勾选才能正常使用！！！！！ v2.3.6 1. 修复了秒客大亨和普通迎接金币收益不一致的问题。 2. 修复和优化了一些问题。 v2.3.5 1. 金币商城增加了三倍卡。 2. 修复和优化了一些问题。 v2.2.1更新： 1. 修复了一些细节问题。 2. 优化了秒客代码性能。 v2.2更新： 1. 修复和优化了在勾选秒客状态下 “挑战和大亨” 不能补货的问题。 2. 修复当前货架是满货状态下有概率显示补货的问题。 3. 在装潢增加货架的时候点击货架出现‘货架设置页面’新增了记录当前",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3680382684",
+      "category": "修复优化",
+      "bucket": "修复优化/秒客modv238",
+      "subscriptions": 26423,
+      "lifetime_subscriptions": 27222,
+      "views": 27168,
+      "favorited": 133,
+      "file_size_mb": 6.08,
+      "updated_ts": 1792214451,
+      "updated": "2026-10-17",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 117.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 1
+    },
+    {
+      "id": "3685711384",
+      "title": "批量升级/镶嵌/换货 v2.3.0",
+      "brief": "注意：该MOD代码由面向Agent编写，自测功能正常，但仍建议备份存档 支持对货架进行批量升级、换货或镶嵌宝石等操作 如果对您的游戏体验有助，欢迎点个赞👍 ------------------------------------------------------------------------------------------------------ V2.3.0 添加功能：支持批量换货 V2.2.0 添加功能： 1. 支持批量镶嵌时选择售货宝石与容量宝石的等级 2. 扩展售货宝石与容量宝石的等级至",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3685711384",
+      "category": "工具修改器",
+      "bucket": "工具修改器/批量升级镶嵌换货v2",
+      "subscriptions": 13577,
+      "lifetime_subscriptions": 14116,
+      "views": 16013,
+      "favorited": 60,
+      "file_size_mb": 0.52,
+      "updated_ts": 1775313699,
+      "updated": "2026-04-04",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 105.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 2
+    },
+    {
+      "id": "3681163352",
+      "title": "需求统计Mod.v2.3.6",
+      "brief": "在顶部工具栏有打开面板的按钮。 开启后可以分析当前店铺的售货量是否能满足本阶段口碑的顾客需求 还可以查看本次游戏的收益和游玩时长 另外大家觉得好用的话麻烦给我点个赞谢谢！ 另外大家觉得好用的话麻烦给我点个赞谢谢！ 另外大家觉得好用的话麻烦给我点个赞谢谢！",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3681163352",
+      "category": "工具修改器",
+      "bucket": "工具修改器/需求统计modv23",
+      "subscriptions": 21609,
+      "lifetime_subscriptions": 22760,
+      "views": 19122,
+      "favorited": 71,
+      "file_size_mb": 2.36,
+      "updated_ts": 1776144588,
+      "updated": "2026-04-14",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 104.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 3
+    },
+    {
+      "id": "3814582319",
+      "title": "Time Supermarket Trainer",
+      "brief": "2026.10.26 解决“点口碑升级到14级进不了游戏”的问题。增加了口碑等级上限，避免因口碑超出游戏内最大等级而导致的存档异常。 -------------------- 具体功能如下： 增加金币：10万/1000万/1亿/100亿 改变迎客速度：1x/10x/20x/30x/50x 口碑等级/经验：口碑+100/+1000，等级+1 玩家等级/经验：经验+1000/+10000，等级+1 增加元宝：1000/100万/1亿 改变顾客到达时间：1秒/5秒/10秒 点击面板标题可拖动窗口，右下角可开启/隐",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3814582319",
+      "category": "工具修改器",
+      "bucket": "工具修改器/timesuperm",
+      "subscriptions": 2016,
+      "lifetime_subscriptions": 2138,
+      "views": 2441,
+      "favorited": 18,
+      "file_size_mb": 0.42,
+      "updated_ts": 1793025361,
+      "updated": "2026-10-26",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 96.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 4
+    },
+    {
+      "id": "3688589239",
+      "title": "无限特殊顾客 & 大亨",
+      "brief": "解除特殊顾客和挑战大亨的每日次数限制喵",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3688589239",
+      "category": "玩法机制",
+      "bucket": "玩法机制/无限特殊顾客&大亨",
+      "subscriptions": 10871,
+      "lifetime_subscriptions": 11330,
+      "views": 11739,
+      "favorited": 53,
+      "file_size_mb": 0.09,
+      "updated_ts": 1774031329,
+      "updated": "2026-03-21",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 5
+    },
+    {
+      "id": "3683577066",
+      "title": "无限顾客模组",
+      "brief": "无限顾客模组，可以在每次完成迎客后赠送一批顾客，在实质上实现无限顾客。 自带配置文件设置为20人，可通过修改配置文件来修改数值（删除配置文件则会生成默认100人的配置文件）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3683577066",
+      "category": "玩法机制",
+      "bucket": "玩法机制/无限顾客模组",
+      "subscriptions": 7155,
+      "lifetime_subscriptions": 7469,
+      "views": 7776,
+      "favorited": 30,
+      "file_size_mb": 0.11,
+      "updated_ts": 1773329132,
+      "updated": "2026-03-12",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 6
+    },
+    {
+      "id": "3706800725",
+      "title": "秒客Mod加速",
+      "brief": "排序请在秒客mod后面加载 运行一次后可以在config.ini设置速度 可反馈随缘改 游戏愉快",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3706800725",
+      "category": "玩法机制",
+      "bucket": "玩法机制/秒客mod加速",
+      "subscriptions": 7106,
+      "lifetime_subscriptions": 7426,
+      "views": 8366,
+      "favorited": 42,
+      "file_size_mb": 2.87,
+      "updated_ts": 1776184265,
+      "updated": "2026-04-15",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 92.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 7
+    },
+    {
+      "id": "3682443992",
+      "title": "进货免费&道具商店购买无上限",
+      "brief": "- 来自4群-惠痴 进货免费，2面4面可金币购买，取消道具商店只能购买10000个的限制",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3682443992",
+      "category": "玩法机制",
+      "bucket": "玩法机制/进货免费&道具商店购",
+      "subscriptions": 6515,
+      "lifetime_subscriptions": 7026,
+      "views": 8009,
+      "favorited": 42,
+      "file_size_mb": 2.55,
+      "updated_ts": 1773598548,
+      "updated": "2026-03-16",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 8
+    },
+    {
+      "id": "3679945483",
+      "title": "随时出售",
+      "brief": "开源链接: https://github.com/IamGuangZe/RefundAnytime 此模组允许你在迎客时出售库存中的物品 (测试不完善 如有问题请多多反馈)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3679945483",
+      "category": "玩法机制",
+      "bucket": "玩法机制/随时出售",
+      "subscriptions": 4813,
+      "lifetime_subscriptions": 5055,
+      "views": 7632,
+      "favorited": 22,
+      "file_size_mb": 0.08,
+      "updated_ts": 1772828118,
+      "updated": "2026-03-07",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 9
+    },
+    {
+      "id": "3814122532",
+      "title": "时光超市 · 在线模式",
+      "brief": "启用后主菜单会出现「在线模式」按钮：用 Steam 账号一键进入在线店铺，无需注册。支持排行榜、挑战赛、公告、礼物等在线玩法，存档保存在服务器。原版「继续游戏」仍是你的本地存档，互不影响。注意：在线模式需要关闭其他 Mod 才能进入（单机不受影响）。 如版权方认为侵权，请通过站内信联系，本人将立即下架资源。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3814122532",
+      "category": "玩法机制",
+      "bucket": "玩法机制/时光超市在线模式",
+      "subscriptions": 948,
+      "lifetime_subscriptions": 1024,
+      "views": 1624,
+      "favorited": 11,
+      "file_size_mb": 139.31,
+      "updated_ts": 1798038920,
+      "updated": "2026-12-23",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 88.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 10
+    },
+    {
+      "id": "3679686963",
+      "title": "新七店",
+      "brief": "此mod为小东时光超市的加强版，加强了顾客需求，升级所需的口碑增加（但比原版狂欢超市低）。同步加强了货架升级数据，售货宝石数据。去掉了原版狂欢超市的五店摩登精品商城（mod中的摩登精品商城为原六店，豪爵超级商厦为原七店），增加了原版八店梦幻购物天堂。在此mod中每个店高口碑都可能会出现需求两种以上（不含两种）货物的顾客，保留原版8店9口可以卖全部货物的设定。此mod完成全部毕业所需时间会比时光超市本体长。此mod数据与本体及其它加强版不互通。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3679686963",
+      "category": "玩法机制",
+      "bucket": "玩法机制/新七店",
+      "subscriptions": 1576,
+      "lifetime_subscriptions": 1746,
+      "views": 3517,
+      "favorited": 8,
+      "file_size_mb": 0.62,
+      "updated_ts": 1777215021,
+      "updated": "2026-04-26",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 11
+    },
+    {
+      "id": "3681788850",
+      "title": "变异秒客Mod",
+      "brief": "这是一个变异秒客Mod。秒客时，每个顾客有概率发生变异，变异顾客可全店拿取符合需求的货架。提升变异等级，能获得更多变异效果。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3681788850",
+      "category": "玩法机制",
+      "bucket": "玩法机制/变异秒客mod",
+      "subscriptions": 3170,
+      "lifetime_subscriptions": 3592,
+      "views": 6446,
+      "favorited": 13,
+      "file_size_mb": 1.1,
+      "updated_ts": 1774936894,
+      "updated": "2026-03-31",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 12
+    },
+    {
+      "id": "3684866905",
+      "title": "BigwigGreeterMod v0.0.2",
+      "brief": "支持一键多次迎接大亨。 可在游戏源文件下 Mods 文件夹中得BigwigGreeterMod文件夹中的 config.ini 中修改迎接大亨次数，注意需要重新加载 mod 生效。 与秒客 mod 兼容。 注意： 1. 不可用来解锁成就，一次点击迎接按钮在成就中只会计数一次。 2. 金币只能获得一次迎接的数量。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3684866905",
+      "category": "修复优化",
+      "bucket": "修复优化/bigwiggree",
+      "subscriptions": 1883,
+      "lifetime_subscriptions": 2050,
+      "views": 3354,
+      "favorited": 9,
+      "file_size_mb": 1.12,
+      "updated_ts": 1774751515,
+      "updated": "2026-03-29",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 85.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 13
+    },
+    {
+      "id": "3683628770",
+      "title": "轻松的货架OP版",
+      "brief": "轻松的货架OP版，不消耗任何资源升级货架镶嵌宝石，不推荐使用，影响游戏体验，破坏游戏平衡，推荐使用正常版本。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3683628770",
+      "category": "玩法机制",
+      "bucket": "玩法机制/轻松的货架op",
+      "subscriptions": 3019,
+      "lifetime_subscriptions": 3268,
+      "views": 4545,
+      "favorited": 21,
+      "file_size_mb": 0.12,
+      "updated_ts": 1773335019,
+      "updated": "2026-03-13",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 14
+    },
+    {
+      "id": "3679822233",
+      "title": "威力加强版",
+      "brief": "常规店铺的“威力加强版”，进行了大量数值修改，是”威力加强版“系列的最基础数据包。 整体难度较低，适合作为“威力加强版”系列的入门mod。 店铺Mod为独立存档，与原版数据不互通。 个人难度评级： 地图：非常简单 **表示店面构型的复杂程度** 数值：非常简单 **表示需求数值的压力程度** 节奏：较慢 **表示仅靠正常迎客的口碑升级速度** **特殊顾客和大亨等不包括在内** 以下数值得到了修改： 七个店面都在一开始就拥有原版13口碑的地面，扩建区域是原来的高台地块，但这里没有恼人的高台。 普通顾客的数量",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3679822233",
+      "category": "玩法机制",
+      "bucket": "玩法机制/威力加强",
+      "subscriptions": 755,
+      "lifetime_subscriptions": 859,
+      "views": 2012,
+      "favorited": 3,
+      "file_size_mb": 0.23,
+      "updated_ts": 1779204590,
+      "updated": "2026-05-19",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 84.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 15
+    },
+    {
+      "id": "3794330409",
+      "title": "自动迎客补货",
+      "brief": "定时自动遍历店铺迎客+ 连锁店自动进货 config.json可配置： { \\\"AutoGreetEnabled\\\": false, 默认自动迎客是否开启，可在游戏中切换 \\\"AutoRestockEnabled\\\": false, 默认自动补货是否开启，可在游戏中切换 \\\"AutoCycleStores\\\": false, 默认自动切店是否开启，可在游戏中切换 \\\"GreetCheckIntervalSec\\\": 1.0, 自动迎客间隔 ，单位秒 \\\"GreetPauseSec\\\": 360000.0, 迎客失败",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794330409",
+      "category": "玩法机制",
+      "bucket": "玩法机制/自动迎客补货",
+      "subscriptions": 501,
+      "lifetime_subscriptions": 545,
+      "views": 711,
+      "favorited": 2,
+      "file_size_mb": 0.18,
+      "updated_ts": 1788413153,
+      "updated": "2026-09-03",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config",
+          "json"
+        ]
+      },
+      "score": 83.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 16
+    },
+    {
+      "id": "3796574603",
+      "title": "多面宝石合成",
+      "brief": "",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796574603",
+      "category": "玩法机制",
+      "bucket": "玩法机制/多面宝石合成",
+      "subscriptions": 1447,
+      "lifetime_subscriptions": 1508,
+      "views": 1741,
+      "favorited": 12,
+      "file_size_mb": 0.05,
+      "updated_ts": 1788670388,
+      "updated": "2026-09-06",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 17
+    },
+    {
+      "id": "3681059521",
+      "title": "连锁加强版",
+      "brief": "复刻了七个连锁店的店面，是 “威力加强版”的连锁店版本。 一样的店面，也许也有不一样的体验。 店铺mod为独立存档，与原版数据不互通。 个人难度评级： 地图：中等 数值：简单 游戏节奏：较慢",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3681059521",
+      "category": "玩法机制",
+      "bucket": "玩法机制/连锁加强",
+      "subscriptions": 1247,
+      "lifetime_subscriptions": 1348,
+      "views": 2279,
+      "favorited": 6,
+      "file_size_mb": 0.23,
+      "updated_ts": 1779204655,
+      "updated": "2026-05-19",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 81.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 18
+    },
+    {
+      "id": "3713969864",
+      "title": "室内地面装饰自由摆放",
+      "brief": "启用后解除室内地面装饰只能放置在高台上的限制，可直接摆放在普通地板上。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3713969864",
+      "category": "玩法机制",
+      "bucket": "玩法机制/室内地面装饰自由摆放",
+      "subscriptions": 1676,
+      "lifetime_subscriptions": 1762,
+      "views": 2500,
+      "favorited": 8,
+      "file_size_mb": 0.19,
+      "updated_ts": 1777133123,
+      "updated": "2026-04-26",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 19
+    },
+    {
+      "id": "3683470683",
+      "title": "超级启动模组",
+      "brief": "超级启动模组，在第一次启动存档时给予大量资源和资金，帮助玩家更快地发展。 主要用于各种超模模组店铺。 可通过修改配置文件修改起步资源。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3683470683",
+      "category": "工具修改器",
+      "bucket": "工具修改器/超级启动模组",
+      "subscriptions": 1312,
+      "lifetime_subscriptions": 1481,
+      "views": 2485,
+      "favorited": 2,
+      "file_size_mb": 0.11,
+      "updated_ts": 1773313921,
+      "updated": "2026-03-12",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 78.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 20
+    },
+    {
+      "id": "3688389683",
+      "title": "硬核加强版",
+      "brief": "在“威力加强版”的基础上，进行了部分修改，难度大幅提升。 在这里，店铺的口碑成长非常快，面对顾客需求的快速增长，你还能轻松应对吗？ 店铺Mod为独立存档，与原版数据不互通。 个人难度评级： 地图：非常简单 数值：非常困难 节奏：非常快 基于原版“威力加强版”的修改： 店面扩张布局变化，扩张需要的金币量提高到了不可忽视的程度，最后一次扩张极其昂贵（但不是必须的）。 顾客的需求量提升非常快，并且各个需求在店铺早期就全部出现。 每波顾客人数更进一步提升，他们的需求类型也更多了。 店铺口碑需求大幅减少，特殊顾客和大",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3688389683",
+      "category": "玩法机制",
+      "bucket": "玩法机制/硬核加强",
+      "subscriptions": 406,
+      "lifetime_subscriptions": 464,
+      "views": 775,
+      "favorited": 4,
+      "file_size_mb": 0.21,
+      "updated_ts": 1779204698,
+      "updated": "2026-05-19",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 78.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 21
+    },
+    {
+      "id": "3683558642",
+      "title": "轻松的货架",
+      "brief": "适配其他mod，突破原版60级上限",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3683558642",
+      "category": "玩法机制",
+      "bucket": "玩法机制/轻松的货架",
+      "subscriptions": 1432,
+      "lifetime_subscriptions": 1651,
+      "views": 3503,
+      "favorited": 4,
+      "file_size_mb": 0.12,
+      "updated_ts": 1773332193,
+      "updated": "2026-03-13",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 22
+    },
+    {
+      "id": "3827752305",
+      "title": "时光超市全自动经营·智能布局",
+      "brief": "自动计算并应用普通迎客、挑战和大亨布局，支持口碑升级与新店自动布置；迎客补货、员工续约、财运兑换、道具使用与宝石合成全流程自动化，附20槽布局预设和游戏内说明书。开启前请核对采购参数并备份存档。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827752305",
+      "category": "工具修改器",
+      "bucket": "工具修改器/时光超市全自动经营智",
+      "subscriptions": 381,
+      "lifetime_subscriptions": 425,
+      "views": 556,
+      "favorited": 4,
+      "file_size_mb": 377.34,
+      "updated_ts": 1795505520,
+      "updated": "2026-11-24",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 77.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 23
+    },
+    {
+      "id": "3846126116",
+      "title": "理货员管理/理货员上限提升",
+      "brief": "新增理货员管理：等级每升10级理货员上限+1（基础1人）；点击下方员工列表的理货员头像即可打开管理界面，可查看全部理货员、更换顾客/贵客/大亨皮肤、修改名字（名字会显示在头顶），以及按货架类型限制每个理货员只整理哪些货架。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846126116",
+      "category": "美术立绘",
+      "bucket": "美术立绘/理货员管理理货员上限",
+      "subscriptions": 237,
+      "lifetime_subscriptions": 254,
+      "views": 283,
+      "favorited": 5,
+      "file_size_mb": 0.17,
+      "updated_ts": 1795696831,
+      "updated": "2026-11-26",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.8,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 24
+    },
+    {
+      "id": "3688423179",
+      "title": "太空店",
+      "brief": "此mod为狂欢超市太空店的复刻，去掉了吸氧机，加强了顾客需求，欢迎体验。此mod数据与本体及其它加强版不互通。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3688423179",
+      "category": "玩法机制",
+      "bucket": "玩法机制/太空店",
+      "subscriptions": 667,
+      "lifetime_subscriptions": 723,
+      "views": 1082,
+      "favorited": 4,
+      "file_size_mb": 0.34,
+      "updated_ts": 1774608323,
+      "updated": "2026-03-27",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.7,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 25
+    },
+    {
+      "id": "3763982715",
+      "title": "加强版支线一",
+      "brief": "“加强版主线一”的衍生内容。本mod建议在完成主线内容之后体验。 店铺mod为独立存档，与原版数据不互通。 个人难度评级： 地图：非常困难 数值：非常困难 节奏：无 **本mod的口碑等级完全依靠挑战推进** 主题：质朴 **相比主线章节，支线章节会有额外的挑战主题，使得挑战更加多样** 本mod完全使用“加强版主线一”的地图。地图难度较大，请谨慎挑战。 请注意，本mod店铺13口碑的需求会略高于12口碑的需求，需要扩建后重新布置。 在本mod中，你将必须完全依靠通过挑战来推进进度。 每个店铺只有15个挑战",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3763982715",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/加强版支线一",
+      "subscriptions": 87,
+      "lifetime_subscriptions": 100,
+      "views": 146,
+      "favorited": 0,
+      "file_size_mb": 0.17,
+      "updated_ts": 1789216123,
+      "updated": "2026-09-12",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "依赖"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 69.3,
+      "conflict_note": "需要前置/搭配：依赖",
+      "compatibility": "需前置",
+      "rank": 26
+    },
+    {
+      "id": "3673799386",
+      "title": "自定义店铺测试模组",
+      "brief": "测试模组，参考原版的八店地图，但是顾客和需求没有实装，仅供Mod作者们参考。注意此Mod为独立存档，与原版数据不互通。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673799386",
+      "category": "工具修改器",
+      "bucket": "工具修改器/自定义店铺测试模组",
+      "subscriptions": 325,
+      "lifetime_subscriptions": 391,
+      "views": 1417,
+      "favorited": 0,
+      "file_size_mb": 0.04,
+      "updated_ts": 1772104777,
+      "updated": "2026-02-26",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 67.6,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 27
+    },
+    {
+      "id": "3723415901",
+      "title": "ChallengeEdition",
+      "brief": "现在，普客难度=特殊顾客难度，享受游戏吧！独立存档，与原版数据不互通。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3723415901",
+      "category": "工具修改器",
+      "bucket": "工具修改器/challengee",
+      "subscriptions": 285,
+      "lifetime_subscriptions": 319,
+      "views": 904,
+      "favorited": 5,
+      "file_size_mb": 0.21,
+      "updated_ts": 1778413715,
+      "updated": "2026-05-10",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 67.4,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 28
+    },
+    {
+      "id": "3712428935",
+      "title": "新店主线1",
+      "brief": "常规店铺的“新店主线1”，进行了大量数值修改。此Mod为独立存档，与原版数据不互通。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3712428935",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/新店主线1",
+      "subscriptions": 219,
+      "lifetime_subscriptions": 246,
+      "views": 501,
+      "favorited": 1,
+      "file_size_mb": 0.56,
+      "updated_ts": 1776919273,
+      "updated": "2026-04-23",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 64.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 29
+    },
+    {
+      "id": "3854852042",
+      "title": "货架上限100级（原版曲线）",
+      "brief": "普通货架60→100级，万能货架70→100级；保留原版已有数值，后续成本、销售量和容量延续末段曲线。适用于原版普通存档。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854852042",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/货架上限100级原版",
+      "subscriptions": 45,
+      "lifetime_subscriptions": 48,
+      "views": 53,
+      "favorited": 1,
+      "file_size_mb": 2.85,
+      "updated_ts": 1797072944,
+      "updated": "2026-12-12",
+      "tags": [
+        "Store",
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 58.5,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 30
+    },
+    {
+      "id": "3854953561",
+      "title": "口碑无上限（原版成长曲线延伸）",
+      "brief": "保留原版1至13级成长过程，13级后沿各店末段经验增量继续升级；兼容现有顾客、秒客与客流增强。需重启游戏并启用。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854953561",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/口碑无上限原版成长曲",
+      "subscriptions": 39,
+      "lifetime_subscriptions": 42,
+      "views": 41,
+      "favorited": 1,
+      "file_size_mb": 2.66,
+      "updated_ts": 1797085684,
+      "updated": "2026-12-12",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.9,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 31
+    },
+    {
+      "id": "3854852185",
+      "title": "宝石上限20级（逐级合成）",
+      "brief": "容量、售货宝石开放1至20级；3个同级合成1个下一级，保留原生普通及快速合成和费用；兼容秒客Mod的10级宝石。需重启游戏加载。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854852185",
+      "category": "修复优化",
+      "bucket": "修复优化/宝石上限20级逐级合",
+      "subscriptions": 35,
+      "lifetime_subscriptions": 37,
+      "views": 33,
+      "favorited": 0,
+      "file_size_mb": 2.76,
+      "updated_ts": 1797072970,
+      "updated": "2026-12-12",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.2,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 32
+    },
+    {
+      "id": "3855558217",
+      "title": "时光超市 · 公会与排行榜",
+      "brief": "连自己的服务器：全服排行榜（口碑/等级/金币/时长）、公会创建与审批、世界与公会聊天、好友在线。按 F8 开关面板。与原版存档完全分离，不改任何原版数值。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855558217",
+      "category": "工具修改器",
+      "bucket": "工具修改器/时光超市公会与排行榜",
+      "subscriptions": 23,
+      "lifetime_subscriptions": 26,
+      "views": 39,
+      "favorited": 0,
+      "file_size_mb": 2.83,
+      "updated_ts": 1797172312,
+      "updated": "2026-12-13",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 54.3,
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 33
+    },
+    {
+      "id": "3724553203",
+      "title": "旅行路线（1期）",
+      "brief": "①本mod超市店铺层次分明，难度低进高出，玩法刺激，金币保证赚的盆满钵满，适合不同水平的人玩此mod店铺哦。此mod为独立存档，与原版数据不互通。 ②店铺结构：1-4、6-7店为常规店铺，5店为挑战店铺 ③万能货架正常使用，在超市里可以使用万能货架 ④5店最后一口地面极其昂贵，不需要扩地，5店1-11口摆法思路以及12口最终摆法请参考指南 ⑤货架最高等级为100级，单面售货量最高为1050 ⑥各店铺（5店除外）补货较为频繁，建议把货物准备充足在迎接客人，避免频繁砸店 ⑦1店各货物间的需求差距较大，建议多放奢",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3724553203",
+      "category": "玩法机制",
+      "bucket": "玩法机制/旅行路线1期",
+      "subscriptions": 193,
+      "lifetime_subscriptions": 212,
+      "views": 432,
+      "favorited": 2,
+      "file_size_mb": 0.61,
+      "updated_ts": 1778567384,
+      "updated": "2026-05-12",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 72.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 34
+    },
+    {
+      "id": "3806160645",
+      "title": "太空店挑战版",
+      "brief": "①本mod超市店铺为太空店的提升版本，难度有所提高，进行了大量数值修改。注意此Mod为独立存档，与原版数据不互通。 ②店铺为：太空之旅，传说中的七店，梦幻购物天堂；店铺均为挑战店铺 ③万能货架已禁用，在超市里无法使用万能货架 ④特殊顾客需求说明：每个店第一个特殊顾客的1-5星对应各店铺1-5口碑，第2-8个特殊顾客对应各店铺6-12口碑 ⑤大亨和特殊顾客元宝奖励丰厚 ⑥13口碑扩地价格昂贵（地不需要扩） ⑦货架最高等级为100级，单面售货量最高为1000 ⑧由于各店铺口碑需求较低，不建议使用口碑双倍/三倍卡",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806160645",
+      "category": "玩法机制",
+      "bucket": "玩法机制/太空店挑战",
+      "subscriptions": 104,
+      "lifetime_subscriptions": 115,
+      "views": 136,
+      "favorited": 0,
+      "file_size_mb": 0.21,
+      "updated_ts": 1790397956,
+      "updated": "2026-09-26",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 70.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 35
+    },
+    {
+      "id": "3846084652",
+      "title": "一键自动进货",
+      "brief": "在进货界面顶部新增自动进货面板：可设定低于多少时进货、每次进货到多少、每隔几秒检查一次，并可开启补货不消耗金币。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846084652",
+      "category": "玩法机制",
+      "bucket": "玩法机制/一键自动进货",
+      "subscriptions": 167,
+      "lifetime_subscriptions": 178,
+      "views": 194,
+      "favorited": 3,
+      "file_size_mb": 0.14,
+      "updated_ts": 1795670458,
+      "updated": "2026-11-26",
+      "tags": [
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.6,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 36
+    },
+    {
+      "id": "3815689056",
+      "title": "连锁店挑战版",
+      "brief": "①本mod超市店铺为连锁店的提升版本，难度有所提高，进行了大量数值修改。注意此Mod为独立存档，与原版数据不互通。 ②店铺结构：1-7店均为挑战店铺 ③万能货架已禁用，在超市里无法使用万能货架 ④由于各店铺解锁等级较高，请及时挑战特殊顾客，以便减少升级压力，解锁更多的店铺 ⑤大亨和特殊顾客元宝奖励丰厚 ⑥13口碑扩地价格昂贵（地不需要扩），前12口碑扩地价格通过对应挑战特殊顾客进行减免（减免100%） ⑦货架最高等级为100级，单面售货量最高为1000 ⑧由于各店铺口碑需求较高，请及时挑战特殊顾客进行口碑减",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3815689056",
+      "category": "玩法机制",
+      "bucket": "玩法机制/连锁店挑战",
+      "subscriptions": 68,
+      "lifetime_subscriptions": 76,
+      "views": 111,
+      "favorited": 1,
+      "file_size_mb": 0.43,
+      "updated_ts": 1792161514,
+      "updated": "2026-10-16",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 68.4,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 37
+    },
+    {
+      "id": "3796566189",
+      "title": "购买数量上限突破",
+      "brief": "突破购买物品 10000 数量上限，上限可在 config.json 中配置",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796566189",
+      "category": "玩法机制",
+      "bucket": "玩法机制/购买数量上限突破",
+      "subscriptions": 116,
+      "lifetime_subscriptions": 124,
+      "views": 140,
+      "favorited": 1,
+      "file_size_mb": 0.16,
+      "updated_ts": 1788668621,
+      "updated": "2026-09-06",
+      "tags": [
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config",
+          "json"
+        ]
+      },
+      "score": 62.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 38
+    },
+    {
+      "id": "3673799097",
+      "title": "测试Mod",
+      "brief": "这是一个测试Mod",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673799097",
+      "category": "玩法机制",
+      "bucket": "玩法机制/测试mod",
+      "subscriptions": 205,
+      "lifetime_subscriptions": 258,
+      "views": 1142,
+      "favorited": 0,
+      "file_size_mb": 0.09,
+      "updated_ts": 1772104727,
+      "updated": "2026-02-26",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.2,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 39
+    },
+    {
+      "id": "3854958731",
+      "title": "万象宝石（三属性·三槽通用·20级）",
+      "brief": "任意三颗同级原版宝石融合一颗同级万象宝石，种类可重复或混搭；同时拥有方向、容量、单次售货量效果，可装入任意原版宝石槽；三颗同级万象可升一级，最高20级。内置在【道具商店→宝石合成】页右上角“万象融合”。启用后重启游戏生效。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854958731",
+      "category": "玩法机制",
+      "bucket": "玩法机制/万象宝石三属性三槽通",
+      "subscriptions": 40,
+      "lifetime_subscriptions": 41,
+      "views": 42,
+      "favorited": 1,
+      "file_size_mb": 3.55,
+      "updated_ts": 1797086285,
+      "updated": "2026-12-12",
+      "tags": [
+        "Store",
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.3,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 40
+    },
+    {
+      "id": "3854837927",
+      "title": "白领收银员10星（原版成长扩展）",
+      "brief": "白领收银员开放6至10星，10星符合条件结算必触发，单次道具数量默认2倍，可在config.ini设置1至100倍。原生人才市场、合同期限、道具池保留。升级后完全退出重启；卸载前解雇高星员工并刷新人才市场。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854837927",
+      "category": "玩法机制",
+      "bucket": "玩法机制/白领收银员10星原版",
+      "subscriptions": 34,
+      "lifetime_subscriptions": 37,
+      "views": 40,
+      "favorited": 1,
+      "file_size_mb": 2.76,
+      "updated_ts": 1797073010,
+      "updated": "2026-12-12",
+      "tags": [
+        "Store"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 57.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 41
+    },
+    {
+      "id": "3854852318",
+      "title": "客流消费增强（购买与产出联动）",
+      "brief": "默认单客购买量3倍、每批迎客人数2倍并联动货架与收益；普通客人每轮第一次实际买到商品有10%概率掉1元宝。概率/数量可配置，支持原版与当前秒客Mod。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854852318",
+      "category": "玩法机制",
+      "bucket": "玩法机制/客流消费增强购买与产",
+      "subscriptions": 36,
+      "lifetime_subscriptions": 39,
+      "views": 38,
+      "favorited": 0,
+      "file_size_mb": 2.85,
+      "updated_ts": 1797072988,
+      "updated": "2026-12-12",
+      "tags": [
+        "Store",
+        "Balance"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.0,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 42
+    },
+    {
+      "id": "3854957939",
+      "title": "道具置换与特殊揽客卡",
+      "brief": "回收闲置道具获得独立置换经验、兑换其他道具；特殊揽客卡招来10位特殊客人，每位实际购物后支付10元宝。内置在【道具商店】新增的“道具置换”标签页。启用后需完整重启；存有置换经验和卡时应持续启用。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854957939",
+      "category": "玩法机制",
+      "bucket": "玩法机制/道具置换与特殊揽客卡",
+      "subscriptions": 28,
+      "lifetime_subscriptions": 29,
+      "views": 30,
+      "favorited": 0,
+      "file_size_mb": 2.83,
+      "updated_ts": 1797086084,
+      "updated": "2026-12-12",
+      "tags": [
+        "Store",
+        "Utility"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.9,
+      "reason": "玩法机制 配额已满",
+      "conflict_note": "与其他桶无重叠，可共存",
+      "compatibility": "可共存",
+      "rank": 43
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# 统一指挥2 · 15 个模组订阅清单
+# 格式：序号 | 名称 | 订阅数 | 链接
+
+ 1 | 简体中文翻译（优化版） | 2072 | https://steamcommunity.com/sharedfiles/filedetails/?id=3742542328
+ 2 | Japanese Translation Mod | 1557 | https://steamcommunity.com/sharedfiles/filedetails/?id=1909253958
+ 3 | UOC2 Save System Overhaul（自动存档与关卡内读档增强） | 195 | https://steamcommunity.com/sharedfiles/filedetails/?id=3765781906
+ 4 | Recruit Difficulty | 3575 | https://steamcommunity.com/sharedfiles/filedetails/?id=2070533191
+ 5 | Actual Outcome Preview | 170 | https://steamcommunity.com/sharedfiles/filedetails/?id=3828750308
+ 6 | French Translation Mod | 794 | https://steamcommunity.com/sharedfiles/filedetails/?id=2264849316
+ 7 | More Turns | 2201 | https://steamcommunity.com/sharedfiles/filedetails/?id=3370482835
+ 8 | 完全体德军 | 449 | https://steamcommunity.com/sharedfiles/filedetails/?id=3696265273
+ 9 | Undo Everything | 106 | https://steamcommunity.com/sharedfiles/filedetails/?id=3853229515
+10 | 升级 / 降级单位 Unit Upgrade & Downgrade（通用补丁） | 55 | https://steamcommunity.com/sharedfiles/filedetails/?id=3844310557
+11 | Operation Konrad-Axis scenario(outdated) | 547 | https://steamcommunity.com/sharedfiles/filedetails/?id=2100683475
+12 | UoC2 Save Editor (Standalone Tool) | 115 | https://steamcommunity.com/sharedfiles/filedetails/?id=3848469654
+13 | Arsenal of Destruction | 320 | https://steamcommunity.com/sharedfiles/filedetails/?id=3589460268
+14 | 长津湖战役 Chosin Reservoir 1950 | 39 | https://steamcommunity.com/sharedfiles/filedetails/?id=3835382157
+15 | Dnieper 43 | 619 | https://steamcommunity.com/sharedfiles/filedetails/?id=3025149104

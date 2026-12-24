@@ -1,0 +1,5246 @@
+{
+  "game": {
+    "name": "破门而入行动小队",
+    "appid": 686200
+  },
+  "generated_at": "2026-12-24 12:52:56",
+  "count": 200,
+  "mods": [
+    {
+      "id": "1984718436",
+      "title": "Siege - Mad House",
+      "brief": "«Rainbow Six Siege Pack» Based on the map «House: Mad House» (Halloween Event) from the Rainbow Six Siege. За основу взята карта «Дом: Безумный дом» (Halloween Event) из Rainbow 6 Siege. Recommended mods / Рекомендуемые моды: Music - Always Halloween • «Ra",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1984718436",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegemadho",
+      "subscriptions": 7833,
+      "lifetime_subscriptions": 10526,
+      "views": 4990,
+      "favorited": 138,
+      "file_size_mb": 0.31,
+      "updated_ts": 1737907873,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1571754830",
+      "title": "Heavy Armaments [BROKEN, SEE DESCRIPTION!]",
+      "brief": "THIS MOD IS NO LONGER BEING WORKED ON (11/27/18) — THIS MOD IS BROKEN AND WILL PROBABLY CRASH YOUR GAME. THIS MOD HAS BEEN UPDATED BY DARKLY77 TO WORK WITH THE CURRENT VERSION OF THIS GAME: https://steamcommunity.com/sharedfiles/filedetails/?id=1967754594\\u002",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1571754830",
+      "category": "玩法机制",
+      "bucket": "玩法机制/heavyarmam",
+      "subscriptions": 1969,
+      "lifetime_subscriptions": 3900,
+      "views": 8543,
+      "favorited": 65,
+      "file_size_mb": 0.34,
+      "updated_ts": 1543195809,
+      "updated": "2018-11-26",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2831312856",
+      "title": "Siege - Hereford Base Rework",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2831312856",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeheref",
+      "subscriptions": 2383,
+      "lifetime_subscriptions": 3257,
+      "views": 2312,
+      "favorited": 41,
+      "file_size_mb": 1.12,
+      "updated_ts": 1737908494,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2897561579",
+      "title": "Siege - Tower",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2897561579",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegetower",
+      "subscriptions": 2454,
+      "lifetime_subscriptions": 3235,
+      "views": 1724,
+      "favorited": 41,
+      "file_size_mb": 0.55,
+      "updated_ts": 1737909305,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2877217044",
+      "title": "Hitman - Invitation to a Party",
+      "brief": "Based on the maps: «St. Petersburg Stakeout», «Kirov Park Meeting», «Tubeway Torpedo», «Invitation to a Party», «Redemption at Gontranno» \\u0026 «Curtains Down» from the HITMAN series. За основу взяты карты: «Преследование в Санкт-Петербурге», «Встреча в парке",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2877217044",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hitmaninvi",
+      "subscriptions": 2161,
+      "lifetime_subscriptions": 2903,
+      "views": 2128,
+      "favorited": 40,
+      "file_size_mb": 1.04,
+      "updated_ts": 1738850946,
+      "updated": "2025-02-06",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2882738225",
+      "title": "Siege - Doktor's Curse",
+      "brief": "Based on the map «Theme park: Doktor's Curse» from the Rainbow Six Siege. За основу взята карта «Лунапарк: Проклятие доктора» из Rainbow 6 Siege. Recommended mods / Рекомендуемые моды: Music - Always Halloween Previous map: R6 Siege - Skycraper Next map: R",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2882738225",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegedokto",
+      "subscriptions": 2254,
+      "lifetime_subscriptions": 3016,
+      "views": 1830,
+      "favorited": 43,
+      "file_size_mb": 1.2,
+      "updated_ts": 1737907924,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2874081595",
+      "title": "Siege - Border",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2874081595",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeborde",
+      "subscriptions": 2357,
+      "lifetime_subscriptions": 3176,
+      "views": 1297,
+      "favorited": 48,
+      "file_size_mb": 1.01,
+      "updated_ts": 1737909029,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1713655389",
+      "title": "Weapons Remplacement",
+      "brief": "replace weapons for assault and recon class . Assault class : MP5A3 = SR3M M4A1 = AK-12 UMP45 = ASh-12.7 P90 = AK-74u MCX300 = OTs-14 Recon class : MP9 = PP19 UZI = SR2M MP7 = PP91 CBJ65 = PP2000 MP5SD = AS-VAL заменить оружие для штурма и разведки класса.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1713655389",
+      "category": "玩法机制",
+      "bucket": "玩法机制/weaponsrem",
+      "subscriptions": 1799,
+      "lifetime_subscriptions": 3269,
+      "views": 7230,
+      "favorited": 123,
+      "file_size_mb": 0.68,
+      "updated_ts": 1555352061,
+      "updated": "2019-04-16",
+      "tags": [
+        "Russian ",
+        " weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2883163428",
+      "title": "Siege - House Rework",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2883163428",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegehouse",
+      "subscriptions": 2310,
+      "lifetime_subscriptions": 3074,
+      "views": 1379,
+      "favorited": 32,
+      "file_size_mb": 1.07,
+      "updated_ts": 1737908387,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2900019793",
+      "title": "Siege - Villa",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2900019793",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegevilla",
+      "subscriptions": 2284,
+      "lifetime_subscriptions": 3016,
+      "views": 1301,
+      "favorited": 35,
+      "file_size_mb": 0.83,
+      "updated_ts": 1737909374,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2906825979",
+      "title": "Siege - Fortress",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2906825979",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegefortr",
+      "subscriptions": 2158,
+      "lifetime_subscriptions": 2856,
+      "views": 1363,
+      "favorited": 40,
+      "file_size_mb": 0.88,
+      "updated_ts": 1737909433,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2893292886",
+      "title": "Siege - Theme park",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2893292886",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegetheme",
+      "subscriptions": 2248,
+      "lifetime_subscriptions": 2963,
+      "views": 1207,
+      "favorited": 32,
+      "file_size_mb": 1.1,
+      "updated_ts": 1737909252,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3027245233",
+      "title": "Siege - Emerald Plains",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3027245233",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegeemera",
+      "subscriptions": 1751,
+      "lifetime_subscriptions": 2268,
+      "views": 2068,
+      "favorited": 40,
+      "file_size_mb": 0.97,
+      "updated_ts": 1737909557,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 74.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3420910923",
+      "title": "Hitman - Death on the Mississippi",
+      "brief": "Based on the map: «Death on the Mississippi» from the HITMAN series. За основу взята карта: «Смерть на Миссисипи» из серии HITMAN. Recommended mods / Рекомендуемые моды: «Rainbow Six Siege Pack» Other Hitman maps",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3420910923",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hitmandeat",
+      "subscriptions": 1145,
+      "lifetime_subscriptions": 1387,
+      "views": 1474,
+      "favorited": 24,
+      "file_size_mb": 1.46,
+      "updated_ts": 1750589948,
+      "updated": "2025-06-22",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 74.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2889792025",
+      "title": "DKAS Doom Guy",
+      "brief": "He slayed in Hell, now he's here to clean the mean streets of Nowhere City, USA NOTE! This does not work right now, but I still have it up so people who are helping me can look at it! I will get this mod working at some point, but I am having some trouble",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889792025",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dkasdoomgu",
+      "subscriptions": 1358,
+      "lifetime_subscriptions": 1912,
+      "views": 4296,
+      "favorited": 37,
+      "file_size_mb": 2.18,
+      "updated_ts": 1676612214,
+      "updated": "2023-02-17",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3691734037",
+      "title": "Pound Sign 1:Nowhere Is Peaceful",
+      "brief": "It's very absurd. At first, it was just a small mod on Android which time I had nothing to do, but later it became bigger and bigger. Update 20+ weapons, more terrifying terrorists, and neta for 3 games. If you dont want to fight, use “StringNotFound” all",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3691734037",
+      "category": "玩法机制",
+      "bucket": "玩法机制/poundsign1",
+      "subscriptions": 181,
+      "lifetime_subscriptions": 275,
+      "views": 619,
+      "favorited": 16,
+      "file_size_mb": 62.58,
+      "updated_ts": 1776840993,
+      "updated": "2026-04-22",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Weapons",
+        "Interface"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3401329487",
+      "title": "Siege - Nighthaven Labs",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3401329487",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegenight",
+      "subscriptions": 1119,
+      "lifetime_subscriptions": 1433,
+      "views": 1870,
+      "favorited": 24,
+      "file_size_mb": 1.01,
+      "updated_ts": 1737909607,
+      "updated": "2025-01-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637062328",
+      "title": "doorkickers exp farm",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637062328",
+      "category": "玩法机制",
+      "bucket": "玩法机制/doorkicker",
+      "subscriptions": 3730,
+      "lifetime_subscriptions": 5352,
+      "views": 6329,
+      "favorited": 102,
+      "file_size_mb": 0.03,
+      "updated_ts": 1635183011,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1699854761",
+      "title": "FARMING",
+      "brief": "Well...for all of you looking for some free XP",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1699854761",
+      "category": "玩法机制",
+      "bucket": "玩法机制/farming",
+      "subscriptions": 3325,
+      "lifetime_subscriptions": 4795,
+      "views": 4664,
+      "favorited": 65,
+      "file_size_mb": 0.05,
+      "updated_ts": 1554054959,
+      "updated": "2019-04-01",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1982828060",
+      "title": "Police station",
+      "brief": "Задачи: 1) отбейте атаку террористов 2) спасите свидетеля 3) выясните, что произошло в участке",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1982828060",
+      "category": "玩法机制",
+      "bucket": "玩法机制/policestat",
+      "subscriptions": 2550,
+      "lifetime_subscriptions": 3636,
+      "views": 3666,
+      "favorited": 79,
+      "file_size_mb": 0.04,
+      "updated_ts": 1580309059,
+      "updated": "2020-01-29",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3249863359",
+      "title": "ZERO - Assaulter Replacer",
+      "brief": "ABOUT Zero is a NULL who served in the Cromag War as an ally to New Mecca alongside another NULL, Fifteen. As part of the program, he was administered the experimental drug Chronos, which gave him incredible precognitive abilities allowing him to predict e",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3249863359",
+      "category": "玩法机制",
+      "bucket": "玩法机制/zeroassaul",
+      "subscriptions": 979,
+      "lifetime_subscriptions": 1331,
+      "views": 3113,
+      "favorited": 61,
+      "file_size_mb": 1.01,
+      "updated_ts": 1716114371,
+      "updated": "2024-05-19",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Interface",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2716828178",
+      "title": "Kavinsky - Roadgame (MUSIC)",
+      "brief": "RESTART YOUR GAME AFTER ENABLING THIS MOD 启用此MOD后重新启动游戏 このMODを有効にした後、ゲームを再開してください ПЕРЕЗАГРУЗИТЕ ИГРУ ДЛЯ АКТИВАЦИИ ДАННОГО МОДА ------------------------------------------------------------------------------------------------------ You can only activate one",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2716828178",
+      "category": "玩法机制",
+      "bucket": "玩法机制/kavinskyro",
+      "subscriptions": 1251,
+      "lifetime_subscriptions": 2083,
+      "views": 1106,
+      "favorited": 24,
+      "file_size_mb": 151.81,
+      "updated_ts": 1641991078,
+      "updated": "2022-01-12",
+      "tags": [
+        "Music",
+        " Sounds"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2481637686",
+      "title": "Inverted Color Palette (PT/EN)",
+      "brief": "PT: Inverte a paleta de cores player 1/player 2 (em jogo e no menu). \\\"Mas já não tem um mod que faz isso\\\" - Sim, mas não faz a mudança completa, apenas muda no jogo, no menu não. EN (Google Translate): Inverts the player 1/player 2 color palettes (in-game",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2481637686",
+      "category": "玩法机制",
+      "bucket": "玩法机制/invertedco",
+      "subscriptions": 860,
+      "lifetime_subscriptions": 1417,
+      "views": 4589,
+      "favorited": 46,
+      "file_size_mb": 1.79,
+      "updated_ts": 1620527207,
+      "updated": "2021-05-09",
+      "tags": [
+        "Interface",
+        " Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3413089195",
+      "title": "Siege - Lair",
+      "brief": "«FULL Rainbow Six Siege Pack» If you are subscribed to the \\\"Rainbow Six Siege Pack\\\", please unsubscribe from this map. 如果您订阅了《Rainbow Six Siege Pack》，请取消订阅此卡。 「Rainbow Six Siege Pack」に加入している場合は、このカードを退会してください。 Если вы подписаны на \\\"Rainbow Six Siege Pack\\\",",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3413089195",
+      "category": "玩法机制",
+      "bucket": "玩法机制/siegelair",
+      "subscriptions": 844,
+      "lifetime_subscriptions": 1081,
+      "views": 1103,
+      "favorited": 15,
+      "file_size_mb": 0.97,
+      "updated_ts": 1740405471,
+      "updated": "2025-02-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2071112080",
+      "title": "2B for Ferbie (V2)",
+      "brief": "(Requires Restart) Replaces FBI Agent Ferbie with 2B (This is a reupload, old mod is broken lol fml right?)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2071112080",
+      "category": "玩法机制",
+      "bucket": "玩法机制/2bforferbi",
+      "subscriptions": 1772,
+      "lifetime_subscriptions": 3442,
+      "views": 5833,
+      "favorited": 109,
+      "file_size_mb": 2.38,
+      "updated_ts": 1587630069,
+      "updated": "2020-04-23",
+      "tags": [
+        "Characters",
+        "Sounds"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 69.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1571075007",
+      "title": "Super Door Kicker Brothers 01/01",
+      "brief": "Its A me... Breacher... Little Preview to a few of my maps wich i will build :) You still need to subscribe to the Super Door Kicker Bothers Tileset in the workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1571075007",
+      "category": "玩法机制",
+      "bucket": "玩法机制/superdoork",
+      "subscriptions": 1525,
+      "lifetime_subscriptions": 2433,
+      "views": 2592,
+      "favorited": 27,
+      "file_size_mb": 0.12,
+      "updated_ts": 1542895510,
+      "updated": "2018-11-22",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2437880141",
+      "title": "EXP FARM",
+      "brief": "This map give you a lot of exp (max your character)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2437880141",
+      "category": "玩法机制",
+      "bucket": "玩法机制/expfarm",
+      "subscriptions": 2357,
+      "lifetime_subscriptions": 3462,
+      "views": 5082,
+      "favorited": 52,
+      "file_size_mb": 0.02,
+      "updated_ts": 1616879006,
+      "updated": "2021-03-28",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Interface",
+        "Weapons",
+        "Translations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2947858168",
+      "title": "Exp Farm",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2947858168",
+      "category": "玩法机制",
+      "bucket": "玩法机制/expfarm",
+      "subscriptions": 2853,
+      "lifetime_subscriptions": 3728,
+      "views": 4749,
+      "favorited": 55,
+      "file_size_mb": 0.03,
+      "updated_ts": 1679005164,
+      "updated": "2023-03-17",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1967437325",
+      "title": "Cheat - Extended Twinkie",
+      "brief": "Increase the duration of ODG's Twinkie to 14s. A slightly shorter (12s) version of this mod, with a new custom sound, is included in REBALANCE Instructions Enable from the Workshop menu in-game. RESTART YOUR GAME AFTER ENABLING. Conflicts Will conflict wit",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1967437325",
+      "category": "玩法机制",
+      "bucket": "玩法机制/cheatexten",
+      "subscriptions": 784,
+      "lifetime_subscriptions": 1336,
+      "views": 1911,
+      "favorited": 37,
+      "file_size_mb": 0.19,
+      "updated_ts": 1580065190,
+      "updated": "2020-01-27",
+      "tags": [
+        "Cheats",
+        "Weapons",
+        "Gear"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1748408555",
+      "title": "Verbaly Abusive Grandma",
+      "brief": "me and yotisheno recorded angry and mean words and now the grandma says them lol lol --- Join the Door Kickers: Action Squad community discord server! https://discord.gg/Pfqrdnj",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1748408555",
+      "category": "玩法机制",
+      "bucket": "玩法机制/verbalyabu",
+      "subscriptions": 1065,
+      "lifetime_subscriptions": 1640,
+      "views": 3393,
+      "favorited": 37,
+      "file_size_mb": 0.46,
+      "updated_ts": 1558496487,
+      "updated": "2019-05-22",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1980522551",
+      "title": "Level Pack - REBALANCE Compatible",
+      "brief": "This version of Level Pack is compatible with REBALANCE. It will not work without it. The setup process is the same. If you've already added the symlink for the main Level Pack, you don't have to do it again. Full details \\u0026 setup instructions in the origi",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1980522551",
+      "category": "玩法机制",
+      "bucket": "玩法机制/levelpackr",
+      "subscriptions": 611,
+      "lifetime_subscriptions": 1251,
+      "views": 2680,
+      "favorited": 49,
+      "file_size_mb": 0.15,
+      "updated_ts": 1594851966,
+      "updated": "2020-07-16",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1715626897",
+      "title": "Swedish Police Assaulter Skin",
+      "brief": "This mod doesn't work in the current update, sorry fellas. I'll get around to making it compatible but its really tedious so no promises. NEWLY ADDED: Menu and title skin reskins (see screenshots), gave player 2 the same skin and portraits. NOTE: After act",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1715626897",
+      "category": "玩法机制",
+      "bucket": "玩法机制/swedishpol",
+      "subscriptions": 599,
+      "lifetime_subscriptions": 973,
+      "views": 2637,
+      "favorited": 26,
+      "file_size_mb": 2.13,
+      "updated_ts": 1557194205,
+      "updated": "2019-05-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3434206891",
+      "title": "Richmond Level 3",
+      "brief": "It all comes down to this. The last informant you rescued revealed the location of JJ’s secure hideout. However, he entrusted the keys to his fortress to his two bosses: Fireproof Flannigan, a man teeming with flames, and the Tunneler, a master of the dung",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3434206891",
+      "category": "玩法机制",
+      "bucket": "玩法机制/richmondle",
+      "subscriptions": 491,
+      "lifetime_subscriptions": 598,
+      "views": 893,
+      "favorited": 11,
+      "file_size_mb": 0.05,
+      "updated_ts": 1741732532,
+      "updated": "2025-03-12",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1644755950",
+      "title": "Mansion",
+      "brief": "My first attempt of making levels",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1644755950",
+      "category": "玩法机制",
+      "bucket": "玩法机制/mansion",
+      "subscriptions": 2131,
+      "lifetime_subscriptions": 3018,
+      "views": 2429,
+      "favorited": 43,
+      "file_size_mb": 0.95,
+      "updated_ts": 1549273372,
+      "updated": "2019-02-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2625936576",
+      "title": "hell2.0",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2625936576",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hell20",
+      "subscriptions": 1636,
+      "lifetime_subscriptions": 2554,
+      "views": 6384,
+      "favorited": 47,
+      "file_size_mb": 0.1,
+      "updated_ts": 1634004919,
+      "updated": "2021-10-12",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2056448745",
+      "title": "The Humble Abode | Level",
+      "brief": "A call has been received by your S.W.A.T unit. Granny Gwendolyn's family home has been taken by gangsters (old friends of hers that she used to make deals with when she worked in the city's criminal underbelly). Her latest deal has put a large bounty on he",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2056448745",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thehumblea",
+      "subscriptions": 594,
+      "lifetime_subscriptions": 869,
+      "views": 1102,
+      "favorited": 14,
+      "file_size_mb": 0.3,
+      "updated_ts": 1586749282,
+      "updated": "2020-04-13",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3080337858",
+      "title": "juan squad beta",
+      "brief": "son juegos de valve q me gustaron team fortress , left 4 dead y próximamente half life . quiero dejar algo en claro este mod quería hacerlo desde 2021 y bueno al fin lo logre quiero dejar en claro gracias el grupo de crys por apoyarme tambien hice un grupo",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3080337858",
+      "category": "玩法机制",
+      "bucket": "玩法机制/juansquadb",
+      "subscriptions": 462,
+      "lifetime_subscriptions": 644,
+      "views": 2814,
+      "favorited": 28,
+      "file_size_mb": 3.85,
+      "updated_ts": 1710379041,
+      "updated": "2024-03-14",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1705077937",
+      "title": "Classic Menu",
+      "brief": "I cobbled this together in less than an hour, help Replaces the main menu with a recreation of the original Door Kickers menu. Not compatible with mods that change menus.png, such as character portrait mods or weapon addition mods. EDIT 2019-04-08: Somehow",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1705077937",
+      "category": "玩法机制",
+      "bucket": "玩法机制/classicmen",
+      "subscriptions": 481,
+      "lifetime_subscriptions": 802,
+      "views": 1738,
+      "favorited": 33,
+      "file_size_mb": 1.2,
+      "updated_ts": 1577046968,
+      "updated": "2019-12-23",
+      "tags": [
+        "Menus"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3433689838",
+      "title": "Richmond Level 2",
+      "brief": "You have found the drop point into the tunnel network in the slums of Richmond. It is time to dive in and muff down... on crime! Your informant has provided the location of JJ’s tunnel network. She warned you it’s a dark, winding path filled with monstrous",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3433689838",
+      "category": "玩法机制",
+      "bucket": "玩法机制/richmondle",
+      "subscriptions": 435,
+      "lifetime_subscriptions": 528,
+      "views": 553,
+      "favorited": 9,
+      "file_size_mb": 0.05,
+      "updated_ts": 1741733128,
+      "updated": "2025-03-12",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2503062136",
+      "title": "office raid",
+      "brief": "first level i made and there are still a few bugs like the fact that all cars are replaced by green bikes if you know how to fix that please tell me",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2503062136",
+      "category": "修复优化",
+      "bucket": "修复优化/officeraid",
+      "subscriptions": 692,
+      "lifetime_subscriptions": 1047,
+      "views": 2802,
+      "favorited": 22,
+      "file_size_mb": 0.01,
+      "updated_ts": 1622417586,
+      "updated": "2021-05-31",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.3,
+      "reason": "修复优化 配额已满"
+    },
+    {
+      "id": "3433626608",
+      "title": "Richmond Level 1",
+      "brief": "The streets run red with the blood of innocent victims. It's time to strap up and strap on... Justice! You’re pursuing the crime lord JJ, a ruthless criminal who runs an underground network. You’ve heard there’s a hostage who knows the location of his tunn",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3433626608",
+      "category": "音效音乐",
+      "bucket": "音效音乐/richmondle",
+      "subscriptions": 397,
+      "lifetime_subscriptions": 485,
+      "views": 591,
+      "favorited": 8,
+      "file_size_mb": 0.05,
+      "updated_ts": 1740415733,
+      "updated": "2025-02-25",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.2,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "1595758724",
+      "title": "Heating up the Night - Achievement Unlocker",
+      "brief": "Just shoot the barrel and quickly kick it into the hole",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1595758724",
+      "category": "玩法机制",
+      "bucket": "玩法机制/heatingupt",
+      "subscriptions": 1265,
+      "lifetime_subscriptions": 2050,
+      "views": 2049,
+      "favorited": 23,
+      "file_size_mb": 0.02,
+      "updated_ts": 1545330550,
+      "updated": "2018-12-21",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1596114695",
+      "title": "EXP FARM",
+      "brief": "Bad guys to kill and hostages to save",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1596114695",
+      "category": "音效音乐",
+      "bucket": "音效音乐/expfarm",
+      "subscriptions": 1423,
+      "lifetime_subscriptions": 2209,
+      "views": 1708,
+      "favorited": 19,
+      "file_size_mb": 0.04,
+      "updated_ts": 1545328466,
+      "updated": "2018-12-21",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.8,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "1968516872",
+      "title": "Palette Swap",
+      "brief": "Swaps the skins for player 1 and 2. Good if you mainly play single player. Doesn't change character select sprites, to avoid conflicts with other mods. Files Changed media/levels/data/actors0.png media/levels/data/actors0_skin1.png Other Mods View my other",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1968516872",
+      "category": "玩法机制",
+      "bucket": "玩法机制/paletteswa",
+      "subscriptions": 383,
+      "lifetime_subscriptions": 658,
+      "views": 1674,
+      "favorited": 23,
+      "file_size_mb": 0.75,
+      "updated_ts": 1578959149,
+      "updated": "2020-01-14",
+      "tags": [
+        "Interface"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1939426896",
+      "title": "L4D Zoey - Agent Fergie Replacer",
+      "brief": "This mod replaces Agent Fergie with Zoey from Left 4 Dead. As well as reworking the sprite sheet I replaced the sound files and updated the sprites for Agent Fergies special weapons, making the pistols look just like M1911's. Somewhat... If you squint... A",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1939426896",
+      "category": "玩法机制",
+      "bucket": "玩法机制/l4dzoeyage",
+      "subscriptions": 424,
+      "lifetime_subscriptions": 782,
+      "views": 1067,
+      "favorited": 35,
+      "file_size_mb": 1.63,
+      "updated_ts": 1576636127,
+      "updated": "2019-12-18",
+      "tags": [
+        " Game Changer",
+        " Sound",
+        "Sprites",
+        " Textures",
+        " Left 4 Dead"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2149478514",
+      "title": "Big Boss for Recon (Voice+)",
+      "brief": "(Requires Restart) Replaces Recon with Big Boss Originally Created by author Main 2B. https://steamcommunity.com/sharedfiles/filedetails/?id=2071764567 Edited to add more quotes from Solid Snake. Repacked/uploaded for easy use. This mod will be taken down",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2149478514",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bigbossfor",
+      "subscriptions": 384,
+      "lifetime_subscriptions": 761,
+      "views": 1516,
+      "favorited": 48,
+      "file_size_mb": 3.03,
+      "updated_ts": 1593605193,
+      "updated": "2020-07-01",
+      "tags": [
+        "Characters",
+        " Sounds"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 62.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1968545614",
+      "title": "Quality of Life Tweaks",
+      "brief": "Update: Improved \\u0026 expanded in Rebalance Minor quality of life changes. Mainly fixes text that that's confusing or unclear. Especially helpful to new players. Changes Assaulter - Mag Ready now mentions 10 second cooldown Breacher - \\\"Recoil\\\" skill branch",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1968545614",
+      "category": "玩法机制",
+      "bucket": "玩法机制/qualityofl",
+      "subscriptions": 330,
+      "lifetime_subscriptions": 614,
+      "views": 2353,
+      "favorited": 28,
+      "file_size_mb": 0.05,
+      "updated_ts": 1578962605,
+      "updated": "2020-01-14",
+      "tags": [
+        "Interface"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3404522270",
+      "title": "Dark Clubbing Electro Mix",
+      "brief": "RESTART YOUR GAME AFTER ENABLING THIS MOD 启用此MOD后重新启动游戏 このMODを有効にした後、ゲームを再開してください ПЕРЕЗАГРУЗИТЕ ИГРУ ДЛЯ АКТИВАЦИИ ДАННОГО МОДА ------------------------------------------------------------------------------------------------------ You can only activate one",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3404522270",
+      "category": "玩法机制",
+      "bucket": "玩法机制/darkclubbi",
+      "subscriptions": 378,
+      "lifetime_subscriptions": 554,
+      "views": 1011,
+      "favorited": 13,
+      "file_size_mb": 47.88,
+      "updated_ts": 1736517503,
+      "updated": "2025-01-10",
+      "tags": [
+        "Music"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1567317987",
+      "title": "Knock Knock Knocking on Breachers Door!",
+      "brief": "Mama put my Doors to the ground. I cant close them anymore!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1567317987",
+      "category": "玩法机制",
+      "bucket": "玩法机制/knockknock",
+      "subscriptions": 1095,
+      "lifetime_subscriptions": 1636,
+      "views": 2327,
+      "favorited": 14,
+      "file_size_mb": 0.01,
+      "updated_ts": 1542478028,
+      "updated": "2018-11-18",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2399305546",
+      "title": "Deathridge",
+      "brief": "Special clearing operation on Bridge, with new name Deathridge for Expert operators",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2399305546",
+      "category": "玩法机制",
+      "bucket": "玩法机制/deathridge",
+      "subscriptions": 988,
+      "lifetime_subscriptions": 1400,
+      "views": 1746,
+      "favorited": 25,
+      "file_size_mb": 0.5,
+      "updated_ts": 1613605959,
+      "updated": "2021-02-18",
+      "tags": [
+        "Levels",
+        "Enemies",
+        " Map",
+        " Expert"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1944817809",
+      "title": "L4D Francis - Breacher Replacer",
+      "brief": "This mod replaces the Breacher with Francis from Left 4 Dead. As well as reworking the sprite sheet I replaced the sound files and updated the sprites for the Breacher's special weapons, making the breaching saw look like the chainsaw from L4D2 and the Dra",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1944817809",
+      "category": "玩法机制",
+      "bucket": "玩法机制/l4dfrancis",
+      "subscriptions": 411,
+      "lifetime_subscriptions": 740,
+      "views": 886,
+      "favorited": 35,
+      "file_size_mb": 2.07,
+      "updated_ts": 1577294714,
+      "updated": "2019-12-26",
+      "tags": [
+        "Game Changer",
+        " Sprites",
+        " Sound",
+        " Left 4 Dead"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1630735524",
+      "title": "kill Rats",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1630735524",
+      "category": "玩法机制",
+      "bucket": "玩法机制/killrats",
+      "subscriptions": 1225,
+      "lifetime_subscriptions": 1908,
+      "views": 3247,
+      "favorited": 21,
+      "file_size_mb": 0.01,
+      "updated_ts": 1548014515,
+      "updated": "2019-01-21",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1714340153",
+      "title": "German SEK Skin",
+      "brief": "Attack your Enemy with your armor based on the Color of the German SEK",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1714340153",
+      "category": "玩法机制",
+      "bucket": "玩法机制/germanseks",
+      "subscriptions": 793,
+      "lifetime_subscriptions": 1321,
+      "views": 4123,
+      "favorited": 37,
+      "file_size_mb": 1.07,
+      "updated_ts": 1555429757,
+      "updated": "2019-04-16",
+      "tags": [
+        "Playermodel",
+        "skin"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3762795953",
+      "title": "Above The City",
+      "brief": "Level 7 Of Chapter 2 Knock Knock, Boom!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3762795953",
+      "category": "玩法机制",
+      "bucket": "玩法机制/abovetheci",
+      "subscriptions": 97,
+      "lifetime_subscriptions": 128,
+      "views": 490,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1783802141,
+      "updated": "2026-07-12",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1571082930",
+      "title": "Super Door Kicker Brothers Tileset",
+      "brief": "Tileset so that the SDKB level works",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1571082930",
+      "category": "玩法机制",
+      "bucket": "玩法机制/superdoork",
+      "subscriptions": 1168,
+      "lifetime_subscriptions": 1853,
+      "views": 1546,
+      "favorited": 18,
+      "file_size_mb": 0.12,
+      "updated_ts": 1542914225,
+      "updated": "2018-11-23",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1804807792",
+      "title": "LEVEL UP 15 FARM EXP",
+      "brief": "Ultimate farming exp 15 level in one round !!!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1804807792",
+      "category": "玩法机制",
+      "bucket": "玩法机制/levelup15f",
+      "subscriptions": 1047,
+      "lifetime_subscriptions": 1510,
+      "views": 1848,
+      "favorited": 16,
+      "file_size_mb": 0.04,
+      "updated_ts": 1563197847,
+      "updated": "2019-07-15",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1574788292",
+      "title": "End of the road",
+      "brief": "A long road with a house at the end",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1574788292",
+      "category": "玩法机制",
+      "bucket": "玩法机制/endofthero",
+      "subscriptions": 1091,
+      "lifetime_subscriptions": 1551,
+      "views": 1598,
+      "favorited": 20,
+      "file_size_mb": 0.01,
+      "updated_ts": 1543184287,
+      "updated": "2018-11-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1883267711",
+      "title": "Door Shooter",
+      "brief": "RESTART YOUR GAME AFTER ENABLING THIS MOD Alien Shooter(+The Experiment DLC track), Alien Shooter 2 - Conscription Main Menu themes: AS Action Theme 2/3, AS2C Action 3/11. Halloween theme: AS2C Action 9/11. In-game themes: Alien Shooter 2 Action 1/11, 2/11",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1883267711",
+      "category": "玩法机制",
+      "bucket": "玩法机制/doorshoote",
+      "subscriptions": 279,
+      "lifetime_subscriptions": 459,
+      "views": 1748,
+      "favorited": 10,
+      "file_size_mb": 39.61,
+      "updated_ts": 1570453210,
+      "updated": "2019-10-07",
+      "tags": [
+        "Game Changer",
+        "Music",
+        "Sounds"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1716404240",
+      "title": "Super Door Kicker Brothers  01/03",
+      "brief": "After a Long break, its back! ---Wont work since it was before the off duty guy was added.. will someday redo the whole stuff---",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1716404240",
+      "category": "玩法机制",
+      "bucket": "玩法机制/superdoork",
+      "subscriptions": 636,
+      "lifetime_subscriptions": 1029,
+      "views": 1247,
+      "favorited": 15,
+      "file_size_mb": 0.12,
+      "updated_ts": 1555627732,
+      "updated": "2019-04-19",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2436380986",
+      "title": "Kowloon City Chaos",
+      "brief": "Arrest one or both Bigshots, collect their keycards, disarm the bomb and sweep through the walled city.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2436380986",
+      "category": "玩法机制",
+      "bucket": "玩法机制/kowlooncit",
+      "subscriptions": 716,
+      "lifetime_subscriptions": 913,
+      "views": 1357,
+      "favorited": 23,
+      "file_size_mb": 0.47,
+      "updated_ts": 1617053770,
+      "updated": "2021-03-30",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1571763314",
+      "title": "PS3/PS4 Buttons",
+      "brief": "changes the button prompts to match playstation controllers",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1571763314",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ps3ps4butt",
+      "subscriptions": 792,
+      "lifetime_subscriptions": 1226,
+      "views": 2209,
+      "favorited": 40,
+      "file_size_mb": 0.02,
+      "updated_ts": 1542965370,
+      "updated": "2018-11-23",
+      "tags": [
+        "ps3",
+        " ps4",
+        " ds4",
+        " controls",
+        " controllers"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1967531389",
+      "title": "Cheat - Calm Hostages",
+      "brief": "Stops bomb vest hostages running towards you, and stops Detonator Dick to exploding them after he's shot. If you just want to lower the chances, REBALANCE sets them to 10% and 30% respectively (down from 25 and 40) Instructions Enable from the Workshop men",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1967531389",
+      "category": "音效音乐",
+      "bucket": "音效音乐/cheatcalmh",
+      "subscriptions": 298,
+      "lifetime_subscriptions": 497,
+      "views": 969,
+      "favorited": 20,
+      "file_size_mb": 0.03,
+      "updated_ts": 1580065162,
+      "updated": "2020-01-27",
+      "tags": [
+        "Cheats",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.1,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "1995305855",
+      "title": "Shadow over Innsmouth 2",
+      "brief": "A secret investigation of the ruined town of Innsmouth, Massachusetts was conducted by the U.S. government. An Innsmouth merchant named Obed Marsh disappeared after it was rumoured he discoved a race of rotting humanoids known as the Putrid Ones. When hard",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1995305855",
+      "category": "玩法机制",
+      "bucket": "玩法机制/shadowover",
+      "subscriptions": 315,
+      "lifetime_subscriptions": 480,
+      "views": 734,
+      "favorited": 12,
+      "file_size_mb": 0.27,
+      "updated_ts": 1581480273,
+      "updated": "2020-02-12",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1583221787",
+      "title": "Drug Bust (mark2)",
+      "brief": "Arrest Kingpin Jed",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1583221787",
+      "category": "玩法机制",
+      "bucket": "玩法机制/drugbustma",
+      "subscriptions": 941,
+      "lifetime_subscriptions": 1378,
+      "views": 2174,
+      "favorited": 16,
+      "file_size_mb": 0.28,
+      "updated_ts": 1544042794,
+      "updated": "2018-12-06",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2464651170",
+      "title": "Thai translation",
+      "brief": "เข้าไปเปลี่ยนเป็นภาษาไทยที่ Options \\u003e More Options \\u003e Language แล้วเลือกภาษาไทย อาจจะเปิดใช้งานที่เมนูในเกม Workshop แล้วกดเปลี่ยนให้เป็น On ก่อน ถ้าจะเล่นกับเพื่อนควรลงม็อดให้เหมือนกันทั้งสองคน --------------------------------------------------------",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2464651170",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thaitransl",
+      "subscriptions": 234,
+      "lifetime_subscriptions": 369,
+      "views": 1111,
+      "favorited": 11,
+      "file_size_mb": 0.32,
+      "updated_ts": 1672995923,
+      "updated": "2023-01-06",
+      "tags": [
+        "Translations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2801541124",
+      "title": "hehehe",
+      "brief": "Idk please dont blow up pc",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2801541124",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hehehe",
+      "subscriptions": 735,
+      "lifetime_subscriptions": 1089,
+      "views": 3405,
+      "favorited": 23,
+      "file_size_mb": 0.32,
+      "updated_ts": 1651298804,
+      "updated": "2022-04-30",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1704538480",
+      "title": "Classic Assaulter Voice",
+      "brief": "The door kickers from 2014 called and they want their job back. Replaces the Assaulter's voice with the original trooper voice from the first Door Kickers. NOTE: You may need to restart the game in order for changes to take effect.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1704538480",
+      "category": "玩法机制",
+      "bucket": "玩法机制/classicass",
+      "subscriptions": 275,
+      "lifetime_subscriptions": 480,
+      "views": 1242,
+      "favorited": 20,
+      "file_size_mb": 0.35,
+      "updated_ts": 1554526162,
+      "updated": "2019-04-06",
+      "tags": [
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1570225144",
+      "title": "Spicy Sauce Mod",
+      "brief": "Changes the in-game character portraits to those of the popular youtubers SpicyWaffle. Using this mod is sure to cause your beard to grow!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1570225144",
+      "category": "玩法机制",
+      "bucket": "玩法机制/spicysauce",
+      "subscriptions": 356,
+      "lifetime_subscriptions": 630,
+      "views": 3428,
+      "favorited": 19,
+      "file_size_mb": 0.14,
+      "updated_ts": 1635174490,
+      "updated": "2021-10-25",
+      "tags": [
+        "Interface"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2827737692",
+      "title": "CNNC Bank",
+      "brief": "Operator, Hostages held in CNNC Bank. Everyone's money and hostages' life is in danger. Be careful, plenties of hostages and enemies. Save the lifes and people's money. Hard Mission",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2827737692",
+      "category": "音效音乐",
+      "bucket": "音效音乐/cnncbank",
+      "subscriptions": 396,
+      "lifetime_subscriptions": 535,
+      "views": 828,
+      "favorited": 7,
+      "file_size_mb": 0.61,
+      "updated_ts": 1656496715,
+      "updated": "2022-06-29",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.8,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2071764567",
+      "title": "Big Boss for Recon",
+      "brief": "(Requires Restart) Replaces Recon with Big Boss",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2071764567",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bigbossfor",
+      "subscriptions": 657,
+      "lifetime_subscriptions": 1213,
+      "views": 2314,
+      "favorited": 59,
+      "file_size_mb": 2.7,
+      "updated_ts": 1587676570,
+      "updated": "2020-04-24",
+      "tags": [
+        "Characters",
+        " Sounds"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 58.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1920048961",
+      "title": "door achievment",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920048961",
+      "category": "玩法机制",
+      "bucket": "玩法机制/doorachiev",
+      "subscriptions": 840,
+      "lifetime_subscriptions": 1260,
+      "views": 2044,
+      "favorited": 13,
+      "file_size_mb": 0.03,
+      "updated_ts": 1574603980,
+      "updated": "2019-11-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1670810056",
+      "title": "going deep under",
+      "brief": "rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats rats",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1670810056",
+      "category": "玩法机制",
+      "bucket": "玩法机制/goingdeepu",
+      "subscriptions": 483,
+      "lifetime_subscriptions": 736,
+      "views": 1256,
+      "favorited": 8,
+      "file_size_mb": 0.03,
+      "updated_ts": 1551531353,
+      "updated": "2019-03-02",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1631559156",
+      "title": "xp lvl up",
+      "brief": "xp farm, fast lvl up ^^ have fun, and lvl up :)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1631559156",
+      "category": "玩法机制",
+      "bucket": "玩法机制/xplvlup",
+      "subscriptions": 778,
+      "lifetime_subscriptions": 1122,
+      "views": 996,
+      "favorited": 12,
+      "file_size_mb": 0.1,
+      "updated_ts": 1548096619,
+      "updated": "2019-01-22",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1576003448",
+      "title": "Big_Toni",
+      "brief": "Capture Big Toni (assaulter recommended)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1576003448",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bigtoni",
+      "subscriptions": 837,
+      "lifetime_subscriptions": 1202,
+      "views": 893,
+      "favorited": 21,
+      "file_size_mb": 0.09,
+      "updated_ts": 1543339139,
+      "updated": "2018-11-28",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1704277476",
+      "title": "Xp Map WIP",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1704277476",
+      "category": "玩法机制",
+      "bucket": "玩法机制/xpmapwip",
+      "subscriptions": 861,
+      "lifetime_subscriptions": 1236,
+      "views": 1260,
+      "favorited": 18,
+      "file_size_mb": 0.76,
+      "updated_ts": 1554503602,
+      "updated": "2019-04-06",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1706440873",
+      "title": "Classic Soundtrack",
+      "brief": "Replaces the soundtrack with George Vlad's Door Kickers soundtrack, with the exception of the intro stinger and the zombie invasion theme. If Door KickerZ became an actual thing I'd take its theme though NOTE: You may need to restart the game for this to t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1706440873",
+      "category": "玩法机制",
+      "bucket": "玩法机制/classicsou",
+      "subscriptions": 248,
+      "lifetime_subscriptions": 465,
+      "views": 548,
+      "favorited": 25,
+      "file_size_mb": 41.26,
+      "updated_ts": 1554662949,
+      "updated": "2019-04-08",
+      "tags": [
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1710974435",
+      "title": "Breacher Hand Enlargement",
+      "brief": "Enlarges Breacher's hands by up to 12 pixels. Not compatible with mods that modify title_screen2.png, actors0.png or actors0_skin1.png, such as character reskins. This is also my first mod that is not classic anything, and is mostly practice for some futur",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1710974435",
+      "category": "音效音乐",
+      "bucket": "音效音乐/breacherha",
+      "subscriptions": 197,
+      "lifetime_subscriptions": 321,
+      "views": 1227,
+      "favorited": 12,
+      "file_size_mb": 1.79,
+      "updated_ts": 1555130142,
+      "updated": "2019-04-13",
+      "tags": [
+        "Sprites",
+        "Breacher"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.8,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2625924677",
+      "title": "drunk mall santas hell",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2625924677",
+      "category": "玩法机制",
+      "bucket": "玩法机制/drunkmalls",
+      "subscriptions": 648,
+      "lifetime_subscriptions": 1039,
+      "views": 3201,
+      "favorited": 26,
+      "file_size_mb": 0.1,
+      "updated_ts": 1634003509,
+      "updated": "2021-10-12",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1717152658",
+      "title": "Super Door Kicker Brothers 01/04",
+      "brief": "ROUND 4.... JUMP",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1717152658",
+      "category": "玩法机制",
+      "bucket": "玩法机制/superdoork",
+      "subscriptions": 803,
+      "lifetime_subscriptions": 1280,
+      "views": 1251,
+      "favorited": 15,
+      "file_size_mb": 0.12,
+      "updated_ts": 1555693358,
+      "updated": "2019-04-20",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637706734",
+      "title": "F.E.A.R. Kickers-interval03_redemption_still_island",
+      "brief": "The Kickers have arrived on Still Island. The team is only able to contact Sargent Manuel Morales at the other end of the yard. It is expected his friends have died or something. So Fergie said they should meet up and help each other out.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637706734",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 247,
+      "lifetime_subscriptions": 378,
+      "views": 618,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635261527,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2850187318",
+      "title": "Ukrainian Localization",
+      "brief": "Якщо ви помітили помилки у перекладі прошу повідомити про це у коментарях або по uzikyavny@gmail.com також якщо у вас не працює локалізація ось резервна копія файлів https://drive.google.com/drive/folders/1XZEoIas7_l8H-W-4HLQtC7xZn87LAuZ4?usp=sharing файли",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2850187318",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ukrainianl",
+      "subscriptions": 184,
+      "lifetime_subscriptions": 331,
+      "views": 1237,
+      "favorited": 7,
+      "file_size_mb": 0.04,
+      "updated_ts": 1661100176,
+      "updated": "2022-08-22",
+      "tags": [
+        "Translations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2802596956",
+      "title": "guess the door 2",
+      "brief": "hehe",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2802596956",
+      "category": "玩法机制",
+      "bucket": "玩法机制/guessthedo",
+      "subscriptions": 647,
+      "lifetime_subscriptions": 995,
+      "views": 3018,
+      "favorited": 18,
+      "file_size_mb": 0.73,
+      "updated_ts": 1651460345,
+      "updated": "2022-05-02",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2347650907",
+      "title": "Ghetto",
+      "brief": "In the ghetto area there was a seizure of territories, civilians are in danger, your task is to kill all the opponents and save as many hostages as possible.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2347650907",
+      "category": "音效音乐",
+      "bucket": "音效音乐/ghetto",
+      "subscriptions": 284,
+      "lifetime_subscriptions": 417,
+      "views": 1290,
+      "favorited": 5,
+      "file_size_mb": 0.12,
+      "updated_ts": 1609658639,
+      "updated": "2021-01-03",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.4,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2143382756",
+      "title": "Harvest & Trustee Bank",
+      "brief": "Bank Heist from Payday 2",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2143382756",
+      "category": "玩法机制",
+      "bucket": "玩法机制/harvest&tr",
+      "subscriptions": 666,
+      "lifetime_subscriptions": 961,
+      "views": 1052,
+      "favorited": 24,
+      "file_size_mb": 0.15,
+      "updated_ts": 1593215267,
+      "updated": "2020-06-27",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Payday 2"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1571311956",
+      "title": "Super Door Kicker Brothers 01/02",
+      "brief": "",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1571311956",
+      "category": "玩法机制",
+      "bucket": "玩法机制/superdoork",
+      "subscriptions": 821,
+      "lifetime_subscriptions": 1305,
+      "views": 853,
+      "favorited": 14,
+      "file_size_mb": 0.01,
+      "updated_ts": 1555236379,
+      "updated": "2019-04-14",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3121015543",
+      "title": "Blue Characters",
+      "brief": "Both Characters are blue in game and in the menus.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3121015543",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bluecharac",
+      "subscriptions": 450,
+      "lifetime_subscriptions": 594,
+      "views": 2488,
+      "favorited": 25,
+      "file_size_mb": 1.73,
+      "updated_ts": 1703389001,
+      "updated": "2023-12-24",
+      "tags": [
+        "Interface"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1967532587",
+      "title": "Cheat - Unlock Missions",
+      "brief": "Removes mission completion requirements to play each episode. Instructions Enable from the Workshop menu in-game. RESTART YOUR GAME AFTER ENABLING. Conflicts Will conflict with mods that change: media/levels/missions/missions.xml Other Mods View my others",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1967532587",
+      "category": "玩法机制",
+      "bucket": "玩法机制/cheatunloc",
+      "subscriptions": 199,
+      "lifetime_subscriptions": 353,
+      "views": 481,
+      "favorited": 13,
+      "file_size_mb": 0.0,
+      "updated_ts": 1580065211,
+      "updated": "2020-01-27",
+      "tags": [
+        "Cheats",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2178652023",
+      "title": "a bomb",
+      "brief": "a bomb. nothing else",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2178652023",
+      "category": "玩法机制",
+      "bucket": "玩法机制/abomb",
+      "subscriptions": 639,
+      "lifetime_subscriptions": 923,
+      "views": 1153,
+      "favorited": 4,
+      "file_size_mb": 0.02,
+      "updated_ts": 1595784409,
+      "updated": "2020-07-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1899210341",
+      "title": "SEK MOD [OFF-DUTY-GUY included!]",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1899210341",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sekmodoffd",
+      "subscriptions": 536,
+      "lifetime_subscriptions": 869,
+      "views": 2666,
+      "favorited": 15,
+      "file_size_mb": 0.67,
+      "updated_ts": 1572104265,
+      "updated": "2019-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1753396561",
+      "title": "revenge of the grandmas 3.0",
+      "brief": "Grandma's back and she's beefed up security",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1753396561",
+      "category": "玩法机制",
+      "bucket": "玩法机制/revengeoft",
+      "subscriptions": 493,
+      "lifetime_subscriptions": 749,
+      "views": 1654,
+      "favorited": 7,
+      "file_size_mb": 0.04,
+      "updated_ts": 1558963201,
+      "updated": "2019-05-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1588285261",
+      "title": "Door Kickers Action Squad underground XP farm wood",
+      "brief": "Shitty XP map better than the last one tho",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1588285261",
+      "category": "玩法机制",
+      "bucket": "玩法机制/doorkicker",
+      "subscriptions": 537,
+      "lifetime_subscriptions": 814,
+      "views": 1152,
+      "favorited": 6,
+      "file_size_mb": 0.02,
+      "updated_ts": 1544534863,
+      "updated": "2018-12-11",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2284382791",
+      "title": "Titans Tower",
+      "brief": "The H.I.V.E hired some goons, invaded the Titans Tower and planted a bomb. SWAT, GO!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2284382791",
+      "category": "玩法机制",
+      "bucket": "玩法机制/titanstowe",
+      "subscriptions": 409,
+      "lifetime_subscriptions": 640,
+      "views": 1155,
+      "favorited": 10,
+      "file_size_mb": 0.26,
+      "updated_ts": 1605146087,
+      "updated": "2020-11-12",
+      "tags": [
+        "Levels",
+        "Enemies",
+        " titan",
+        " tower"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1983032003",
+      "title": "Punish_the_decadent_CEO",
+      "brief": "The evil CEO wants to bomb a shelter for women so he can develop the area",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1983032003",
+      "category": "玩法机制",
+      "bucket": "玩法机制/punishthed",
+      "subscriptions": 405,
+      "lifetime_subscriptions": 625,
+      "views": 1180,
+      "favorited": 6,
+      "file_size_mb": 0.01,
+      "updated_ts": 1580346185,
+      "updated": "2020-01-30",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1582284953",
+      "title": "XP FARM",
+      "brief": "XP farm save hostage last use grenades",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1582284953",
+      "category": "音效音乐",
+      "bucket": "音效音乐/xpfarm",
+      "subscriptions": 523,
+      "lifetime_subscriptions": 841,
+      "views": 856,
+      "favorited": 5,
+      "file_size_mb": 0.05,
+      "updated_ts": 1543937876,
+      "updated": "2018-12-04",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "hostage",
+        "grenades"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.9,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "1573343027",
+      "title": "Blue Player Skins",
+      "brief": "Replaces the green P1 skin with the blue P2 skin.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1573343027",
+      "category": "玩法机制",
+      "bucket": "玩法机制/blueplayer",
+      "subscriptions": 428,
+      "lifetime_subscriptions": 748,
+      "views": 1430,
+      "favorited": 17,
+      "file_size_mb": 0.72,
+      "updated_ts": 1543085810,
+      "updated": "2018-11-25",
+      "tags": [
+        "Textures"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2801985674",
+      "title": "guess the door",
+      "brief": "all but one will kill you good luck",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2801985674",
+      "category": "玩法机制",
+      "bucket": "玩法机制/guessthedo",
+      "subscriptions": 424,
+      "lifetime_subscriptions": 674,
+      "views": 1816,
+      "favorited": 11,
+      "file_size_mb": 0.73,
+      "updated_ts": 1651460294,
+      "updated": "2022-05-02",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1618716356",
+      "title": "[DEPRECATED / OBSOLETO] italian translation",
+      "brief": "Italian translation - Traduzione Italiana \\u003e\\u003e\\u003e MOD OBSOLETO: traduzione Italiana inserita di default nel gioco il 24 Ottobre 2019 \\u003c\\u003c\\u003c",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1618716356",
+      "category": "玩法机制",
+      "bucket": "玩法机制/deprecated",
+      "subscriptions": 226,
+      "lifetime_subscriptions": 404,
+      "views": 1042,
+      "favorited": 7,
+      "file_size_mb": 0.21,
+      "updated_ts": 1554294133,
+      "updated": "2019-04-03",
+      "tags": [
+        "Translations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637713747",
+      "title": "F.E.A.R. Kickers-interval05_headquarters_final_encounter",
+      "brief": "The information from the captured gang leader has revelaed the location of the Armacham Base, and where F.E.A.R. Operative Jin Sun-Kwon is being held hostage. The Kickers are going in guns blazing with Manuel Morales supplying additional cops. The team mus",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637713747",
+      "category": "音效音乐",
+      "bucket": "音效音乐/fearkicker",
+      "subscriptions": 178,
+      "lifetime_subscriptions": 298,
+      "views": 280,
+      "favorited": 3,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635262125,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.6,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2800650924",
+      "title": "Anyone Home?",
+      "brief": "My first level in a Florida Man Campaign (This is Chapter 1: Floridian Origins. If anyone knows how to make a campaign please tell me.) You play as Florida Man (Off-Duty Guy) as you return home from work,but something ain't right. The neighbors are more an",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2800650924",
+      "category": "玩法机制",
+      "bucket": "玩法机制/anyonehome",
+      "subscriptions": 143,
+      "lifetime_subscriptions": 207,
+      "views": 601,
+      "favorited": 1,
+      "file_size_mb": 0.02,
+      "updated_ts": 1651142989,
+      "updated": "2022-04-28",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1571812528",
+      "title": "short level",
+      "brief": "Short level but intense :D",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1571812528",
+      "category": "玩法机制",
+      "bucket": "玩法机制/shortlevel",
+      "subscriptions": 529,
+      "lifetime_subscriptions": 803,
+      "views": 719,
+      "favorited": 7,
+      "file_size_mb": 0.01,
+      "updated_ts": 1542971935,
+      "updated": "2018-11-23",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1569514155",
+      "title": "Zombieattack",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1569514155",
+      "category": "玩法机制",
+      "bucket": "玩法机制/zombieatta",
+      "subscriptions": 498,
+      "lifetime_subscriptions": 724,
+      "views": 1139,
+      "favorited": 5,
+      "file_size_mb": 0.02,
+      "updated_ts": 1542702066,
+      "updated": "2018-11-20",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2708004249",
+      "title": "Lucky Strike",
+      "brief": "Nowhere city 4:00",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2708004249",
+      "category": "玩法机制",
+      "bucket": "玩法机制/luckystrik",
+      "subscriptions": 453,
+      "lifetime_subscriptions": 609,
+      "views": 1283,
+      "favorited": 9,
+      "file_size_mb": 0.31,
+      "updated_ts": 1641329339,
+      "updated": "2022-01-05",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1926255585",
+      "title": "Sicario Dusk Intro",
+      "brief": "Replaces the main intro with a freeze frame of Sicario's stunning dusk scene. Also replaces the intro music with the track \\\"Balcony\\\" (https://www.youtube.com/watch?v=Xt-hwSMYwwE) from Sicario's original soundtrack. Restart the game after you enable the mod",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1926255585",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sicariodus",
+      "subscriptions": 115,
+      "lifetime_subscriptions": 222,
+      "views": 741,
+      "favorited": 8,
+      "file_size_mb": 1.08,
+      "updated_ts": 1575245866,
+      "updated": "2019-12-02",
+      "tags": [
+        "Interface"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2225892999",
+      "title": "the bunker",
+      "brief": "kinda fun, pretty hard tho",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2225892999",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thebunker",
+      "subscriptions": 359,
+      "lifetime_subscriptions": 524,
+      "views": 1077,
+      "favorited": 4,
+      "file_size_mb": 0.02,
+      "updated_ts": 1599839472,
+      "updated": "2020-09-11",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637699562",
+      "title": "F.E.A.R. Kickers-interval02_disterbance_fairport_hospital",
+      "brief": "The last thing Agent Fergie and her team remembered was a massive explosion, something like a nuke. Now they awake in a hospital. A hospital that is erriely silent, with the smell of death in the air. You need to secure the area and see what's happening.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637699562",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 181,
+      "lifetime_subscriptions": 293,
+      "views": 66,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635260893,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1717782605",
+      "title": "Classic Hostage Takers",
+      "brief": "TIME TO SAY GOODBYE This is the successor to my Classic Fanatic Frankie mod. Replaces Fanatic Frankie's voice and Leader Lemmy's voice with the original bad guy voice from DK1. NOTE: You may need to restart the game for changes to take effect.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1717782605",
+      "category": "音效音乐",
+      "bucket": "音效音乐/classichos",
+      "subscriptions": 104,
+      "lifetime_subscriptions": 185,
+      "views": 693,
+      "favorited": 6,
+      "file_size_mb": 0.28,
+      "updated_ts": 1555738103,
+      "updated": "2019-04-20",
+      "tags": [
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.1,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2435723677",
+      "title": "imposible lvl",
+      "brief": "You cant finish this lvl",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2435723677",
+      "category": "玩法机制",
+      "bucket": "玩法机制/imposiblel",
+      "subscriptions": 329,
+      "lifetime_subscriptions": 537,
+      "views": 1266,
+      "favorited": 9,
+      "file_size_mb": 0.06,
+      "updated_ts": 1616716688,
+      "updated": "2021-03-26",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2706614892",
+      "title": "First assault",
+      "brief": "\\\"first assault\\\", it was made for a coop, but if you wish, you can go alone.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2706614892",
+      "category": "玩法机制",
+      "bucket": "玩法机制/firstassau",
+      "subscriptions": 268,
+      "lifetime_subscriptions": 448,
+      "views": 783,
+      "favorited": 6,
+      "file_size_mb": 0.02,
+      "updated_ts": 1641234733,
+      "updated": "2022-01-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2646352869",
+      "title": "Secret of Dallas (full)",
+      "brief": "Secret sound",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2646352869",
+      "category": "玩法机制",
+      "bucket": "玩法机制/secretofda",
+      "subscriptions": 384,
+      "lifetime_subscriptions": 588,
+      "views": 888,
+      "favorited": 9,
+      "file_size_mb": 0.62,
+      "updated_ts": 1636111987,
+      "updated": "2021-11-05",
+      "tags": [
+        "Secret"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637708684",
+      "title": "F.E.A.R. Kickers-interval04_fairport_two_months_later",
+      "brief": "The city has been covered in ash and death for two months now. It is almost Christmas time, and the snow isn't helping. However, Agent Fergie and Manuel Morales have orchastrated an effective resistance of the surviving police. They continue to conduct ope",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637708684",
+      "category": "音效音乐",
+      "bucket": "音效音乐/fearkicker",
+      "subscriptions": 175,
+      "lifetime_subscriptions": 289,
+      "views": 65,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635261696,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.9,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2276743544",
+      "title": "Virtua Cop",
+      "brief": "ARMS BLACK MARKET",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2276743544",
+      "category": "玩法机制",
+      "bucket": "玩法机制/virtuacop",
+      "subscriptions": 336,
+      "lifetime_subscriptions": 486,
+      "views": 1247,
+      "favorited": 9,
+      "file_size_mb": 0.68,
+      "updated_ts": 1604453150,
+      "updated": "2020-11-04",
+      "tags": [
+        "Levels",
+        "Enemies",
+        " Cop"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637704922",
+      "title": "F.E.A.R. Kickers-interval03_redemption_still_island_train",
+      "brief": "The Kickers have caught a hidden underground train that appears to be chasing two other trains. It is expected Detla Force allies are on the other trains. The Kickers need to fight their way through Replica forces to help their allies.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637704922",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 188,
+      "lifetime_subscriptions": 301,
+      "views": 72,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635261361,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637701656",
+      "title": "F.E.A.R. Kickers-interval02_disterbance_wade_elementry1",
+      "brief": "A radio call from Special Forces Operations Detatchment- Delta has gone out, call sign Dark SIgnal has reported heading to an Elementry School. Go there and see if they can help you figure out what happened to the destroyed city.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637701656",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 189,
+      "lifetime_subscriptions": 303,
+      "views": 82,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635261078,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2148591900",
+      "title": "EasiestLevel",
+      "brief": "This level is easy. Take it from Pete Griffin.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2148591900",
+      "category": "玩法机制",
+      "bucket": "玩法机制/easiestlev",
+      "subscriptions": 294,
+      "lifetime_subscriptions": 417,
+      "views": 925,
+      "favorited": 4,
+      "file_size_mb": 0.06,
+      "updated_ts": 1593541628,
+      "updated": "2020-07-01",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637703718",
+      "title": "F.E.A.R. Kickers-interval02_disterbance_wade_elementry2",
+      "brief": "Dark Signal officer Kiera Stokes has made contact with Agent Fergie. The two teams are too far apart from each other, and Dark Signal is escaping from the area. She was able to inform the Kickers of what's happening, and that Armacham stragglers shouldn't",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637703718",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 173,
+      "lifetime_subscriptions": 288,
+      "views": 43,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635261253,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637695709",
+      "title": "F.E.A.R. Kickers Interval01-Armacham-ATC Headquarters",
+      "brief": "The first part of F.E.A.R. Kickers! Agent Fergie and her friends have been sent to help with the Armacham crisis, with orders to stop the Evil Replicas led by Paxton Fettle.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637695709",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 190,
+      "lifetime_subscriptions": 303,
+      "views": 190,
+      "favorited": 4,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635260553,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2444858999",
+      "title": "paragons_rise",
+      "brief": "A call came in about a terrorist group taking hold in an office. Reports says that many gun shots were heard. A lady on top of the building was heard screaming that they were contacted by God to cleanse this world. See it that they dont make any more mess",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2444858999",
+      "category": "玩法机制",
+      "bucket": "玩法机制/paragonsri",
+      "subscriptions": 119,
+      "lifetime_subscriptions": 208,
+      "views": 170,
+      "favorited": 5,
+      "file_size_mb": 0.05,
+      "updated_ts": 1638614012,
+      "updated": "2021-12-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2533695252",
+      "title": "hardcore lvl",
+      "brief": "this is hardcore",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2533695252",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hardcorelv",
+      "subscriptions": 322,
+      "lifetime_subscriptions": 505,
+      "views": 886,
+      "favorited": 11,
+      "file_size_mb": 0.04,
+      "updated_ts": 1625153430,
+      "updated": "2021-07-01",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2786530899",
+      "title": "EXP--FARM",
+      "brief": "simple xp farm",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2786530899",
+      "category": "玩法机制",
+      "bucket": "玩法机制/expfarm",
+      "subscriptions": 365,
+      "lifetime_subscriptions": 479,
+      "views": 551,
+      "favorited": 9,
+      "file_size_mb": 0.04,
+      "updated_ts": 1648575170,
+      "updated": "2022-03-30",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1978758119",
+      "title": "Music - Always Halloween",
+      "brief": "Replaces every in-game music track with the Zombies music. Useful for Workshop zombie levels, because it's not possible to set the zombie music to play during your level.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1978758119",
+      "category": "玩法机制",
+      "bucket": "玩法机制/musicalway",
+      "subscriptions": 152,
+      "lifetime_subscriptions": 273,
+      "views": 376,
+      "favorited": 5,
+      "file_size_mb": 16.8,
+      "updated_ts": 1579964375,
+      "updated": "2020-01-25",
+      "tags": [
+        "Levels",
+        "Music",
+        "Sound"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2550757856",
+      "title": "bapka",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2550757856",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bapka",
+      "subscriptions": 274,
+      "lifetime_subscriptions": 438,
+      "views": 1379,
+      "favorited": 7,
+      "file_size_mb": 0.03,
+      "updated_ts": 1626623874,
+      "updated": "2021-07-18",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2646349859",
+      "title": "Secret of Dallas (sound)",
+      "brief": "Secret sound",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2646349859",
+      "category": "玩法机制",
+      "bucket": "玩法机制/secretofda",
+      "subscriptions": 357,
+      "lifetime_subscriptions": 559,
+      "views": 469,
+      "favorited": 10,
+      "file_size_mb": 0.14,
+      "updated_ts": 1636111658,
+      "updated": "2021-11-05",
+      "tags": [
+        "Secret"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3360127569",
+      "title": "DualSense Icon Swap",
+      "brief": "Bringing PS5 controller visuals to Door Kickers: Action Squad, this mod swaps Xbox icons for the familiar PlayStation style, making gameplay intuitive for DualSense users.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3360127569",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dualsensei",
+      "subscriptions": 132,
+      "lifetime_subscriptions": 168,
+      "views": 479,
+      "favorited": 3,
+      "file_size_mb": 0.14,
+      "updated_ts": 1730730437,
+      "updated": "2024-11-04",
+      "tags": [
+        "Interface"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1752883249",
+      "title": "grandma madness",
+      "brief": "Grandma and her pets have gone feral",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1752883249",
+      "category": "玩法机制",
+      "bucket": "玩法机制/grandmamad",
+      "subscriptions": 266,
+      "lifetime_subscriptions": 412,
+      "views": 658,
+      "favorited": 4,
+      "file_size_mb": 0.02,
+      "updated_ts": 1558904105,
+      "updated": "2019-05-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637698438",
+      "title": "F.E.A.R. Kickers-interval01_armacham_to_the_valut",
+      "brief": "The streets are safe! Now go to this abandoned area and help the speical forces F.E.A.R. operative escape.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637698438",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 206,
+      "lifetime_subscriptions": 337,
+      "views": 284,
+      "favorited": 3,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635260789,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637328495",
+      "title": "Olympus has Fallen",
+      "brief": "Based off the movie. I had this made for forever but never uploaded it. Decided to do so after the new update.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637328495",
+      "category": "玩法机制",
+      "bucket": "玩法机制/olympushas",
+      "subscriptions": 161,
+      "lifetime_subscriptions": 266,
+      "views": 552,
+      "favorited": 7,
+      "file_size_mb": 0.14,
+      "updated_ts": 1635208715,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 49.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2178535674",
+      "title": "door_kick",
+      "brief": "literally just kicking doors",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2178535674",
+      "category": "玩法机制",
+      "bucket": "玩法机制/doorkick",
+      "subscriptions": 258,
+      "lifetime_subscriptions": 397,
+      "views": 485,
+      "favorited": 2,
+      "file_size_mb": 0.04,
+      "updated_ts": 1595777071,
+      "updated": "2020-07-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 48.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2104472074",
+      "title": "Fallout Mod",
+      "brief": "Fallout mod",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2104472074",
+      "category": "玩法机制",
+      "bucket": "玩法机制/falloutmod",
+      "subscriptions": 212,
+      "lifetime_subscriptions": 362,
+      "views": 1225,
+      "favorited": 8,
+      "file_size_mb": 0.59,
+      "updated_ts": 1590096830,
+      "updated": "2020-05-22",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 48.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1975813020",
+      "title": "Hotel",
+      "brief": "This is eazy lvl. :)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1975813020",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hotel",
+      "subscriptions": 283,
+      "lifetime_subscriptions": 440,
+      "views": 334,
+      "favorited": 9,
+      "file_size_mb": 0.03,
+      "updated_ts": 1579689579,
+      "updated": "2020-01-22",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 48.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2444863432",
+      "title": "paragons_rise_2",
+      "brief": "Intel found out that the group responsible for the killings during the office raid call themselves, The Paragon. Luckily, we have managed to stumbled upon what we think is their HQ. We have a man on the inside and from his reports, one of their VIP is bein",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2444863432",
+      "category": "玩法机制",
+      "bucket": "玩法机制/paragonsri",
+      "subscriptions": 101,
+      "lifetime_subscriptions": 177,
+      "views": 69,
+      "favorited": 3,
+      "file_size_mb": 0.05,
+      "updated_ts": 1638609597,
+      "updated": "2021-12-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 48.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2000280962",
+      "title": "Warehouse",
+      "brief": "A test level i made for ladders and prefab rooms. May well work on some more.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2000280962",
+      "category": "玩法机制",
+      "bucket": "玩法机制/warehouse",
+      "subscriptions": 171,
+      "lifetime_subscriptions": 289,
+      "views": 551,
+      "favorited": 1,
+      "file_size_mb": 0.16,
+      "updated_ts": 1581953550,
+      "updated": "2020-02-17",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 48.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3101143741",
+      "title": "Instant 1-20 Exp Farming",
+      "brief": "Instant 1-20 experience farming.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3101143741",
+      "category": "玩法机制",
+      "bucket": "玩法机制/instant120",
+      "subscriptions": 219,
+      "lifetime_subscriptions": 303,
+      "views": 533,
+      "favorited": 7,
+      "file_size_mb": 0.15,
+      "updated_ts": 1701381520,
+      "updated": "2023-12-01",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 48.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1986395806",
+      "title": "Steel Wind and Fire!",
+      "brief": "Vlad the dictator wants to poison the waterworks of the city with a new bioweapon. Eliminate all red terrorists and finish him at the top of Wardencliff tower of terror!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1986395806",
+      "category": "玩法机制",
+      "bucket": "玩法机制/steelwinda",
+      "subscriptions": 128,
+      "lifetime_subscriptions": 222,
+      "views": 178,
+      "favorited": 3,
+      "file_size_mb": 0.38,
+      "updated_ts": 1580631263,
+      "updated": "2020-02-02",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 48.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637709827",
+      "title": "F.E.A.R. Kickers-interval04_fairport_house_arrest",
+      "brief": "Manuel Morales has located the position of a big gang member. The team is going in to try to capture him as they fight Cultists, ATC and Replicas.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637709827",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 175,
+      "lifetime_subscriptions": 291,
+      "views": 81,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635261790,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2445938315",
+      "title": "the_paragon",
+      "brief": "Beautiful job on getting on board one of the planes. Try to hijack it and bring it back to us. We can use the on board explosive to try find a counter to whatever shit hole theyre trying to achieve.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2445938315",
+      "category": "玩法机制",
+      "bucket": "玩法机制/theparagon",
+      "subscriptions": 108,
+      "lifetime_subscriptions": 191,
+      "views": 149,
+      "favorited": 4,
+      "file_size_mb": 0.04,
+      "updated_ts": 1617515915,
+      "updated": "2021-04-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1907497519",
+      "title": "GangAttack69",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1907497519",
+      "category": "玩法机制",
+      "bucket": "玩法机制/gangattack",
+      "subscriptions": 232,
+      "lifetime_subscriptions": 360,
+      "views": 538,
+      "favorited": 3,
+      "file_size_mb": 0.01,
+      "updated_ts": 1573062394,
+      "updated": "2019-11-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2444882622",
+      "title": "paragons_rise_5",
+      "brief": "We have no information about your whereabouts or what you are going to be facing but see to it that their plans does not go forward. Youre in the middle of enemy territory, be on your guard. And if possible, take in someone who is incharge of this hellish",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2444882622",
+      "category": "玩法机制",
+      "bucket": "玩法机制/paragonsri",
+      "subscriptions": 102,
+      "lifetime_subscriptions": 172,
+      "views": 42,
+      "favorited": 3,
+      "file_size_mb": 0.06,
+      "updated_ts": 1638614182,
+      "updated": "2021-12-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2444866436",
+      "title": "paragons_rise_3",
+      "brief": "With one of their man giving us the information we need, our men have been able to stop most attacks before they become nasty. However, they are having difficulty stopping the one at the train station at the edge of town. Heard that theyre trying to hijack",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2444866436",
+      "category": "音效音乐",
+      "bucket": "音效音乐/paragonsri",
+      "subscriptions": 98,
+      "lifetime_subscriptions": 174,
+      "views": 48,
+      "favorited": 3,
+      "file_size_mb": 0.06,
+      "updated_ts": 1638609255,
+      "updated": "2021-12-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.6,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2276757946",
+      "title": "High Ground",
+      "brief": "My first map. Can you snipe them all?",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2276757946",
+      "category": "玩法机制",
+      "bucket": "玩法机制/highground",
+      "subscriptions": 196,
+      "lifetime_subscriptions": 287,
+      "views": 544,
+      "favorited": 6,
+      "file_size_mb": 0.21,
+      "updated_ts": 1604454851,
+      "updated": "2020-11-04",
+      "tags": [
+        "Levels",
+        "Enemies",
+        " Sniper"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2222879477",
+      "title": "the beast one yet",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2222879477",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thebeaston",
+      "subscriptions": 229,
+      "lifetime_subscriptions": 335,
+      "views": 514,
+      "favorited": 3,
+      "file_size_mb": 0.06,
+      "updated_ts": 1599528966,
+      "updated": "2020-09-08",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2446481152",
+      "title": "the_paragon_3",
+      "brief": "We need you to head to Sector 2s lab. The Paragons hacked into our cameras and tracked down the location where one of their bio chemical explosive is being tested on. You need to stop them before they get their hands back on the weapon.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2446481152",
+      "category": "玩法机制",
+      "bucket": "玩法机制/theparagon",
+      "subscriptions": 98,
+      "lifetime_subscriptions": 169,
+      "views": 74,
+      "favorited": 4,
+      "file_size_mb": 0.05,
+      "updated_ts": 1638614337,
+      "updated": "2021-12-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2446297755",
+      "title": "the_paragon_2",
+      "brief": "Shit. Ambush. And they manage to set up a bomb at the top of the control tower. If the bomb explodes, it may cause a chain reaction with the bio weapon. And without any knowledge of what it is, we may be some real deep shit. You know what to do.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2446297755",
+      "category": "玩法机制",
+      "bucket": "玩法机制/theparagon",
+      "subscriptions": 95,
+      "lifetime_subscriptions": 161,
+      "views": 63,
+      "favorited": 4,
+      "file_size_mb": 0.05,
+      "updated_ts": 1617543391,
+      "updated": "2021-04-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2444869564",
+      "title": "paragons_rise_4",
+      "brief": "Good job on preventing the destruction of the train station. If that would have gone off, it could have killed hundreds. Now that you have managed to get on one of their trains, try to clear it out and stop whatever theyre trying to do on the other side. T",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2444869564",
+      "category": "玩法机制",
+      "bucket": "玩法机制/paragonsri",
+      "subscriptions": 94,
+      "lifetime_subscriptions": 167,
+      "views": 47,
+      "favorited": 3,
+      "file_size_mb": 0.05,
+      "updated_ts": 1617446131,
+      "updated": "2021-04-03",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1665218177",
+      "title": "Out in the back",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1665218177",
+      "category": "玩法机制",
+      "bucket": "玩法机制/outintheba",
+      "subscriptions": 189,
+      "lifetime_subscriptions": 322,
+      "views": 855,
+      "favorited": 6,
+      "file_size_mb": 0.0,
+      "updated_ts": 1550983668,
+      "updated": "2019-02-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637696830",
+      "title": "F.E.A.R. Kickers-interval01_armacham_sewage_insurtion",
+      "brief": "Level 2! Agent Fergie and her team is clearing the facility of bad guys as they head through the sewers to assist in the fight in the streets",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637696830",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 177,
+      "lifetime_subscriptions": 291,
+      "views": 53,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635260647,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2936027448",
+      "title": "Island Infiltration",
+      "brief": "",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2936027448",
+      "category": "玩法机制",
+      "bucket": "玩法机制/islandinfi",
+      "subscriptions": 223,
+      "lifetime_subscriptions": 298,
+      "views": 550,
+      "favorited": 4,
+      "file_size_mb": 0.66,
+      "updated_ts": 1677185535,
+      "updated": "2023-02-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2637697559",
+      "title": "F.E.A.R. Kickers-interval01_armacham_city_battle",
+      "brief": "The evil replicas have started fighting in the streets. Help the police and resuce the civlians from their homes!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2637697559",
+      "category": "玩法机制",
+      "bucket": "玩法机制/fearkicker",
+      "subscriptions": 184,
+      "lifetime_subscriptions": 299,
+      "views": 73,
+      "favorited": 1,
+      "file_size_mb": 0.13,
+      "updated_ts": 1635260710,
+      "updated": "2021-10-26",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 46.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1619523332",
+      "title": "Finnish translation",
+      "brief": "Finnish translation - Suomeksi",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1619523332",
+      "category": "玩法机制",
+      "bucket": "玩法机制/finnishtra",
+      "subscriptions": 157,
+      "lifetime_subscriptions": 289,
+      "views": 685,
+      "favorited": 2,
+      "file_size_mb": 1.46,
+      "updated_ts": 1547105247,
+      "updated": "2019-01-10",
+      "tags": [
+        "Translations"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 46.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2710527155",
+      "title": "loud assault",
+      "brief": "",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2710527155",
+      "category": "玩法机制",
+      "bucket": "玩法机制/loudassaul",
+      "subscriptions": 191,
+      "lifetime_subscriptions": 297,
+      "views": 509,
+      "favorited": 6,
+      "file_size_mb": 0.11,
+      "updated_ts": 1641510715,
+      "updated": "2022-01-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 45.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3760449820",
+      "title": "ESCAPE!",
+      "brief": "Lvl 6 Of Chapter 2 Knock Knock, Boom! Mission Type: Escape",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3760449820",
+      "category": "玩法机制",
+      "bucket": "玩法机制/escape",
+      "subscriptions": 17,
+      "lifetime_subscriptions": 25,
+      "views": 23,
+      "favorited": 0,
+      "file_size_mb": 0.13,
+      "updated_ts": 1783521784,
+      "updated": "2026-07-08",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 45.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2449044174",
+      "title": "the_paragon_6",
+      "brief": "One went off in The Central C School. We couldnt get in contact with our men that we sent there. Go see if anyone could be save and pull them back from the brink of death.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2449044174",
+      "category": "玩法机制",
+      "bucket": "玩法机制/theparagon",
+      "subscriptions": 94,
+      "lifetime_subscriptions": 157,
+      "views": 111,
+      "favorited": 3,
+      "file_size_mb": 0.05,
+      "updated_ts": 1617757495,
+      "updated": "2021-04-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 45.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2448212538",
+      "title": "the_paragon_5",
+      "brief": "Theyre making their final attack. Intel tells that they have planted a bunch of bombs in multiple different locations. We need you to get down into the sewage at central. If that goes off, thousands could be killed.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2448212538",
+      "category": "玩法机制",
+      "bucket": "玩法机制/theparagon",
+      "subscriptions": 89,
+      "lifetime_subscriptions": 152,
+      "views": 49,
+      "favorited": 3,
+      "file_size_mb": 0.04,
+      "updated_ts": 1617688136,
+      "updated": "2021-04-06",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 45.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1920046294",
+      "title": "2 ACHIVEMENTS",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920046294",
+      "category": "玩法机制",
+      "bucket": "玩法机制/2achivemen",
+      "subscriptions": 157,
+      "lifetime_subscriptions": 259,
+      "views": 404,
+      "favorited": 1,
+      "file_size_mb": 0.03,
+      "updated_ts": 1574603771,
+      "updated": "2019-11-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 44.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3322040176",
+      "title": "Quake 1 Rottweiler Mod",
+      "brief": "This mod replaces all dogs into rotties. This was mainly an excuse to add my own rottie, Spectre",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3322040176",
+      "category": "玩法机制",
+      "bucket": "玩法机制/quake1rott",
+      "subscriptions": 85,
+      "lifetime_subscriptions": 122,
+      "views": 491,
+      "favorited": 6,
+      "file_size_mb": 0.83,
+      "updated_ts": 1725160048,
+      "updated": "2024-09-01",
+      "tags": [
+        "Reskin"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 44.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2798794432",
+      "title": "Tallahassee Towers",
+      "brief": "You, Florida Man, must clean of Tallahassee Towers from one of you many mortal enemies, the Bostonians! (Play as Off-Duty Guy with a Twinkie for maximum Flordianess)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2798794432",
+      "category": "音效音乐",
+      "bucket": "音效音乐/tallahasse",
+      "subscriptions": 73,
+      "lifetime_subscriptions": 111,
+      "views": 147,
+      "favorited": 2,
+      "file_size_mb": 0.01,
+      "updated_ts": 1683995188,
+      "updated": "2023-05-14",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 43.9,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "3861256417",
+      "title": "Playable Double Dave",
+      "brief": "EN: Play as Double Dave (replaces Assaulter)! • Original Stats: 1 shell in the clip, 2.4s reload, 40 movement speed — a true hardcore challenge (late chapters can be nearly impossible solo, great for co-op). • Mechanics: Standard melee is disabled, but the",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861256417",
+      "category": "玩法机制",
+      "bucket": "玩法机制/playabledo",
+      "subscriptions": 1,
+      "lifetime_subscriptions": 1,
+      "views": 17,
+      "favorited": 0,
+      "file_size_mb": 0.04,
+      "updated_ts": 1797970066,
+      "updated": "2026-12-23",
+      "tags": [
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 43.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2447221847",
+      "title": "the_paragon_4",
+      "brief": "We managed to track them using their latest hack. We have sent our men there and we found a tunnel down. Check it out and bring back any information back.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2447221847",
+      "category": "玩法机制",
+      "bucket": "玩法机制/theparagon",
+      "subscriptions": 97,
+      "lifetime_subscriptions": 163,
+      "views": 55,
+      "favorited": 3,
+      "file_size_mb": 0.05,
+      "updated_ts": 1638615858,
+      "updated": "2021-12-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 43.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1568067777",
+      "title": "TEST1",
+      "brief": "just a test",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1568067777",
+      "category": "玩法机制",
+      "bucket": "玩法机制/test1",
+      "subscriptions": 123,
+      "lifetime_subscriptions": 219,
+      "views": 582,
+      "favorited": 1,
+      "file_size_mb": 0.51,
+      "updated_ts": 1542544596,
+      "updated": "2018-11-18",
+      "tags": [
+        "Levels",
+        "Enemies",
+        " basic testing"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 43.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2801556542",
+      "title": "this is a purfectly normal map",
+      "brief": "i made it fair maybe",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2801556542",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thisisapur",
+      "subscriptions": 130,
+      "lifetime_subscriptions": 201,
+      "views": 370,
+      "favorited": 4,
+      "file_size_mb": 0.15,
+      "updated_ts": 1651302466,
+      "updated": "2022-04-30",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 43.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1713058167",
+      "title": "Pirate Language",
+      "brief": "Changes the language to Pirate Speak , 'ave fun scurvy dogs",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1713058167",
+      "category": "玩法机制",
+      "bucket": "玩法机制/piratelang",
+      "subscriptions": 112,
+      "lifetime_subscriptions": 206,
+      "views": 244,
+      "favorited": 4,
+      "file_size_mb": 0.01,
+      "updated_ts": 1555283922,
+      "updated": "2019-04-15",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 43.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2057695743",
+      "title": "better farming",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2057695743",
+      "category": "玩法机制",
+      "bucket": "玩法机制/betterfarm",
+      "subscriptions": 148,
+      "lifetime_subscriptions": 237,
+      "views": 201,
+      "favorited": 2,
+      "file_size_mb": 0.03,
+      "updated_ts": 1586657872,
+      "updated": "2020-04-12",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 43.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1713013908",
+      "title": "Easter Granades",
+      "brief": "Changes the Granades to easter eggs",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1713013908",
+      "category": "玩法机制",
+      "bucket": "玩法机制/eastergran",
+      "subscriptions": 126,
+      "lifetime_subscriptions": 220,
+      "views": 190,
+      "favorited": 1,
+      "file_size_mb": 0.71,
+      "updated_ts": 1555350003,
+      "updated": "2019-04-16",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 42.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2717186151",
+      "title": "High ground",
+      "brief": "is over breacher i have the high ground",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2717186151",
+      "category": "玩法机制",
+      "bucket": "玩法机制/highground",
+      "subscriptions": 102,
+      "lifetime_subscriptions": 143,
+      "views": 295,
+      "favorited": 3,
+      "file_size_mb": 0.04,
+      "updated_ts": 1642016326,
+      "updated": "2022-01-13",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 42.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2058856226",
+      "title": "Farmer",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2058856226",
+      "category": "玩法机制",
+      "bucket": "玩法机制/farmer",
+      "subscriptions": 114,
+      "lifetime_subscriptions": 183,
+      "views": 342,
+      "favorited": 1,
+      "file_size_mb": 0.06,
+      "updated_ts": 1586732538,
+      "updated": "2020-04-13",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 42.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2828635654",
+      "title": "MAX PAYNE",
+      "brief": "Not ready. I have some problems with it.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2828635654",
+      "category": "玩法机制",
+      "bucket": "玩法机制/maxpayne",
+      "subscriptions": 80,
+      "lifetime_subscriptions": 183,
+      "views": 647,
+      "favorited": 4,
+      "file_size_mb": 40.41,
+      "updated_ts": 1657695790,
+      "updated": "2022-07-13",
+      "tags": [
+        "Weapons",
+        " Music",
+        " Character"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 42.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2170812193",
+      "title": "Xp Farm (invader)",
+      "brief": "just kill, explode and save the princess",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2170812193",
+      "category": "玩法机制",
+      "bucket": "玩法机制/xpfarminva",
+      "subscriptions": 94,
+      "lifetime_subscriptions": 148,
+      "views": 172,
+      "favorited": 3,
+      "file_size_mb": 0.01,
+      "updated_ts": 1595124936,
+      "updated": "2020-07-19",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 40.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3047118404",
+      "title": "ratfestation",
+      "brief": "Rats",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3047118404",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ratfestati",
+      "subscriptions": 95,
+      "lifetime_subscriptions": 143,
+      "views": 281,
+      "favorited": 2,
+      "file_size_mb": 0.01,
+      "updated_ts": 1696683410,
+      "updated": "2023-10-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 40.4,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2503266367",
+      "title": "machette land v8 zombie invasaion",
+      "brief": "here yuou gonna spectate how humans beat zombies ah its gonna lag a little bit :)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2503266367",
+      "category": "玩法机制",
+      "bucket": "玩法机制/machettela",
+      "subscriptions": 65,
+      "lifetime_subscriptions": 98,
+      "views": 170,
+      "favorited": 2,
+      "file_size_mb": 0.33,
+      "updated_ts": 1622439749,
+      "updated": "2021-05-31",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 40.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3392954624",
+      "title": "Weekend At Asad's",
+      "brief": "Explore a dreamlike scape with hidden tunnels and lot of enemies. Be careful with the hostages and make sure to not use the one way door of shame.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3392954624",
+      "category": "音效音乐",
+      "bucket": "音效音乐/weekendata",
+      "subscriptions": 38,
+      "lifetime_subscriptions": 65,
+      "views": 225,
+      "favorited": 2,
+      "file_size_mb": 0.03,
+      "updated_ts": 1735275809,
+      "updated": "2024-12-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.8,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "3026118535",
+      "title": "my frist level",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3026118535",
+      "category": "玩法机制",
+      "bucket": "玩法机制/myfristlev",
+      "subscriptions": 80,
+      "lifetime_subscriptions": 123,
+      "views": 313,
+      "favorited": 3,
+      "file_size_mb": 0.01,
+      "updated_ts": 1693072406,
+      "updated": "2023-08-27",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3573484292",
+      "title": "House Gang",
+      "brief": "House Gang",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3573484292",
+      "category": "玩法机制",
+      "bucket": "玩法机制/housegang",
+      "subscriptions": 23,
+      "lifetime_subscriptions": 43,
+      "views": 197,
+      "favorited": 1,
+      "file_size_mb": 0.02,
+      "updated_ts": 1758643963,
+      "updated": "2025-09-24",
+      "tags": [
+        "House Gang"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2227029317",
+      "title": "The Doors",
+      "brief": "The doors, What do they mean? No but really this might work now.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2227029317",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thedoors",
+      "subscriptions": 59,
+      "lifetime_subscriptions": 105,
+      "views": 226,
+      "favorited": 1,
+      "file_size_mb": 0.15,
+      "updated_ts": 1599931241,
+      "updated": "2020-09-13",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1609424894",
+      "title": "FIRSTLEVEL",
+      "brief": "my first level",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1609424894",
+      "category": "玩法机制",
+      "bucket": "玩法机制/firstlevel",
+      "subscriptions": 96,
+      "lifetime_subscriptions": 166,
+      "views": 111,
+      "favorited": 3,
+      "file_size_mb": 0.26,
+      "updated_ts": 1546263868,
+      "updated": "2018-12-31",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 39.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1906911517",
+      "title": "Nick's Level",
+      "brief": "I made this for my friend Nick, because he loves killing hostages.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1906911517",
+      "category": "音效音乐",
+      "bucket": "音效音乐/nick'sleve",
+      "subscriptions": 76,
+      "lifetime_subscriptions": 123,
+      "views": 64,
+      "favorited": 0,
+      "file_size_mb": 0.05,
+      "updated_ts": 1572972003,
+      "updated": "2019-11-06",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 38.8,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2447084338",
+      "title": "paragons_rise_6",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2447084338",
+      "category": "玩法机制",
+      "bucket": "玩法机制/paragonsri",
+      "subscriptions": 97,
+      "lifetime_subscriptions": 171,
+      "views": 83,
+      "favorited": 3,
+      "file_size_mb": 0.05,
+      "updated_ts": 1638612512,
+      "updated": "2021-12-04",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 38.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3022510598",
+      "title": "Jumping Tim",
+      "brief": "Arrest Him!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3022510598",
+      "category": "玩法机制",
+      "bucket": "玩法机制/jumpingtim",
+      "subscriptions": 60,
+      "lifetime_subscriptions": 91,
+      "views": 402,
+      "favorited": 1,
+      "file_size_mb": 0.01,
+      "updated_ts": 1692446688,
+      "updated": "2023-08-19",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 38.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2221900986",
+      "title": "just a fun level",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2221900986",
+      "category": "玩法机制",
+      "bucket": "玩法机制/justafunle",
+      "subscriptions": 87,
+      "lifetime_subscriptions": 150,
+      "views": 86,
+      "favorited": 3,
+      "file_size_mb": 0.01,
+      "updated_ts": 1599439018,
+      "updated": "2020-09-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 38.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2359255769",
+      "title": "farm xp",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2359255769",
+      "category": "玩法机制",
+      "bucket": "玩法机制/farmxp",
+      "subscriptions": 73,
+      "lifetime_subscriptions": 117,
+      "views": 153,
+      "favorited": 1,
+      "file_size_mb": 0.16,
+      "updated_ts": 1610449759,
+      "updated": "2021-01-12",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 38.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1785921704",
+      "title": "aeaeae",
+      "brief": "Yes description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1785921704",
+      "category": "玩法机制",
+      "bucket": "玩法机制/aeaeae",
+      "subscriptions": 73,
+      "lifetime_subscriptions": 130,
+      "views": 132,
+      "favorited": 0,
+      "file_size_mb": 0.32,
+      "updated_ts": 1561853908,
+      "updated": "2019-06-30",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 37.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2150673365",
+      "title": "Weapon Sound Tweaks",
+      "brief": "(Require Restart) Tweaks weapon sounds (MXC300, Trapper Rifle, Tricked-Out AK)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2150673365",
+      "category": "玩法机制",
+      "bucket": "玩法机制/weaponsoun",
+      "subscriptions": 46,
+      "lifetime_subscriptions": 86,
+      "views": 162,
+      "favorited": 3,
+      "file_size_mb": 0.22,
+      "updated_ts": 1593684721,
+      "updated": "2020-07-02",
+      "tags": [
+        "Sounds"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 37.6,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3021992840",
+      "title": "Underground",
+      "brief": "A Short Map",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3021992840",
+      "category": "玩法机制",
+      "bucket": "玩法机制/undergroun",
+      "subscriptions": 63,
+      "lifetime_subscriptions": 94,
+      "views": 220,
+      "favorited": 1,
+      "file_size_mb": 0.01,
+      "updated_ts": 1692359350,
+      "updated": "2023-08-18",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 37.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2842583910",
+      "title": "a Simple level",
+      "brief": "save the hostages",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2842583910",
+      "category": "音效音乐",
+      "bucket": "音效音乐/asimplelev",
+      "subscriptions": 59,
+      "lifetime_subscriptions": 115,
+      "views": 242,
+      "favorited": 1,
+      "file_size_mb": 0.0,
+      "updated_ts": 1659213962,
+      "updated": "2022-07-31",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 37.5,
+      "reason": "音效音乐 配额已满"
+    },
+    {
+      "id": "2353202296",
+      "title": "Kingdom",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2353202296",
+      "category": "玩法机制",
+      "bucket": "玩法机制/kingdom",
+      "subscriptions": 68,
+      "lifetime_subscriptions": 112,
+      "views": 134,
+      "favorited": 2,
+      "file_size_mb": 0.27,
+      "updated_ts": 1610024448,
+      "updated": "2021-01-07",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "Kingdom.fb"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 37.3,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3006748176",
+      "title": "La Scampia",
+      "brief": "This map is inspired by the Scampia",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3006748176",
+      "category": "玩法机制",
+      "bucket": "玩法机制/lascampia",
+      "subscriptions": 65,
+      "lifetime_subscriptions": 108,
+      "views": 86,
+      "favorited": 1,
+      "file_size_mb": 0.07,
+      "updated_ts": 1689773416,
+      "updated": "2023-07-19",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 37.1,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1920040874",
+      "title": "shhshshshshs",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920040874",
+      "category": "玩法机制",
+      "bucket": "玩法机制/shhshshshs",
+      "subscriptions": 71,
+      "lifetime_subscriptions": 118,
+      "views": 97,
+      "favorited": 1,
+      "file_size_mb": 0.03,
+      "updated_ts": 1574603339,
+      "updated": "2019-11-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 37.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3100470511",
+      "title": "Exp Farming - Easy",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3100470511",
+      "category": "玩法机制",
+      "bucket": "玩法机制/expfarming",
+      "subscriptions": 56,
+      "lifetime_subscriptions": 99,
+      "views": 226,
+      "favorited": 1,
+      "file_size_mb": 1.51,
+      "updated_ts": 1701329366,
+      "updated": "2023-11-30",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 36.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2353517877",
+      "title": "Canals",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2353517877",
+      "category": "玩法机制",
+      "bucket": "玩法机制/canals",
+      "subscriptions": 61,
+      "lifetime_subscriptions": 99,
+      "views": 156,
+      "favorited": 2,
+      "file_size_mb": 0.04,
+      "updated_ts": 1610042883,
+      "updated": "2021-01-08",
+      "tags": [
+        "Levels",
+        "Enemies",
+        "hostage",
+        "canals",
+        "canal",
+        "man",
+        "door kickers",
+        "door",
+        "kick",
+        "doors",
+        "kickers",
+        "kill",
+        "free exp",
+        "point",
+        "swat",
+        "fb"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 36.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1584501694",
+      "title": "greande",
+      "brief": "go to the basement, watch out for a hidden wall",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1584501694",
+      "category": "玩法机制",
+      "bucket": "玩法机制/greande",
+      "subscriptions": 58,
+      "lifetime_subscriptions": 100,
+      "views": 87,
+      "favorited": 1,
+      "file_size_mb": 0.27,
+      "updated_ts": 1544192611,
+      "updated": "2018-12-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 36.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1785925647",
+      "title": "test 2",
+      "brief": "aaaaaaaaaaaaaaaa",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1785925647",
+      "category": "玩法机制",
+      "bucket": "玩法机制/test2",
+      "subscriptions": 62,
+      "lifetime_subscriptions": 108,
+      "views": 118,
+      "favorited": 0,
+      "file_size_mb": 0.69,
+      "updated_ts": 1561854207,
+      "updated": "2019-06-30",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 36.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2353076083",
+      "title": "The real boss",
+      "brief": "Hard",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2353076083",
+      "category": "玩法机制",
+      "bucket": "玩法机制/therealbos",
+      "subscriptions": 61,
+      "lifetime_subscriptions": 106,
+      "views": 113,
+      "favorited": 2,
+      "file_size_mb": 0.27,
+      "updated_ts": 1610014508,
+      "updated": "2021-01-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1924939492",
+      "title": "Map of door kickers!",
+      "brief": "oopsie this is not a good map! (niki pic)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1924939492",
+      "category": "玩法机制",
+      "bucket": "玩法机制/mapofdoork",
+      "subscriptions": 55,
+      "lifetime_subscriptions": 98,
+      "views": 67,
+      "favorited": 0,
+      "file_size_mb": 0.03,
+      "updated_ts": 1575142685,
+      "updated": "2019-12-01",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2222328114",
+      "title": "doors opened and they died",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2222328114",
+      "category": "玩法机制",
+      "bucket": "玩法机制/doorsopene",
+      "subscriptions": 55,
+      "lifetime_subscriptions": 101,
+      "views": 122,
+      "favorited": 0,
+      "file_size_mb": 0.02,
+      "updated_ts": 1599486919,
+      "updated": "2020-09-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "1925736293",
+      "title": "0  test",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1925736293",
+      "category": "玩法机制",
+      "bucket": "玩法机制/0test",
+      "subscriptions": 56,
+      "lifetime_subscriptions": 96,
+      "views": 100,
+      "favorited": 0,
+      "file_size_mb": 0.02,
+      "updated_ts": 1575210070,
+      "updated": "2019-12-01",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.5,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2831950205",
+      "title": "Nightmare_in_the_Tower",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2831950205",
+      "category": "玩法机制",
+      "bucket": "玩法机制/nightmarei",
+      "subscriptions": 51,
+      "lifetime_subscriptions": 91,
+      "views": 122,
+      "favorited": 2,
+      "file_size_mb": 0.03,
+      "updated_ts": 1657223320,
+      "updated": "2022-07-08",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.2,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2763369673",
+      "title": "3(4) achievements",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2763369673",
+      "category": "玩法机制",
+      "bucket": "玩法机制/34achievem",
+      "subscriptions": 45,
+      "lifetime_subscriptions": 81,
+      "views": 176,
+      "favorited": 0,
+      "file_size_mb": 0.05,
+      "updated_ts": 1645708511,
+      "updated": "2022-02-24",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 35.0,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2067013429",
+      "title": "BFF you know..",
+      "brief": "BFF, yo can't win.. so game with your bros",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2067013429",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bffyouknow",
+      "subscriptions": 46,
+      "lifetime_subscriptions": 82,
+      "views": 79,
+      "favorited": 0,
+      "file_size_mb": 0.04,
+      "updated_ts": 1587310246,
+      "updated": "2020-04-19",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 34.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3291904426",
+      "title": "mansion hell",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3291904426",
+      "category": "玩法机制",
+      "bucket": "玩法机制/mansionhel",
+      "subscriptions": 40,
+      "lifetime_subscriptions": 65,
+      "views": 233,
+      "favorited": 1,
+      "file_size_mb": 0.02,
+      "updated_ts": 1721316789,
+      "updated": "2024-07-18",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 34.8,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2801548438",
+      "title": "hehehe part 2",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2801548438",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hehehepart",
+      "subscriptions": 43,
+      "lifetime_subscriptions": 78,
+      "views": 108,
+      "favorited": 0,
+      "file_size_mb": 0.01,
+      "updated_ts": 1651300401,
+      "updated": "2022-04-30",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 33.9,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "3234695559",
+      "title": "Lvel farm",
+      "brief": "For democracy",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3234695559",
+      "category": "玩法机制",
+      "bucket": "玩法机制/lvelfarm",
+      "subscriptions": 37,
+      "lifetime_subscriptions": 63,
+      "views": 169,
+      "favorited": 1,
+      "file_size_mb": 0.08,
+      "updated_ts": 1714331672,
+      "updated": "2024-04-29",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 33.7,
+      "reason": "玩法机制 配额已满"
+    },
+    {
+      "id": "2221920379",
+      "title": "the tower of elivation",
+      "brief": "No description",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2221920379",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thetowerof",
+      "subscriptions": 49,
+      "lifetime_subscriptions": 76,
+      "views": 57,
+      "favorited": 0,
+      "file_size_mb": 0.01,
+      "updated_ts": 1599440831,
+      "updated": "2020-09-07",
+      "tags": [
+        "Levels",
+        "Enemies"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 33.7,
+      "reason": "玩法机制 配额已满"
+    }
+  ]
+}

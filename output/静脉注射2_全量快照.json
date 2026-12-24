@@ -1,0 +1,4278 @@
+{
+  "game": {
+    "name": "静脉注射2",
+    "appid": 2608270
+  },
+  "generated_at": "2026-12-24 18:22:56",
+  "workshop_total": 172,
+  "scanned": 172,
+  "with_details": 172,
+  "count": 172,
+  "mods": [
+    {
+      "id": "3473178672",
+      "title": "Customization+",
+      "brief": "Customization, enhanced! Customization+ is a mod for Intravenous 2 that adds numerous attachments into the game. New sights, magazines, foregrips, barrels, caliber conversions, you name it! All new additions have been balanced to fit within the game. New i",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3473178672",
+      "category": "玩法机制",
+      "bucket": "玩法机制/customizat",
+      "subscriptions": 12055,
+      "lifetime_subscriptions": 12934,
+      "views": 21288,
+      "favorited": 499,
+      "file_size_mb": 0.22,
+      "updated_ts": 1791795856,
+      "updated": "2026-10-12",
+      "tags": [
+        "Weapons",
+        "Gameplay",
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 111.7
+    },
+    {
+      "id": "3552555932",
+      "title": "Extra Weapon Mods (V1.2)",
+      "brief": "Even more customization Version 1.2: Added new customization to the USP, with custom springs. Added custom world models and names for weapons with certain attachments, as well as expanded availability of existing attachments including compatibility with so",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3552555932",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extraweapo",
+      "subscriptions": 6144,
+      "lifetime_subscriptions": 6652,
+      "views": 7521,
+      "favorited": 248,
+      "file_size_mb": 0.15,
+      "updated_ts": 1791823027,
+      "updated": "2026-10-13",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 105.4
+    },
+    {
+      "id": "3494779265",
+      "title": "blackTIE's Extended Arsenal",
+      "brief": "A weapon pack made by me. Includes 17 primary weapons (14 rifles, 2 SMGs, 2 shotgun) and 6 secondary weapons. Primary: - AKM - AK-74M - AKS-74u - CQB Carbine - Delisle Carbine - G3A3 - HK33A2 - Ithaca M37 - M16A1 - M16A4 - Mk18 MOD 0 - Omen - Omen Nitemare",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3494779265",
+      "category": "玩法机制",
+      "bucket": "玩法机制/blacktie's",
+      "subscriptions": 4396,
+      "lifetime_subscriptions": 4828,
+      "views": 6429,
+      "favorited": 200,
+      "file_size_mb": 7.63,
+      "updated_ts": 1795714830,
+      "updated": "2026-11-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 104.4
+    },
+    {
+      "id": "3482577368",
+      "title": "Kraken Imports",
+      "brief": "A weapons pack. Aiming to bring exotic, well-known and oddball weapons, into the game. Pistols A gangbanger classic, well suited for close quarters or can be modified into a more long range tool. Renowned law enforcement pistol, highly regarded for its sma",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3482577368",
+      "category": "玩法机制",
+      "bucket": "玩法机制/krakenimpo",
+      "subscriptions": 3913,
+      "lifetime_subscriptions": 4357,
+      "views": 7621,
+      "favorited": 207,
+      "file_size_mb": 1.63,
+      "updated_ts": 1792407507,
+      "updated": "2026-10-19",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 102.7
+    },
+    {
+      "id": "3506989435",
+      "title": "SC-IS Mk. 2 (+OCP)",
+      "brief": "READ THE F.A.Q The Splinter Cell Integrally Suppressed Handgun (SC-IS HDG) Mk.2 is a fictional pistol based on FN 5.7 USG. As the name implies, it is inherently suppressed and is meant to be the standard sidearm of Splinter Cell operatives (if Ubisoft ever",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506989435",
+      "category": "玩法机制",
+      "bucket": "玩法机制/scismk2ocp",
+      "subscriptions": 3363,
+      "lifetime_subscriptions": 3787,
+      "views": 3296,
+      "favorited": 139,
+      "file_size_mb": 0.11,
+      "updated_ts": 1795276158,
+      "updated": "2026-11-21",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 101.3
+    },
+    {
+      "id": "3569822868",
+      "title": "RGC - R(random)Guy's cheats",
+      "brief": "Wait... I dont remember downloading this- In the past this mod was \\\"Infinite reserve ammo mutator\\\". People were asking to make it button in settings instead of mutator due to IV1:R softlock and etc. When I started learning GUI... I thought it will be too b",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3569822868",
+      "category": "玩法机制",
+      "bucket": "玩法机制/rgcrrandom",
+      "subscriptions": 2665,
+      "lifetime_subscriptions": 2966,
+      "views": 3661,
+      "favorited": 146,
+      "file_size_mb": 0.03,
+      "updated_ts": 1797609337,
+      "updated": "2026-12-18",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 100.9
+    },
+    {
+      "id": "3443562308",
+      "title": "Quieter Suppressors",
+      "brief": "DISCLAIMER: Quieter Suppressors strays away from the IV2's general idea of suppressed weapon balance. It does this for the sake of what the mod is trying to do. It will make stealth easier, and possibly in some cases trivial for some. It is paramount that",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443562308",
+      "category": "美术立绘",
+      "bucket": "美术立绘/quietersup",
+      "subscriptions": 3331,
+      "lifetime_subscriptions": 3977,
+      "views": 5066,
+      "favorited": 119,
+      "file_size_mb": 0.0,
+      "updated_ts": 1791715487,
+      "updated": "2026-10-11",
+      "tags": [
+        "Gameplay",
+        "Weapons",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 100.6
+    },
+    {
+      "id": "3561171292",
+      "title": "Zaibatsu Incident - 1st Connection",
+      "brief": "\\\"In a distant city that exists in a financial bubble on the coastal edge of a crumbling nation, three families vie for control over the burgeoning metropolis. Over time, a tentative balance has been struck between the information broker Zaibatsu, the ruthl",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3561171292",
+      "category": "玩法机制",
+      "bucket": "玩法机制/zaibatsuin",
+      "subscriptions": 2790,
+      "lifetime_subscriptions": 3171,
+      "views": 6246,
+      "favorited": 159,
+      "file_size_mb": 68.46,
+      "updated_ts": 1792853724,
+      "updated": "2026-10-24",
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 100.3
+    },
+    {
+      "id": "3372884769",
+      "title": "AK-12 & AK-15",
+      "brief": "This mod adds the AK-12 and AK-15 rifles. By looking at the mod's files you will see how to properly set up the following: - add new weapon mod categories - add new weapon mods - add new weapons - register new reload sounds - register new animations for go",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3372884769",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ak12&ak15",
+      "subscriptions": 6624,
+      "lifetime_subscriptions": 7424,
+      "views": 10708,
+      "favorited": 228,
+      "file_size_mb": 1.24,
+      "updated_ts": 1772564889,
+      "updated": "2026-03-04",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 99.2
+    },
+    {
+      "id": "3479500061",
+      "title": "Objects + (373)",
+      "brief": "Objects + An add-on to the game that brings a new, vast library of objects to your disposal to fulfill your mapmaker needs! The number on the mod title displays the amount of new objects added into the game. To quickly access any of these objects in the ma",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3479500061",
+      "category": "玩法机制",
+      "bucket": "玩法机制/objects373",
+      "subscriptions": 2750,
+      "lifetime_subscriptions": 3021,
+      "views": 3949,
+      "favorited": 100,
+      "file_size_mb": 1.2,
+      "updated_ts": 1786360508,
+      "updated": "2026-08-10",
+      "tags": [
+        "Objects",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.9
+    },
+    {
+      "id": "3552980089",
+      "title": "Intravenous 2: Blood Money",
+      "brief": "\\\"Its been 3 months since you and Steve killed Jacob and rescued your father. You are trying to lead a straight and narrow life. But there's unfinished business left on the table. Gideon is still out there... And you want his head.\\\" About this Mod/Campaign:",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3552980089",
+      "category": "玩法机制",
+      "bucket": "玩法机制/intravenou",
+      "subscriptions": 1847,
+      "lifetime_subscriptions": 2115,
+      "views": 4587,
+      "favorited": 150,
+      "file_size_mb": 64.45,
+      "updated_ts": 1791683262,
+      "updated": "2026-10-11",
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.6
+    },
+    {
+      "id": "3443562427",
+      "title": "Quieter Suppressors | Arcade Mode",
+      "brief": "DISCLAIMER: Quieter Suppressors (Arcade Mode) strays away from the IV2's general idea of suppressed weapon balance. It does this for the sake of what the mod is trying to do. It will make stealth much easier, and probably trivial for some. It is paramount",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443562427",
+      "category": "美术立绘",
+      "bucket": "美术立绘/quietersup",
+      "subscriptions": 1980,
+      "lifetime_subscriptions": 2339,
+      "views": 3287,
+      "favorited": 91,
+      "file_size_mb": 0.0,
+      "updated_ts": 1791715498,
+      "updated": "2026-10-11",
+      "tags": [
+        "Gameplay",
+        "Weapons",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.4
+    },
+    {
+      "id": "3532010478",
+      "title": "Extra Mutators (Update 2)",
+      "brief": "Brand new ways to modify your gameplay! This mod adds a collection of 23 new gameplay mutators that can change up your playthrough in various ways. Anything from minor changes to something more playstyle altering, this mod got you covered. Below is a list",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3532010478",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extramutat",
+      "subscriptions": 2467,
+      "lifetime_subscriptions": 2740,
+      "views": 5730,
+      "favorited": 135,
+      "file_size_mb": 0.02,
+      "updated_ts": 1784558123,
+      "updated": "2026-07-20",
+      "tags": [
+        "Gameplay",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 96.1
+    },
+    {
+      "id": "3817658973",
+      "title": "Project Gunfighter",
+      "brief": "Whether it's for vengeance or to save the life of someone close, you'll need the proper instruments to achieve your gunfighting needs. Enter.... https://imgur.com/tkxOowt.png Project Gunfighter is a weapon-pack for Intravenous 2, it adds five unique firea",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3817658973",
+      "category": "玩法机制",
+      "bucket": "玩法机制/projectgun",
+      "subscriptions": 1606,
+      "lifetime_subscriptions": 1684,
+      "views": 3394,
+      "favorited": 75,
+      "file_size_mb": 1.14,
+      "updated_ts": 1791777879,
+      "updated": "2026-10-12",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 95.1
+    },
+    {
+      "id": "3538629449",
+      "title": "Green Eyed Devil - NVGs Modifier",
+      "brief": "You need to buy a basic AR-15 and other weapons, but your character has from the start of his hitman career military-grade night vision goggles... sounds incorrect. Thanks to the new, more realistic visual effects, you'll feel like an apex predator hunting",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3538629449",
+      "category": "玩法机制",
+      "bucket": "玩法机制/greeneyedd",
+      "subscriptions": 1667,
+      "lifetime_subscriptions": 2306,
+      "views": 5738,
+      "favorited": 202,
+      "file_size_mb": 0.02,
+      "updated_ts": 1786640722,
+      "updated": "2026-08-14",
+      "tags": [
+        "Gameplay",
+        "Graphics",
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 94.3
+    },
+    {
+      "id": "3553127235",
+      "title": "Military EMP-357",
+      "brief": "Previously was low quality replacement mod... now adds separate gadget! This mod adds \\\"MIL-EMP-357\\\": - Costs 10k - Fire (LBM) - turn off all lights on map for ... very very big duration (but alerts all enemies!) - Aim (RMB) - turn on lights back. Check out",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3553127235",
+      "category": "音效音乐",
+      "bucket": "音效音乐/militaryem",
+      "subscriptions": 1162,
+      "lifetime_subscriptions": 1372,
+      "views": 1826,
+      "favorited": 71,
+      "file_size_mb": 0.0,
+      "updated_ts": 1795966407,
+      "updated": "2026-11-29",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.6
+    },
+    {
+      "id": "3778310837",
+      "title": "Ultimate Cheat Trainer | Intravenous 2 | Cheat Menu",
+      "brief": "Ultimate Cheat Trainer A powerful but easy-to-use in-game cheat menu for Intravenous 2. Everything runs through the official Lua mod system—no external trainer, process injection, or additional executable required. Open the menu, choose your settings, and",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778310837",
+      "category": "工具修改器",
+      "bucket": "工具修改器/ultimatech",
+      "subscriptions": 1474,
+      "lifetime_subscriptions": 1613,
+      "views": 2350,
+      "favorited": 86,
+      "file_size_mb": 0.07,
+      "updated_ts": 1790262241,
+      "updated": "2026-09-24",
+      "tags": [
+        "Gameplay",
+        "Levels",
+        "Objects",
+        "Miscellaneous",
+        "Audio",
+        "Graphics",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 93.3
+    },
+    {
+      "id": "3572414147",
+      "title": "JUGGERNAUT ARMOR",
+      "brief": "YOU ARE UP AGAINST THE WALL AND I AM THE FUCKIN WALL! This mod adds... juggernaut armor!!! - 1000 durability points - 90% damage protection and health regen (unless penetrated) - Special ability \\\"Scorpion mag\\\": every time you shoot, your reserve ammo goes",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3572414147",
+      "category": "玩法机制",
+      "bucket": "玩法机制/juggernaut",
+      "subscriptions": 969,
+      "lifetime_subscriptions": 1142,
+      "views": 1524,
+      "favorited": 64,
+      "file_size_mb": 0.06,
+      "updated_ts": 1797609318,
+      "updated": "2026-12-18",
+      "tags": [
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 92.6
+    },
+    {
+      "id": "3477094617",
+      "title": "Home Depot Dungeon - Crypt Demo Available",
+      "brief": "READ THE LATEST UPDATE/PATCH NOTE 21 LEVELS AT THE MOMENT OUT OF 42+ (2.5 out of 5 chapters) It is a random evening.. Sean refused to kiss you, and the only thing that seemed like it would help you out is drugs. Steve finally gives up to the drugs, but he",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3477094617",
+      "category": "玩法机制",
+      "bucket": "玩法机制/homedepotd",
+      "subscriptions": 1098,
+      "lifetime_subscriptions": 1497,
+      "views": 3732,
+      "favorited": 101,
+      "file_size_mb": 217.55,
+      "updated_ts": 1787744846,
+      "updated": "2026-08-26",
+      "tags": [
+        "Gameplay",
+        "Levels",
+        "Objects",
+        "Audio",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 91.2
+    },
+    {
+      "id": "3702625754",
+      "title": "HK G11 - \"Kraut Space Magic\"",
+      "brief": "The Exterminator's Arsenal proudly presents The Heckler \\u0026 Koch G11 Caseless Assault Rifle Note: This is my first mod for IV2. It's basically been a case of \\\"Wait, no one has done this yet?! Okay, I'm just gonna do it myself then...\\\" It's some kind of Kr",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3702625754",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hkg11\"krau",
+      "subscriptions": 2049,
+      "lifetime_subscriptions": 2213,
+      "views": 2524,
+      "favorited": 98,
+      "file_size_mb": 0.63,
+      "updated_ts": 1776439854,
+      "updated": "2026-04-17",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.7
+    },
+    {
+      "id": "3725155979",
+      "title": "HK421 - \"The Promise\"",
+      "brief": "The Exterminator's Arsenal proudly presents The Heckler \\u0026 Koch HK421 Machine Gun The Promise Come in, my friend, and have a look what I've got for you today! ... You might be wonderin' how I got my hands on a brand-new machine gun. Well, there's a bit of ",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3725155979",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hk421\"thep",
+      "subscriptions": 1932,
+      "lifetime_subscriptions": 2067,
+      "views": 2033,
+      "favorited": 78,
+      "file_size_mb": 0.32,
+      "updated_ts": 1778704955,
+      "updated": "2026-05-14",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.7
+    },
+    {
+      "id": "3814521793",
+      "title": "Multiplayer: 4 Player Online Co-op",
+      "brief": "4 Player Online Co-op Join the discord https://discord.gg/T57qnVpSUs Play the Intravenous 2 campaign online with up to 3 other players. One player hosts and plays as usual, the others join, even in the middle of a level. ⚠ Work in progress! Desyncs, odd AI",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3814521793",
+      "category": "音效音乐",
+      "bucket": "音效音乐/multiplaye",
+      "subscriptions": 784,
+      "lifetime_subscriptions": 869,
+      "views": 2570,
+      "favorited": 163,
+      "file_size_mb": 0.71,
+      "updated_ts": 1793458378,
+      "updated": "2026-10-31",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 90.5
+    },
+    {
+      "id": "3443561786",
+      "title": "Honey Badger Remastered + .300 BLK",
+      "brief": "Adds the AAC Honey Badger and .300 Blackout as a new caliber into Intravenous 2. Based on my Honey Badger mod for Intravenous 1, this is essentially a remake with new sprites, sound and more. It is balanced to be a similarish alternative to the AS VAL, and",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443561786",
+      "category": "玩法机制",
+      "bucket": "玩法机制/honeybadge",
+      "subscriptions": 7561,
+      "lifetime_subscriptions": 8207,
+      "views": 7234,
+      "favorited": 238,
+      "file_size_mb": 1.36,
+      "updated_ts": 1746895062,
+      "updated": "2025-05-11",
+      "tags": [
+        "Weapons",
+        "Gameplay",
+        "Objects",
+        "Audio",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.7
+    },
+    {
+      "id": "3506330855",
+      "title": "HK416",
+      "brief": "Sounds, most attachments and their descriptions were inspired or taken from the Urban Decay mod pack for Garry's Mod. https://imgur.com/taWMtbT.png \\\"Created by the German company Heckler \\u0026 Koch, HK416 is one of the most advanced assault rifles. Despite t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506330855",
+      "category": "音效音乐",
+      "bucket": "音效音乐/hk416",
+      "subscriptions": 5726,
+      "lifetime_subscriptions": 6282,
+      "views": 5794,
+      "favorited": 195,
+      "file_size_mb": 0.33,
+      "updated_ts": 1751192953,
+      "updated": "2025-06-29",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.3
+    },
+    {
+      "id": "3443562205",
+      "title": "Beretta Duology",
+      "brief": "Adds the Beretta 92FS and Beretta M93 Raffica into Intravenous 2. They both have custom sprites, and unique attachments and traits that make them stand out from the other handguns in the game. I hope you enjoy. Please leave any feedback and or suggestions",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443562205",
+      "category": "玩法机制",
+      "bucket": "玩法机制/berettaduo",
+      "subscriptions": 5186,
+      "lifetime_subscriptions": 5686,
+      "views": 4602,
+      "favorited": 140,
+      "file_size_mb": 0.08,
+      "updated_ts": 1753982642,
+      "updated": "2025-08-01",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 89.0
+    },
+    {
+      "id": "3548922353",
+      "title": "Arena Shootout (Update v1.2)",
+      "brief": "Created by Avo and TerriTheTerri-Ble, this mod brings a custom campaign called \\\"ARENA SHOOTOUT\\\" to the game. REQUIRES THE \\\"OBJECTS + MOD\\\" AS OF UPDATE v1.2 Fight off your opponents on five different maps, with a unique character on each. Upgrade your equip",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3548922353",
+      "category": "玩法机制",
+      "bucket": "玩法机制/arenashoot",
+      "subscriptions": 2684,
+      "lifetime_subscriptions": 3047,
+      "views": 6491,
+      "favorited": 159,
+      "file_size_mb": 28.54,
+      "updated_ts": 1762530294,
+      "updated": "2025-11-07",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 88.7
+    },
+    {
+      "id": "3623782679",
+      "title": "Detective - Support Mod",
+      "brief": "This is a support mod, it doesn't impact gameplay and isn't useful if you are not a modder. You want to check if another mod is loaded to adapt your mod's behavior, but there's no built-in way to do it? Detective is here for you. This mod provides: - A sha",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3623782679",
+      "category": "玩法机制",
+      "bucket": "玩法机制/detectives",
+      "subscriptions": 955,
+      "lifetime_subscriptions": 1141,
+      "views": 1893,
+      "favorited": 29,
+      "file_size_mb": 0.0,
+      "updated_ts": 1786640745,
+      "updated": "2026-08-14",
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.7
+    },
+    {
+      "id": "3750190439",
+      "title": "NVG Variations 2.0",
+      "brief": "Bored of the greenish NVG? NVG Variations 1.0 doesn't satisfy you, and you want your custom color? This is the mod for you. This mod adds: - A fully customizable NVG shader, with a widget in the pause menu, displaying real-time modifications and saved betw",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3750190439",
+      "category": "玩法机制",
+      "bucket": "玩法机制/nvgvariati",
+      "subscriptions": 827,
+      "lifetime_subscriptions": 911,
+      "views": 2399,
+      "favorited": 66,
+      "file_size_mb": 0.02,
+      "updated_ts": 1786640773,
+      "updated": "2026-08-14",
+      "tags": [
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.1
+    },
+    {
+      "id": "3607174666",
+      "title": "OST+  (52+2)",
+      "brief": "Need more tracks for your maps?? Worry not! For this mod is made for mapmakers that are seeking for that \\\"extra\\\" The number in the title represents how many tracks you get by downloading this mod. The + number displays how many tracks are available as ambi",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3607174666",
+      "category": "音效音乐",
+      "bucket": "音效音乐/ost522",
+      "subscriptions": 830,
+      "lifetime_subscriptions": 945,
+      "views": 1408,
+      "favorited": 50,
+      "file_size_mb": 265.32,
+      "updated_ts": 1788732206,
+      "updated": "2026-09-07",
+      "tags": [
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 88.1
+    },
+    {
+      "id": "3544170468",
+      "title": "Intravenous 2: Corporate Killer (Prologue)",
+      "brief": "The prologue campaign for the fan made non cannon sequel/continuation of Intravenous 2. The Intravenous 2: Corporate Killer Prologue follows Vince, a regular office worker turned trained assassin being forced to eliminate competition for his psychotic boss",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3544170468",
+      "category": "玩法机制",
+      "bucket": "玩法机制/intravenou",
+      "subscriptions": 3082,
+      "lifetime_subscriptions": 3639,
+      "views": 7897,
+      "favorited": 255,
+      "file_size_mb": 71.89,
+      "updated_ts": 1755209313,
+      "updated": "2025-08-15",
+      "tags": [
+        "Levels",
+        "Gameplay",
+        "Objects",
+        "Graphics",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 87.0
+    },
+    {
+      "id": "3708546782",
+      "title": "VAG 73 - Experimental Soviet Firepower Marvel",
+      "brief": "The Exterminator's Arsenal proudly presents The Gerasimenko VAG-73 Machine Pistol Note: Special thanks to h00st0n for suggesting this gun. The brainchild of one man Ahhh... The VAG-73! Where do I even start? Vladimir Alekseevich Gerasimenko was an engineer",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3708546782",
+      "category": "玩法机制",
+      "bucket": "玩法机制/vag73exper",
+      "subscriptions": 1235,
+      "lifetime_subscriptions": 1359,
+      "views": 1532,
+      "favorited": 50,
+      "file_size_mb": 0.57,
+      "updated_ts": 1778704969,
+      "updated": "2026-05-14",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 87.0
+    },
+    {
+      "id": "3457136488",
+      "title": "LevelPlayStatsMod",
+      "brief": "A simple mod that displays in-game kill stats (in game pause menu). The mod displays: how many enemies did the player kill; how many enemies died (not only the player killed); how many enemies stunned; how many civilians the player killed; how many civilia",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3457136488",
+      "category": "玩法机制",
+      "bucket": "玩法机制/levelplays",
+      "subscriptions": 4848,
+      "lifetime_subscriptions": 5241,
+      "views": 9759,
+      "favorited": 231,
+      "file_size_mb": 0.05,
+      "updated_ts": 1745154361,
+      "updated": "2025-04-20",
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.6
+    },
+    {
+      "id": "3470061134",
+      "title": "Sean's Sprite Fixes",
+      "brief": "Simply put, this mod fixes some glitchy or odd looking sprites for certain weapons in Intravenous 2. This is done by just replaces the sprites in question with the ones I tweaked myself. The sprites presented in the comparisons aren't the only ones, they a",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3470061134",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sean'sspri",
+      "subscriptions": 1416,
+      "lifetime_subscriptions": 1599,
+      "views": 2145,
+      "favorited": 40,
+      "file_size_mb": 0.08,
+      "updated_ts": 1772089853,
+      "updated": "2026-02-26",
+      "tags": [
+        "Graphics",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 86.0
+    },
+    {
+      "id": "3811012675",
+      "title": "Odede Dispute - 2nd Connection",
+      "brief": "The sequel to Zaibatsu Incident - 1st Connection! https://steamcommunity.com/sharedfiles/filedetails/?id=3561171292 (Upvotes appreciated!) \\\"The balance in Meilien has shattered, and now each Family is in a desperate bid to seize more power following the ca",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3811012675",
+      "category": "玩法机制",
+      "bucket": "玩法机制/odededispu",
+      "subscriptions": 450,
+      "lifetime_subscriptions": 503,
+      "views": 1049,
+      "favorited": 35,
+      "file_size_mb": 98.44,
+      "updated_ts": 1794854563,
+      "updated": "2026-11-17",
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.8
+    },
+    {
+      "id": "3443562077",
+      "title": "Vector .45 ACP Conversion",
+      "brief": "DISCLAIMER: You must own the Intravenous 2 Supporter Pack in order to use this attachment, the mod now contains a check to see if you have the Supporter Pack. If you do not have it installed, the script for the new attachment will not fire, preventing any",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443562077",
+      "category": "玩法机制",
+      "bucket": "玩法机制/vector45ac",
+      "subscriptions": 3500,
+      "lifetime_subscriptions": 3958,
+      "views": 2191,
+      "favorited": 100,
+      "file_size_mb": 0.0,
+      "updated_ts": 1755596080,
+      "updated": "2025-08-19",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.7
+    },
+    {
+      "id": "3569940060",
+      "title": "Glock-18 attachments!",
+      "brief": "No longer supported Adds some (5) attachments for Glock-18: 1. Stock (reduces recoil) 2. Foregrip (reduces recoil, but takes bottom rail (laser) slot) 3.Extended barrel (for people who like using this) 4. Threaded \\\"Match\\\" barrel (idk why its not here in va",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3569940060",
+      "category": "玩法机制",
+      "bucket": "玩法机制/glock18att",
+      "subscriptions": 1983,
+      "lifetime_subscriptions": 2175,
+      "views": 1695,
+      "favorited": 76,
+      "file_size_mb": 0.01,
+      "updated_ts": 1765717608,
+      "updated": "2025-12-14",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.5
+    },
+    {
+      "id": "3528994644",
+      "title": "Extra NPC Visuals (Update 1)",
+      "brief": "Expand your roster of NPCs with Extra NPC Visuals! Features: Total of 39 new NPC visuals 24 for goons and 15 for pedestrians. These can be accessed directly from the visual selection menu in the level editor Made Steve and Sean be able to be selected as vi",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3528994644",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/extranpcvi",
+      "subscriptions": 2873,
+      "lifetime_subscriptions": 3210,
+      "views": 4762,
+      "favorited": 147,
+      "file_size_mb": 22.44,
+      "updated_ts": 1754573715,
+      "updated": "2025-08-07",
+      "tags": [
+        "Miscellaneous",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 85.4
+    },
+    {
+      "id": "3840263049",
+      "title": "KS-23",
+      "brief": "This mod adds USSR-made KS-23 shotgun and 6 different ammo types for it: 1. 4 gauge buckshot 2. \\\"Zvezda\\\" (flashbang ammo) 3. \\\"Cheremuha - 7M\\\" (sleep gas ammo) 4. Dragon breath ammo. 5. Slug ammo that breaks-open doors and pierces through them 6. Non lethal",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3840263049",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ks23",
+      "subscriptions": 394,
+      "lifetime_subscriptions": 412,
+      "views": 504,
+      "favorited": 22,
+      "file_size_mb": 0.25,
+      "updated_ts": 1796757032,
+      "updated": "2026-12-09",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 84.5
+    },
+    {
+      "id": "3475373689",
+      "title": "Combat Knife",
+      "brief": "A tool that will aid you even when guns fail. A must on the battlefield.... The Combat Knife. The Combat Knife is a gear equipment similar to the throwing knife, however it cannot be thrown and it deals more damage (75 total, hand to hand level 3 = +25% dm",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3475373689",
+      "category": "玩法机制",
+      "bucket": "玩法机制/combatknif",
+      "subscriptions": 2575,
+      "lifetime_subscriptions": 3020,
+      "views": 4015,
+      "favorited": 117,
+      "file_size_mb": 0.01,
+      "updated_ts": 1752876374,
+      "updated": "2025-07-19",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.7
+    },
+    {
+      "id": "3856041273",
+      "title": "Extended Ordnances",
+      "brief": "More gadgets, more ways to approach a tactical encounter... Extended Ordnances is a mod that adds several gadgets and utility weapons. Each item is designed to expand both your lethal and non-lethal potential. https://i.imgur.com/phYrxFU.png The TC68 is a",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856041273",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extendedor",
+      "subscriptions": 313,
+      "lifetime_subscriptions": 328,
+      "views": 627,
+      "favorited": 33,
+      "file_size_mb": 2.57,
+      "updated_ts": 1797795608,
+      "updated": "2026-12-21",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.6
+    },
+    {
+      "id": "3402840597",
+      "title": "MK22 Hushpuppy",
+      "brief": "This is an MK22 Hush Puppy from MGS3 Capacity: 8 + 1 Firerate: 169 (nice) Mods (10): glowsights, reddot, laser, laser lr, comfort grip, extended magazine, threaded match barrel, threated barrel, suppressor, manual suppressor (without the booster) The gun e",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3402840597",
+      "category": "音效音乐",
+      "bucket": "音效音乐/mk22hushpu",
+      "subscriptions": 4552,
+      "lifetime_subscriptions": 5268,
+      "views": 10964,
+      "favorited": 174,
+      "file_size_mb": 7.18,
+      "updated_ts": 1736799509,
+      "updated": "2025-01-14",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 83.2
+    },
+    {
+      "id": "3833590735",
+      "title": "Akimbo | Dual Wield Pistols",
+      "brief": "Akimbo | Dual Wield Pistols Adds an Akimbo (Dual Wield) attachment to every pistol except the VP9. Modded pistols get it automatically too, but that may not work 100% correctly. To get it: pick a pistol in the loadout and buy the new Dual Wield attachment.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833590735",
+      "category": "玩法机制",
+      "bucket": "玩法机制/akimbodual",
+      "subscriptions": 332,
+      "lifetime_subscriptions": 379,
+      "views": 824,
+      "favorited": 37,
+      "file_size_mb": 0.71,
+      "updated_ts": 1793803271,
+      "updated": "2026-11-04",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.9
+    },
+    {
+      "id": "3399573106",
+      "title": "PKM",
+      "brief": "I introduce you to the PKM Mod! it contains: -12 attachments -firerate of 800 rounds per minute -is chambered in 7,62x39mm (cuz me lazy lol) this mod is made by territheterrible on discord Big thanks to Avo for helping my stupid arse \\u003c3",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3399573106",
+      "category": "玩法机制",
+      "bucket": "玩法机制/pkm",
+      "subscriptions": 4831,
+      "lifetime_subscriptions": 5504,
+      "views": 8916,
+      "favorited": 192,
+      "file_size_mb": 0.29,
+      "updated_ts": 1736799524,
+      "updated": "2025-01-14",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.6
+    },
+    {
+      "id": "3489769201",
+      "title": "AMT Hardballer",
+      "brief": "This mod adds the AMT Hardballer into Intravenous 2. It is basically an M1911 alternative (like its irl counterpart) for those without the Supporter Pack. A pretty versatile weapon at most ranges thanks to 2 types of caliber conversions (.40S\\u0026W or 10mm), ",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489769201",
+      "category": "音效音乐",
+      "bucket": "音效音乐/amthardbal",
+      "subscriptions": 2129,
+      "lifetime_subscriptions": 2442,
+      "views": 1798,
+      "favorited": 83,
+      "file_size_mb": 0.32,
+      "updated_ts": 1755954942,
+      "updated": "2025-08-23",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.5
+    },
+    {
+      "id": "3491043550",
+      "title": "Staccato P",
+      "brief": "This mod adds the Staccato P into Intravenous 2. This is an overhaul of the old STI 2011 mod with custom sounds, redesigned sprites and some additional attachments. Available variants: - Modern Staccato P - Staccato P 2019/STI 2011 - Staccato XL - STI Edge",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3491043550",
+      "category": "玩法机制",
+      "bucket": "玩法机制/staccatop",
+      "subscriptions": 2553,
+      "lifetime_subscriptions": 2883,
+      "views": 2072,
+      "favorited": 90,
+      "file_size_mb": 0.51,
+      "updated_ts": 1752516013,
+      "updated": "2025-07-15",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.4
+    },
+    {
+      "id": "3391768573",
+      "title": "The Christmas Story",
+      "brief": "About the mod : It's Christmas soon - and Steve with Sean decide to celebrate it together. What could possibly go wrong? As it turns out, everything. The Christmas Story is a custom campaign consisting of 8 (5 gameplay + 3 hideout) levels. Includes custom",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3391768573",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thechristm",
+      "subscriptions": 3814,
+      "lifetime_subscriptions": 4616,
+      "views": 13388,
+      "favorited": 201,
+      "file_size_mb": 88.91,
+      "updated_ts": 1736607488,
+      "updated": "2025-01-11",
+      "tags": [
+        "Levels",
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 82.2
+    },
+    {
+      "id": "3447379547",
+      "title": "METRO",
+      "brief": "Stealth level. The story : Steve was careless. He got too close to a secret government agency and was taken captive. Now imprisoned in an old, abandoned subway, he must find a way to escape. ----------------- How to play METRO ? Once the main campaign is f",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3447379547",
+      "category": "玩法机制",
+      "bucket": "玩法机制/metro",
+      "subscriptions": 2962,
+      "lifetime_subscriptions": 3496,
+      "views": 8221,
+      "favorited": 143,
+      "file_size_mb": 0.35,
+      "updated_ts": 1742334880,
+      "updated": "2025-03-19",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.9
+    },
+    {
+      "id": "3829272673",
+      "title": "Heat Signature Standard & Concussive Pistols",
+      "brief": "Adds the standard Gun and the Concussive Gun from the 2017 roguelike Heat Signature into Intravenous 2, complete with sounds and weapon attachments. The Heat Signature logo and foreground gun sprites in the preview image are owned by Suspicious Development",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829272673",
+      "category": "玩法机制",
+      "bucket": "玩法机制/heatsignat",
+      "subscriptions": 240,
+      "lifetime_subscriptions": 258,
+      "views": 663,
+      "favorited": 17,
+      "file_size_mb": 0.08,
+      "updated_ts": 1797417326,
+      "updated": "2026-12-16",
+      "tags": [
+        "Weapons",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.8
+    },
+    {
+      "id": "3469752632",
+      "title": "Flamethrower",
+      "brief": "Ever said; \\\"Hmm this game so poopoo because stealth is veeery important\\\"? Well neither did I but I work unlike most of you unemployed people and WANT THIS TO BE FASTER PACED AAAAAAAA Anyways here y'all go. Functional flamethrower mod that also offers attac",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3469752632",
+      "category": "音效音乐",
+      "bucket": "音效音乐/flamethrow",
+      "subscriptions": 2773,
+      "lifetime_subscriptions": 3244,
+      "views": 4090,
+      "favorited": 149,
+      "file_size_mb": 0.13,
+      "updated_ts": 1746039823,
+      "updated": "2025-05-01",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.7
+    },
+    {
+      "id": "3474052846",
+      "title": "Minigun",
+      "brief": "THE THUMBNAIL IS SHIT BECAUSE GAME DOES NOT WANT TO UPLOAD THE ACTUAL THUMBNAIL AND ITS PISSING ME OFF! Anyways... You ever said \\\"oh man.. if only there was something to fuel my bloodthisty and trigger happy urges\\\" while playing the nightclub mission? Well",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3474052846",
+      "category": "玩法机制",
+      "bucket": "玩法机制/minigun",
+      "subscriptions": 2084,
+      "lifetime_subscriptions": 2520,
+      "views": 2474,
+      "favorited": 92,
+      "file_size_mb": 0.12,
+      "updated_ts": 1752876390,
+      "updated": "2025-07-19",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.6
+    },
+    {
+      "id": "3647195823",
+      "title": "Skarr's Suppressor Adjustments",
+      "brief": "Overhauled stats for suppressors and subsonic ammunition This mod changes suppressor and subsonic ammo stats to increase diversity in the game's arsenal, trying to follow realistic expectations while at the same time keeping the balance of the game intact.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3647195823",
+      "category": "玩法机制",
+      "bucket": "玩法机制/skarr'ssup",
+      "subscriptions": 844,
+      "lifetime_subscriptions": 1015,
+      "views": 2256,
+      "favorited": 54,
+      "file_size_mb": 0.01,
+      "updated_ts": 1769116956,
+      "updated": "2026-01-23",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.5
+    },
+    {
+      "id": "3473566554",
+      "title": "DS Arms SA58 FAL",
+      "brief": "Adds the DS Arms version of the FN FAL to the game Balanced around being an overall more versatile weapon then the HK417, with slightly worse accuracy/stability stats, but with higher base damage and a greater assortment of attachments,, including a drum m",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3473566554",
+      "category": "玩法机制",
+      "bucket": "玩法机制/dsarmssa58",
+      "subscriptions": 2848,
+      "lifetime_subscriptions": 3211,
+      "views": 2148,
+      "favorited": 113,
+      "file_size_mb": 0.17,
+      "updated_ts": 1747431421,
+      "updated": "2025-05-17",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.3
+    },
+    {
+      "id": "3443561874",
+      "title": "HK51",
+      "brief": "Adds the H\\u0026K HK51 into Intravenous 2. This was my first weapon mod for IV2, and was initially released during the v1.2.0 BETA. Features custom sprites and sound. Balanced to be an inaccurate, very agile but high recoil alternative to the HK417. I hope you",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443561874",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hk51",
+      "subscriptions": 3626,
+      "lifetime_subscriptions": 4057,
+      "views": 2198,
+      "favorited": 109,
+      "file_size_mb": 1.02,
+      "updated_ts": 1742628540,
+      "updated": "2025-03-22",
+      "tags": [
+        "Weapons",
+        "Audio",
+        "Graphics",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 81.2
+    },
+    {
+      "id": "3825972899",
+      "title": "PRONE, AIM, FIRE!",
+      "brief": "Experimental / Proof-of-Concept mod. Created quickly using AI assistance in my spare time. Might be unoptimized. Intravenous 2 still had no ability to prone while also firing, so while waiting for IV 3, lets enjoy IV 2 and IV 1 Remastered once more with th",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825972899",
+      "category": "玩法机制",
+      "bucket": "玩法机制/proneaimfi",
+      "subscriptions": 249,
+      "lifetime_subscriptions": 277,
+      "views": 444,
+      "favorited": 19,
+      "file_size_mb": 1.35,
+      "updated_ts": 1794443061,
+      "updated": "2026-11-12",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.2
+    },
+    {
+      "id": "3394907574",
+      "title": "SG552",
+      "brief": "Mod that brings an SG552 into the game. It has couple of attachments. And one of them is a (fictional) BELTFED conversion. Not only it gives you 150 rounds of ammunition, but it also increases the fire rate above 1000 rpm (for shits and giggles)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3394907574",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sg552",
+      "subscriptions": 3576,
+      "lifetime_subscriptions": 4128,
+      "views": 3482,
+      "favorited": 110,
+      "file_size_mb": 0.22,
+      "updated_ts": 1739721807,
+      "updated": "2025-02-17",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 80.2
+    },
+    {
+      "id": "3383071669",
+      "title": "Penthouse",
+      "brief": "Tight small map with many ways to sneak through Objectives : Steal the laptop Extract to where you came from Ghost playstyle can be achieved from beginning to end Map Variant : Penthouse Assault https://steamcommunity.com/sharedfiles/filedetails/?id=341638",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3383071669",
+      "category": "音效音乐",
+      "bucket": "音效音乐/penthouse",
+      "subscriptions": 3003,
+      "lifetime_subscriptions": 3526,
+      "views": 5381,
+      "favorited": 95,
+      "file_size_mb": 5.81,
+      "updated_ts": 1738080615,
+      "updated": "2025-01-29",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.6
+    },
+    {
+      "id": "3558964325",
+      "title": "Extra Vocal Goons",
+      "brief": "Have you ever wished to hear goons call out when they are reloading or just felt awkward without enemies screaming at you? This mod fixes that! This is a mod which adds a collection of mutators which cause goons to yell out voicelines from various games du",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3558964325",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extravocal",
+      "subscriptions": 1304,
+      "lifetime_subscriptions": 1564,
+      "views": 2241,
+      "favorited": 77,
+      "file_size_mb": 11.47,
+      "updated_ts": 1756575534,
+      "updated": "2025-08-31",
+      "tags": [
+        "Gameplay",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.6
+    },
+    {
+      "id": "3571973056",
+      "title": "Military Vests",
+      "brief": "a few variants of armors for military use moddb page is up: https://www.moddb.com/mods/military-vests",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3571973056",
+      "category": "玩法机制",
+      "bucket": "玩法机制/militaryve",
+      "subscriptions": 1606,
+      "lifetime_subscriptions": 1812,
+      "views": 2861,
+      "favorited": 89,
+      "file_size_mb": 0.02,
+      "updated_ts": 1767104473,
+      "updated": "2025-12-30",
+      "tags": [
+        "Gameplay",
+        "Miscellaneous",
+        "Objects",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.2
+    },
+    {
+      "id": "3482050298",
+      "title": "Heckler & Koch XM8",
+      "brief": "Adds the H\\u0026K XM8 to the game A more versatile prototype wapon derived from the G36C, it has a variety of attachments, including an extended barrel, 4x Scope and Drum Mag for DMR/LMG configurations, as well as a (totally balanced) 7.62x51mm conversion that",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3482050298",
+      "category": "玩法机制",
+      "bucket": "玩法机制/heckler&ko",
+      "subscriptions": 2200,
+      "lifetime_subscriptions": 2487,
+      "views": 1536,
+      "favorited": 83,
+      "file_size_mb": 0.17,
+      "updated_ts": 1747342783,
+      "updated": "2025-05-16",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 79.1
+    },
+    {
+      "id": "3443447583",
+      "title": "GNN",
+      "brief": "Play as Sean as he embarks on his first hitman job, only for it to have consequences after the story of Intravenous 2 If you want the lore, watch this: https://www.youtube.com/watch?v=vGU8hM6OYE0\\u0026t=165s Also if you don't want to go through the workshop, d",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443447583",
+      "category": "玩法机制",
+      "bucket": "玩法机制/gnn",
+      "subscriptions": 1653,
+      "lifetime_subscriptions": 2063,
+      "views": 5834,
+      "favorited": 112,
+      "file_size_mb": 65.9,
+      "updated_ts": 1745792780,
+      "updated": "2025-04-28",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.9
+    },
+    {
+      "id": "3648027216",
+      "title": "Skarr's BodyArmor Adjustments",
+      "brief": "Mod focused on bringing more believable protection and diversifying the 3 available choices in body armor. Changes: Penetration plays a much greater role in how much damage is dealt. Penetrated damage has very little mitigation or regen factor even versus",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3648027216",
+      "category": "玩法机制",
+      "bucket": "玩法机制/skarr'sbod",
+      "subscriptions": 599,
+      "lifetime_subscriptions": 672,
+      "views": 1911,
+      "favorited": 43,
+      "file_size_mb": 0.01,
+      "updated_ts": 1769105769,
+      "updated": "2026-01-23",
+      "tags": [
+        "Gameplay",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.9
+    },
+    {
+      "id": "3646493502",
+      "title": "Realism Difficulty",
+      "brief": "Unlike most other difficulties that focus on full damage increase for both parties while most other rules stay the same, this one focuses on torturing the player, whilst enemies will feel like they are playing on Easy against you. Realism Difficulty featur",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3646493502",
+      "category": "音效音乐",
+      "bucket": "音效音乐/realismdif",
+      "subscriptions": 497,
+      "lifetime_subscriptions": 640,
+      "views": 4054,
+      "favorited": 69,
+      "file_size_mb": 0.02,
+      "updated_ts": 1768414701,
+      "updated": "2026-01-15",
+      "tags": [
+        "Gameplay",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 78.7
+    },
+    {
+      "id": "3843001552",
+      "title": "Backup radio",
+      "brief": "Ever lost a gunfight and thought \\\"Man, I really wish I had a holy fuckin army to fight on my side\\\"? Now... you can have one. This mod adds \\\"Blackstone radio\\\" gadget *Left click (fire) - summon friendly mercenary *Right click (aim) - check your \\\"army\\\" sta",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843001552",
+      "category": "音效音乐",
+      "bucket": "音效音乐/backupradi",
+      "subscriptions": 139,
+      "lifetime_subscriptions": 155,
+      "views": 535,
+      "favorited": 20,
+      "file_size_mb": 0.12,
+      "updated_ts": 1796738572,
+      "updated": "2026-12-08",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.8
+    },
+    {
+      "id": "3852545209",
+      "title": "Ninja Pack",
+      "brief": "Ninja Pack Six new tools for the silent approach. Katana (pistol slot) A long blade for melee only. It reaches more than twice as far as a knife, one swing kills most goons, and it cuts throats from behind. Run at a goon's back and swing: a silent kill. It",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852545209",
+      "category": "音效音乐",
+      "bucket": "音效音乐/ninjapack",
+      "subscriptions": 160,
+      "lifetime_subscriptions": 193,
+      "views": 368,
+      "favorited": 16,
+      "file_size_mb": 0.05,
+      "updated_ts": 1796669901,
+      "updated": "2026-12-08",
+      "tags": [
+        "Weapons",
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "config",
+          "json"
+        ]
+      },
+      "score": 77.8
+    },
+    {
+      "id": "3592522872",
+      "title": "Revolver attachments",
+      "brief": "THIS MODS NEEDS SUPPORTER PACK TO WORK!!!!! Theres currently compatibility issue with customisation+, we gonna fix it very soon Band aid fix for now: 1. Go to Customisation+ files (steamapps\\\\workshop\\\\content\\\\2608270\\\\3473178672) 2. Open ammo.lua 3. Override",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3592522872",
+      "category": "玩法机制",
+      "bucket": "玩法机制/revolverat",
+      "subscriptions": 786,
+      "lifetime_subscriptions": 915,
+      "views": 1355,
+      "favorited": 45,
+      "file_size_mb": 0.02,
+      "updated_ts": 1761592351,
+      "updated": "2025-10-28",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.4
+    },
+    {
+      "id": "3595639521",
+      "title": "Return Fire More",
+      "brief": "Wanting to add a little extra intensity to some gunfights? Maybe some friendly-fire chaos among enemies? Do you just really like the sound of the guns mixing with the high-intensity music? This mod should have you covered. Adds a mutator that you can enabl",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3595639521",
+      "category": "玩法机制",
+      "bucket": "玩法机制/returnfire",
+      "subscriptions": 687,
+      "lifetime_subscriptions": 789,
+      "views": 2106,
+      "favorited": 77,
+      "file_size_mb": 0.0,
+      "updated_ts": 1761734863,
+      "updated": "2025-10-29",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.2
+    },
+    {
+      "id": "3811295348",
+      "title": "Odede Dispute - Custom Animations Patch",
+      "brief": "Custom animations support for Odede Dispute. Without this, modded weapons with custom animations will default to Steve. Weapons supported: - AK-12 \\u0026 AK-15 by Avo - blackTIE's Extended Arsenal by me - Katana by Trickyy Cluckk - Project Gunfighter by sean L",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3811295348",
+      "category": "玩法机制",
+      "bucket": "玩法机制/odededispu",
+      "subscriptions": 187,
+      "lifetime_subscriptions": 211,
+      "views": 457,
+      "favorited": 10,
+      "file_size_mb": 0.19,
+      "updated_ts": 1790859079,
+      "updated": "2026-10-01",
+      "tags": [
+        "Miscellaneous",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 77.2
+    },
+    {
+      "id": "3570351257",
+      "title": "Steel Plate Mod",
+      "brief": "Plate carrier with a steel plate. Much more durable than the ceramic plate, but is heavier. Provides level III protection. Adds (and shows how to add) a new armor type. Google link: https://drive.google.com/drive/folders/1wNGJ22HQwX74GQGd9uvHqyvDURFy1NlO?u",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3570351257",
+      "category": "玩法机制",
+      "bucket": "玩法机制/steelplate",
+      "subscriptions": 814,
+      "lifetime_subscriptions": 975,
+      "views": 1717,
+      "favorited": 48,
+      "file_size_mb": 0.02,
+      "updated_ts": 1758209578,
+      "updated": "2025-09-18",
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.6
+    },
+    {
+      "id": "3443301073",
+      "title": "Night Chaos",
+      "brief": "A regular working day for a mercenary has turned into a nightmare. Having lost your colleagues, you will have to make your way through a crowd of police and special forces. You can complete the level without killing anyone or arrange a real massacre. The l",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443301073",
+      "category": "音效音乐",
+      "bucket": "音效音乐/nightchaos",
+      "subscriptions": 1011,
+      "lifetime_subscriptions": 1281,
+      "views": 2145,
+      "favorited": 43,
+      "file_size_mb": 12.21,
+      "updated_ts": 1753019553,
+      "updated": "2025-07-20",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.5
+    },
+    {
+      "id": "3782906427",
+      "title": "Steve's Night Out",
+      "brief": "Steve has a night out in the town, letting off some stress. Press Load Map, and select Back Alley under the Miscellaneous tab.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3782906427",
+      "category": "玩法机制",
+      "bucket": "玩法机制/steve'snig",
+      "subscriptions": 361,
+      "lifetime_subscriptions": 416,
+      "views": 1386,
+      "favorited": 23,
+      "file_size_mb": 6.9,
+      "updated_ts": 1786823635,
+      "updated": "2026-08-16",
+      "tags": [
+        "Objects",
+        "Levels",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.5
+    },
+    {
+      "id": "3568263810",
+      "title": "Masochist difficulty",
+      "brief": "This mod is fully remaked and now works as actual masochist from Intravenous 2: Mercenarism! Check out my other mods :)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3568263810",
+      "category": "玩法机制",
+      "bucket": "玩法机制/masochistd",
+      "subscriptions": 231,
+      "lifetime_subscriptions": 306,
+      "views": 926,
+      "favorited": 23,
+      "file_size_mb": 0.01,
+      "updated_ts": 1797103696,
+      "updated": "2026-12-13",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.5
+    },
+    {
+      "id": "3369118845",
+      "title": "Pizza Chronicles 2.0",
+      "brief": "You are the Old Man. You are 54 years old, don't care about the names of servicing personnel, and you want only one thing: pizza. Nothing will stand between you and a slice of delicious pizza. So get out there and get the pizza. This is an example level fo",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3369118845",
+      "category": "玩法机制",
+      "bucket": "玩法机制/pizzachron",
+      "subscriptions": 1990,
+      "lifetime_subscriptions": 2424,
+      "views": 7042,
+      "favorited": 90,
+      "file_size_mb": 36.73,
+      "updated_ts": 1732641503,
+      "updated": "2024-11-27",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.2
+    },
+    {
+      "id": "3558912328",
+      "title": "spy's M79 (port from IV1)",
+      "brief": "spy's M79 ported from IV1. I only ported this to IV2. Steve and Sean get so mad, they got themselves an M79 grenade launcher! Now they can be 105% stealthy! Credits: spy - Original IV1 mod Spritework - Vodka, colors were corrected by me Sounds - Firearms:",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3558912328",
+      "category": "玩法机制",
+      "bucket": "玩法机制/spy'sm79po",
+      "subscriptions": 963,
+      "lifetime_subscriptions": 1126,
+      "views": 1047,
+      "favorited": 46,
+      "file_size_mb": 0.19,
+      "updated_ts": 1756573904,
+      "updated": "2025-08-31",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.2
+    },
+    {
+      "id": "3820611604",
+      "title": "Office High-rise Level",
+      "brief": "A straight-forward, two screen level. Sean sets out to find Jonah, the man helping Empathetic buy the weapons for Sean \\u0026 Steve's manhunt, confronting him in his high-rise office. Note: this mod changes the stats used for the cutscene specific MK23 weapon,",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3820611604",
+      "category": "玩法机制",
+      "bucket": "玩法机制/officehigh",
+      "subscriptions": 161,
+      "lifetime_subscriptions": 185,
+      "views": 343,
+      "favorited": 6,
+      "file_size_mb": 6.76,
+      "updated_ts": 1792365491,
+      "updated": "2026-10-19",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.2
+    },
+    {
+      "id": "3590368531",
+      "title": "Insurgent Base",
+      "brief": "A massive level set in an unnamed Balkan country. Torn apart by civil war, the country's government has requested aid from the USA. As a U.S. Special Forces operative, your mission is to plant C4 charges on strategically vital targets to support government",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3590368531",
+      "category": "玩法机制",
+      "bucket": "玩法机制/insurgentb",
+      "subscriptions": 641,
+      "lifetime_subscriptions": 760,
+      "views": 1652,
+      "favorited": 43,
+      "file_size_mb": 10.02,
+      "updated_ts": 1761090985,
+      "updated": "2025-10-22",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.1
+    },
+    {
+      "id": "3410508830",
+      "title": "Continued Hunting Remastered",
+      "brief": "Another Remaster Map from IV1 workshop by Frozen Mission Description: Another drug dealer is sitting in another ghetto of junkies. Taking advantage of the absence of leaders of large criminal groups, he was able to earn an impressive amount of money in a s",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3410508830",
+      "category": "玩法机制",
+      "bucket": "玩法机制/continuedh",
+      "subscriptions": 1654,
+      "lifetime_subscriptions": 2017,
+      "views": 5070,
+      "favorited": 69,
+      "file_size_mb": 9.73,
+      "updated_ts": 1739302809,
+      "updated": "2025-02-12",
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.0
+    },
+    {
+      "id": "3466886004",
+      "title": "Borderlands Arsenal",
+      "brief": "Borderlands Arsenal. The modpack that adds weapons from one of the greatest games of all time, Borderlands 2. Hyperion code has been done by Yamabiko (Longer you fire the more accurate the spread) Tediore code has been done by blackTIE (Gun is thrown on re",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3466886004",
+      "category": "玩法机制",
+      "bucket": "玩法机制/borderland",
+      "subscriptions": 737,
+      "lifetime_subscriptions": 1022,
+      "views": 3499,
+      "favorited": 73,
+      "file_size_mb": 0.32,
+      "updated_ts": 1754906219,
+      "updated": "2025-08-11",
+      "tags": [
+        "Weapons",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.0
+    },
+    {
+      "id": "3416383745",
+      "title": "Penthouse Assault",
+      "brief": "Check the original map variant : https://steamcommunity.com/sharedfiles/filedetails/?id=3383071669 Map Variant : Penthouse Assault Changed the spawn point and added more goons and weapons/gadgets Objective : -Kill Everyone How to Install on GOG? Download t",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3416383745",
+      "category": "玩法机制",
+      "bucket": "玩法机制/penthousea",
+      "subscriptions": 2118,
+      "lifetime_subscriptions": 2483,
+      "views": 2548,
+      "favorited": 47,
+      "file_size_mb": 0.49,
+      "updated_ts": 1738080669,
+      "updated": "2025-01-29",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 76.0
+    },
+    {
+      "id": "3634917435",
+      "title": "HK417 Deluxe",
+      "brief": "Adds a new variant of the HK417 that does an extra 5 damage. This allows it to oneshot enemies on true difficulty if you have a suppressor equipped. Not balanced, but fun! Big thanks to this modding guide made by Trickyy Cluckk and a few other talented mod",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3634917435",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hk417delux",
+      "subscriptions": 473,
+      "lifetime_subscriptions": 527,
+      "views": 1264,
+      "favorited": 17,
+      "file_size_mb": 0.0,
+      "updated_ts": 1767081206,
+      "updated": "2025-12-30",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.9
+    },
+    {
+      "id": "3818083478",
+      "title": "mini map",
+      "brief": "Show map and the enemies' locations NOTE: You have to bind the key first",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3818083478",
+      "category": "玩法机制",
+      "bucket": "玩法机制/minimap",
+      "subscriptions": 356,
+      "lifetime_subscriptions": 384,
+      "views": 679,
+      "favorited": 25,
+      "file_size_mb": 0.01,
+      "updated_ts": 1793969492,
+      "updated": "2026-11-06",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.8
+    },
+    {
+      "id": "3578573332",
+      "title": "🤌ARX200",
+      "brief": "Adds the Beretta ARX200. The battle rifle used by the Italian military and special forces. Supports most vanilla weapon mods as well as a barrel extension. Feedback is welcome. Non-Steam downloads: https://drive.google.com/drive/folders/1MM8sN5UIMiXG-yUJlH",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3578573332",
+      "category": "音效音乐",
+      "bucket": "音效音乐/🤌arx200",
+      "subscriptions": 692,
+      "lifetime_subscriptions": 799,
+      "views": 1125,
+      "favorited": 29,
+      "file_size_mb": 0.02,
+      "updated_ts": 1759368843,
+      "updated": "2025-10-02",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.3
+    },
+    {
+      "id": "3747739073",
+      "title": "Bad Day 2",
+      "brief": "Alr alr im back with new map for my series of levels called \\\"Bad Day\\\" so this map is way better then Bad day 1 i swear im firstly made talks and cutscens so a little about map: Dude scammed you so you found him and you wanna take revenage Any feedback good",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3747739073",
+      "category": "玩法机制",
+      "bucket": "玩法机制/badday2",
+      "subscriptions": 216,
+      "lifetime_subscriptions": 270,
+      "views": 525,
+      "favorited": 7,
+      "file_size_mb": 0.03,
+      "updated_ts": 1781874081,
+      "updated": "2026-06-19",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 74.9
+    },
+    {
+      "id": "3827905708",
+      "title": "PVP",
+      "brief": "PVP for Intravenous 2 IF YOU ARE INTRESTED IN MAKING A PVP MAP LEMME KNOW! Join the discord https://discord.gg/T57qnVpSUs Deathmatch rounds on campaign and custom maps for 2 to 4 players. Requires the 4 Player Online Co-op mod. ⚠ Work in progress! Bugs and",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827905708",
+      "category": "修复优化",
+      "bucket": "修复优化/pvp",
+      "subscriptions": 109,
+      "lifetime_subscriptions": 119,
+      "views": 587,
+      "favorited": 18,
+      "file_size_mb": 0.15,
+      "updated_ts": 1793458398,
+      "updated": "2026-10-31",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 74.8
+    },
+    {
+      "id": "3835409140",
+      "title": "Fearless Warrior Suit",
+      "brief": "重装无畏者装甲 + M134 米尼岗 “门是给会敲门的人准备的。” 【重装无畏者装甲】 这东西原本不属于任何一支正规部队。它出现在一间被清空的车库里，挂架上还留着上一个主人的名字，已经被磨得看不清了。整件甲没有留出暴露的部位——不是“防护到位”，是彻底不打算让你受伤：子弹打上来不会穿过去，只会把甲体敲掉一块，力道全部记在金属上。 靴子是整件甲最不讲理的部分。钢头、加厚鞋底、鞋跟还焊了一圈加固条——它不是用来走路的，是用来把门从门框里请出去的。锁着的门也一样，一脚。有些门只挨一脚就散了，有些得再来一下，看它当",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835409140",
+      "category": "美术立绘",
+      "bucket": "美术立绘/fearlesswa",
+      "subscriptions": 120,
+      "lifetime_subscriptions": 144,
+      "views": 316,
+      "favorited": 7,
+      "file_size_mb": 0.03,
+      "updated_ts": 1794065737,
+      "updated": "2026-11-07",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "requires"
+        ],
+        "resource": []
+      },
+      "score": 74.6
+    },
+    {
+      "id": "3474671879",
+      "title": "Whatsapp earrape gun + whatsappman",
+      "brief": "Whatsapp earrape gun very deadly can kill bcuz very loud IT HAS A WHATSAPP FOR EVERYONE DIFFICULTY AND ITS VERY HARD noyw theres whatsapmean!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3474671879",
+      "category": "玩法机制",
+      "bucket": "玩法机制/whatsappea",
+      "subscriptions": 220,
+      "lifetime_subscriptions": 355,
+      "views": 1308,
+      "favorited": 26,
+      "file_size_mb": 1.74,
+      "updated_ts": 1788734573,
+      "updated": "2026-09-07",
+      "tags": [
+        "Gameplay",
+        "Levels",
+        "Objects",
+        "Miscellaneous",
+        "Audio",
+        "Graphics",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 74.5
+    },
+    {
+      "id": "3539820657",
+      "title": "NVG Variations - Blue",
+      "brief": "Ever wanted to change the greenish color of the NVG ? Here you go ! This mod adds : - A change of the nvg color. From green to blue.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3539820657",
+      "category": "玩法机制",
+      "bucket": "玩法机制/nvgvariati",
+      "subscriptions": 528,
+      "lifetime_subscriptions": 725,
+      "views": 1515,
+      "favorited": 48,
+      "file_size_mb": 0.01,
+      "updated_ts": 1772203164,
+      "updated": "2026-02-27",
+      "tags": [
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.9
+    },
+    {
+      "id": "3539821783",
+      "title": "NVG Variations - BlackAndWhite",
+      "brief": "Ever wanted to change the greenish color of the NVG ? Here you go ! This mod adds : - A change of the nvg color. From green to black and white.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3539821783",
+      "category": "玩法机制",
+      "bucket": "玩法机制/nvgvariati",
+      "subscriptions": 439,
+      "lifetime_subscriptions": 625,
+      "views": 1846,
+      "favorited": 50,
+      "file_size_mb": 0.01,
+      "updated_ts": 1772203195,
+      "updated": "2026-02-27",
+      "tags": [
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.5
+    },
+    {
+      "id": "3538395035",
+      "title": "VP9 9mm conversion",
+      "brief": "Now you can use any 9mm ammo for VP9! Nobody is gonna use this gun anyways... but why not? So uhh features: - You can use regular/match/overPressure 9x19mm ammo with VP9 - Little bit more ammo on lvl start - Stats with mod and 9mmSS almostly the same as or",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3538395035",
+      "category": "音效音乐",
+      "bucket": "音效音乐/vp99mmconv",
+      "subscriptions": 704,
+      "lifetime_subscriptions": 840,
+      "views": 1198,
+      "favorited": 41,
+      "file_size_mb": 0.0,
+      "updated_ts": 1753918259,
+      "updated": "2025-07-31",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.4
+    },
+    {
+      "id": "3482128106",
+      "title": "Cigarettes",
+      "brief": "WARNING: Cigarettes are only available on Hard and True difficulties, as they act as painkillers but cooler. Ever wanted to take a quick smoke.. just to realise the game doesnt have cigarettes??? Well worry no more! Now you can smoke as much as you want! B",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3482128106",
+      "category": "玩法机制",
+      "bucket": "玩法机制/cigarettes",
+      "subscriptions": 836,
+      "lifetime_subscriptions": 1057,
+      "views": 2345,
+      "favorited": 58,
+      "file_size_mb": 0.11,
+      "updated_ts": 1747343813,
+      "updated": "2025-05-16",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.2
+    },
+    {
+      "id": "3415777711",
+      "title": "Caesar's Autos",
+      "brief": "I had to reupload this map due to issue making it not show up in the map list. If at some point you subscribed/downloaded an old version (that is now taken down off Steam), please delete it and subscribe to that one. Caesar's Autos Ready or Not-esque mediu",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3415777711",
+      "category": "玩法机制",
+      "bucket": "玩法机制/caesar'sau",
+      "subscriptions": 1303,
+      "lifetime_subscriptions": 1604,
+      "views": 2759,
+      "favorited": 48,
+      "file_size_mb": 3.28,
+      "updated_ts": 1738250065,
+      "updated": "2025-01-30",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 73.0
+    },
+    {
+      "id": "3489887638",
+      "title": "Katana",
+      "brief": "Adds in a katana to use as a primary melee weapon. FUTURE PLAN FOR THE KATANA: Reflect bullet on right click",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489887638",
+      "category": "玩法机制",
+      "bucket": "玩法机制/katana",
+      "subscriptions": 1375,
+      "lifetime_subscriptions": 1698,
+      "views": 2579,
+      "favorited": 84,
+      "file_size_mb": 0.22,
+      "updated_ts": 1752876358,
+      "updated": "2025-07-19",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.9
+    },
+    {
+      "id": "3453830926",
+      "title": "SARCOGRAD",
+      "brief": "Stealth level. The story : Mercenaries have seized control of the SARCOGRAD nuclear power plant in Eastern Europe. An NGO sends Steve to infiltrate the facility and input the reactor's neutralization codes to prevent a disaster. -------------------- How to",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3453830926",
+      "category": "玩法机制",
+      "bucket": "玩法机制/sarcograd",
+      "subscriptions": 981,
+      "lifetime_subscriptions": 1204,
+      "views": 2064,
+      "favorited": 42,
+      "file_size_mb": 1.12,
+      "updated_ts": 1743520163,
+      "updated": "2025-04-01",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.6
+    },
+    {
+      "id": "3856703922",
+      "title": "CARS!",
+      "brief": "!!! CAUTION! TERRIBLE, MEAN, DISGUSTING AI SLOP AHEAD !!! Update: - A bunch of new tanks. - Tanks now feature different types of ammunition and limited ammo capacity. - \\\"Style\\\" system: boosts your earnings per match; you must summon your own vehicle to act",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856703922",
+      "category": "音效音乐",
+      "bucket": "音效音乐/cars",
+      "subscriptions": 67,
+      "lifetime_subscriptions": 75,
+      "views": 304,
+      "favorited": 17,
+      "file_size_mb": 2.1,
+      "updated_ts": 1797892119,
+      "updated": "2026-12-22",
+      "tags": [
+        "Weapons",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.3
+    },
+    {
+      "id": "3674772458",
+      "title": "Tailor - Support Mod",
+      "brief": "This is a support mod, it doesn't impact gameplay and isn't useful if you are not a modder. Tailor adds a new weapon category to the game: Gear. Gear items get their own dedicated slot in the loadout menu, separate from gadgets. This mod provides: - A new",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3674772458",
+      "category": "玩法机制",
+      "bucket": "玩法机制/tailorsupp",
+      "subscriptions": 178,
+      "lifetime_subscriptions": 277,
+      "views": 1892,
+      "favorited": 19,
+      "file_size_mb": 0.01,
+      "updated_ts": 1772227893,
+      "updated": "2026-02-28",
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 72.0
+    },
+    {
+      "id": "3420717054",
+      "title": "Guest House",
+      "brief": "The objective is simple : kill everyone, your own way. How to Install on GOG? Download the mod here : https://mega.nz/folder/Rt9RVR6L#GFnQsYR6vXQP7ZVy5m0vbg Put the \\\"Guest House\\\" folder into the \\\"mods\\\" folder in your game's root directory Hope you will lik",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3420717054",
+      "category": "玩法机制",
+      "bucket": "玩法机制/guesthouse",
+      "subscriptions": 1027,
+      "lifetime_subscriptions": 1259,
+      "views": 1534,
+      "favorited": 19,
+      "file_size_mb": 5.74,
+      "updated_ts": 1741921922,
+      "updated": "2025-03-14",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.9
+    },
+    {
+      "id": "3528677879",
+      "title": "Misc. Gadget Buffs",
+      "brief": "- Flashbangs, Gas grenades and Tazer mines are now concealable - Can carry 3 Flashbangs - PKC-EMP's effect radius and cooldown time has been increased - New Buckshot Flare gun gadget , can equip other shell types aswell - Noisemaker is louder - Throwing kn",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3528677879",
+      "category": "玩法机制",
+      "bucket": "玩法机制/miscgadget",
+      "subscriptions": 594,
+      "lifetime_subscriptions": 726,
+      "views": 1236,
+      "favorited": 42,
+      "file_size_mb": 0.0,
+      "updated_ts": 1752845301,
+      "updated": "2025-07-18",
+      "tags": [
+        "Weapons",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.9
+    },
+    {
+      "id": "3599630544",
+      "title": "VIOLENT & BRUTAL DIFFICULTY",
+      "brief": "VIOLENT For guys, who's used to True Difficulty, and wanted a fresh challenge. -you deal standard damage, while recieving 1.75x more damage -health regen is OFF. -1 save (additional save can be achieved, after travelling 200 tiles) no saves for money, weap",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3599630544",
+      "category": "玩法机制",
+      "bucket": "玩法机制/violent&br",
+      "subscriptions": 161,
+      "lifetime_subscriptions": 257,
+      "views": 1631,
+      "favorited": 20,
+      "file_size_mb": 0.02,
+      "updated_ts": 1773940993,
+      "updated": "2026-03-20",
+      "tags": [
+        "Gameplay",
+        "Miscellaneous",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.8
+    },
+    {
+      "id": "3747106968",
+      "title": "Bad Day 1",
+      "brief": "This is my very first map so a little about it I will make map series called Bad day. Im very very new at level making so any bugs or balance im not good on it but if u found bugs or any balance changes type it at comments. Any feedback will be good! What",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3747106968",
+      "category": "修复优化",
+      "bucket": "修复优化/badday1",
+      "subscriptions": 152,
+      "lifetime_subscriptions": 197,
+      "views": 368,
+      "favorited": 6,
+      "file_size_mb": 0.03,
+      "updated_ts": 1781781764,
+      "updated": "2026-06-18",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.8
+    },
+    {
+      "id": "3851082825",
+      "title": "Iron Man Suit",
+      "brief": "!!! WARNING: DREADFUL, ABOMINABLE AI-GENERATED SLOP AHEAD !!! Update: New weapons added – missiles and the Uni-Beam. What is this mod about? This mod allows you to equip an Iron Man suit, granting you access to its weaponry and armor. How do I equip the su",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851082825",
+      "category": "美术立绘",
+      "bucket": "美术立绘/ironmansui",
+      "subscriptions": 61,
+      "lifetime_subscriptions": 78,
+      "views": 381,
+      "favorited": 11,
+      "file_size_mb": 14.76,
+      "updated_ts": 1796559700,
+      "updated": "2026-12-06",
+      "tags": [
+        "Weapons",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.5
+    },
+    {
+      "id": "3447974989",
+      "title": "Camp Omega",
+      "brief": "A recreation of MGS V: Ground Zeroes' Camp Omega map! As Steve, infiltrate a highly secure military installation on the Cuban coast to assassinate the last two remaining members of a wannabe bioterrorist gang held prisonner there, as well as the base's com",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3447974989",
+      "category": "玩法机制",
+      "bucket": "玩法机制/campomega",
+      "subscriptions": 884,
+      "lifetime_subscriptions": 1055,
+      "views": 1962,
+      "favorited": 47,
+      "file_size_mb": 13.68,
+      "updated_ts": 1742421633,
+      "updated": "2025-03-20",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.4
+    },
+    {
+      "id": "3443562002",
+      "title": "M4A1 Expanded (DEPRECATED)",
+      "brief": "Update: This mod will no longer recieve any future updates, much of the content here was ported and worked on for my new mod, Customization+ For the sake of preventing save files from being bricked, M4A1 Expanded will stay up on the Workshop. Check out Cus",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3443562002",
+      "category": "玩法机制",
+      "bucket": "玩法机制/m4a1expand",
+      "subscriptions": 886,
+      "lifetime_subscriptions": 1188,
+      "views": 1996,
+      "favorited": 37,
+      "file_size_mb": 0.03,
+      "updated_ts": 1742162921,
+      "updated": "2025-03-17",
+      "tags": [
+        "Weapons",
+        "Gameplay",
+        "Objects",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.4
+    },
+    {
+      "id": "3794815621",
+      "title": "Dock Sabotage Level",
+      "brief": "A short and simple level. Steve sets out to sink an organized crime ring's operation by demolishing their dock with high explosives!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794815621",
+      "category": "玩法机制",
+      "bucket": "玩法机制/docksabota",
+      "subscriptions": 190,
+      "lifetime_subscriptions": 221,
+      "views": 398,
+      "favorited": 11,
+      "file_size_mb": 0.11,
+      "updated_ts": 1788406609,
+      "updated": "2026-09-03",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.0
+    },
+    {
+      "id": "3846769234",
+      "title": "弹夹容量 ×4 ｜ 备弹上限 ×8 ｜ 开局直接带满备弹Ammo Expansion",
+      "brief": "弹夹容量 ×4 ｜ 备弹上限 ×8 ｜ 开局带满 ｜ HSR-EMP 充能 ×4 ■ 功能 • 所有枪械弹夹容量 ×4 • 备弹上限 ×8，进入关卡时直接带满 • 自动拦截武器注册，其他 mod 新增的枪械同样生效 • HSR-EMP 装置充能速度 ×4，开火后立即开始回充 ■ 说明 HSR-EMP 是装置而非枪械，HUD 为百分比充能条，没有弹夹与备弹概念， 因此只调整充能速度，不改动伤害、作用半径、干扰时长与噪音。 ■ 安装位置 订阅后自动下载到： C 或 D:\\\\SteamLibrary\\\\steamap",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846769234",
+      "category": "玩法机制",
+      "bucket": "玩法机制/弹夹容量×4｜备弹上",
+      "subscriptions": 69,
+      "lifetime_subscriptions": 84,
+      "views": 133,
+      "favorited": 4,
+      "file_size_mb": 0.02,
+      "updated_ts": 1797914922,
+      "updated": "2026-12-22",
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "冲突",
+          "会覆盖",
+          "conflict",
+          "overwrite"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 71.0
+    },
+    {
+      "id": "3465310601",
+      "title": "Drops & whispers",
+      "brief": "Mason is sent to Shevardnadze's facility - a guarded dock run by a notorious arms dealer. You need infiltrate the compound and extract compromosing materials. Recommended to play with view field of -1 and with a rain modifer. Possible to complete level wit",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3465310601",
+      "category": "玩法机制",
+      "bucket": "玩法机制/drops&whis",
+      "subscriptions": 617,
+      "lifetime_subscriptions": 793,
+      "views": 2043,
+      "favorited": 26,
+      "file_size_mb": 0.98,
+      "updated_ts": 1745143307,
+      "updated": "2025-04-20",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.1
+    },
+    {
+      "id": "3473295390",
+      "title": "Shoot While Prone",
+      "brief": "Let's you shoot while prone. Is it balanced? No. Are weapon sprites missing? Yes.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3473295390",
+      "category": "玩法机制",
+      "bucket": "玩法机制/shootwhile",
+      "subscriptions": 1478,
+      "lifetime_subscriptions": 1748,
+      "views": 3097,
+      "favorited": 74,
+      "file_size_mb": 0.0,
+      "updated_ts": 1746026495,
+      "updated": "2025-04-30",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 70.0
+    },
+    {
+      "id": "3467957802",
+      "title": "Shooting Range 2.0",
+      "brief": "OBJ+ NEEDED FOR THE MAP TO BE FULLY FUNCTIONAL, NOT DOWNLOADING IT WILL RESULT IN MANY RED CUBES ON THE MAP! A map I made where you can test out different attachments, practice some long range with the targets and general gun spread. In addition to it ther",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3467957802",
+      "category": "玩法机制",
+      "bucket": "玩法机制/shootingra",
+      "subscriptions": 455,
+      "lifetime_subscriptions": 581,
+      "views": 1056,
+      "favorited": 21,
+      "file_size_mb": 9.47,
+      "updated_ts": 1752953873,
+      "updated": "2025-07-20",
+      "tags": [
+        "Weapons",
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.9
+    },
+    {
+      "id": "3489684385",
+      "title": "Colt M635",
+      "brief": "WARNING: MIGHT BE BROKEN, I CANT UPDATE IT. The Colt M635 was sent into production in Mid-1982, It was basically an M4A1 that shot at 1000RPM and used 9 Mil, It was meant to compete with the new Heckler and Koch weapons that were Dominating the civilian ma",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3489684385",
+      "category": "玩法机制",
+      "bucket": "玩法机制/coltm635",
+      "subscriptions": 596,
+      "lifetime_subscriptions": 782,
+      "views": 908,
+      "favorited": 22,
+      "file_size_mb": 0.0,
+      "updated_ts": 1748963422,
+      "updated": "2025-06-03",
+      "tags": [
+        "Weapons",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.9
+    },
+    {
+      "id": "3467852984",
+      "title": "4X VENT SPEED",
+      "brief": "As the title says, this mod gives you 4X speed when using vents.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3467852984",
+      "category": "玩法机制",
+      "bucket": "玩法机制/4xventspee",
+      "subscriptions": 1828,
+      "lifetime_subscriptions": 2054,
+      "views": 1911,
+      "favorited": 86,
+      "file_size_mb": 0.0,
+      "updated_ts": 1745221699,
+      "updated": "2025-04-21",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.6
+    },
+    {
+      "id": "3856467179",
+      "title": "Player Barks (In-game voicelines)",
+      "brief": "Player Barks (In-game voicelines) Sean, Steve, and Gideon are no longer mute and will react to the environment. Enjoy up to 500+ new voice-lines! Main Features: Characters Custom voice-lines will play for Steve, Sean, and Gideons. NPCs can also react to yo",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856467179",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/playerbark",
+      "subscriptions": 52,
+      "lifetime_subscriptions": 55,
+      "views": 146,
+      "favorited": 6,
+      "file_size_mb": 0.05,
+      "updated_ts": 1797798672,
+      "updated": "2026-12-21",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.2
+    },
+    {
+      "id": "3855955844",
+      "title": "Infinite Enemy Mutators",
+      "brief": "Infinite Enemy Mutators A simple set of mutators that spawn in assailants across the map infinitely, or police at map spawn, also infinitely. Enjoy infinite killing. Mutators can be customized in the .lua file (look in C:\\\\Program Files (x86)\\\\Steam\\\\steamapp",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855955844",
+      "category": "玩法机制",
+      "bucket": "玩法机制/infiniteen",
+      "subscriptions": 51,
+      "lifetime_subscriptions": 57,
+      "views": 159,
+      "favorited": 8,
+      "file_size_mb": 0.03,
+      "updated_ts": 1797218365,
+      "updated": "2026-12-14",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict",
+          "overwrite"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.2
+    },
+    {
+      "id": "3844334700",
+      "title": "Alternative Neutral Ending Art",
+      "brief": "Does what it states in the title - changes the art of the neutral ending. Check it out in game :) (or in the mod files...) It always seemed strange to me that both good and neutral endings share the same art, and the idea was hanging around in my mind a lo",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3844334700",
+      "category": "玩法机制",
+      "bucket": "玩法机制/alternativ",
+      "subscriptions": 47,
+      "lifetime_subscriptions": 54,
+      "views": 347,
+      "favorited": 5,
+      "file_size_mb": 0.05,
+      "updated_ts": 1795374006,
+      "updated": "2026-11-23",
+      "tags": [
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.1
+    },
+    {
+      "id": "3848536070",
+      "title": "Super EMP",
+      "brief": "对PKC脉冲干扰做出以下修改 1.干扰范围改为2600像素（近乎全图） 2.道具冷却改为使用道具的下一帧立刻回满 3.干扰对象为电灯，摄像头，敌人手电筒，敌人对讲机，以及贩卖机的灯光，将电闸以及警报管理移出 4.设备干扰时长120秒 做这个mod的启发是看门狗系列的大规模骇入停电，老帅了，我读高一时就想这么干了，现在大一了，也算是圆梦了。 做这个这个mod的启发是看门狗系列的大规模骇入停电，老帅了，我读时高一时就想这么干了，现在大一了，也算是圆梦了 Modifications to PKC Pulse In",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848536070",
+      "category": "玩法机制",
+      "bucket": "玩法机制/superemp",
+      "subscriptions": 59,
+      "lifetime_subscriptions": 63,
+      "views": 106,
+      "favorited": 5,
+      "file_size_mb": 0.04,
+      "updated_ts": 1796395148,
+      "updated": "2026-12-04",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.0
+    },
+    {
+      "id": "3720518180",
+      "title": "Invincible Mutator (ABANDONED)",
+      "brief": "Theres a cheat mod on workshop now use it! A simple mod that make you invincible like superman or others, i think this mod can help the skill is bad or just want to have a really good killing experience. i dun no how to fix the problem in not have armor on",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3720518180",
+      "category": "玩法机制",
+      "bucket": "玩法机制/invincible",
+      "subscriptions": 108,
+      "lifetime_subscriptions": 148,
+      "views": 564,
+      "favorited": 12,
+      "file_size_mb": 0.0,
+      "updated_ts": 1778040125,
+      "updated": "2026-05-06",
+      "tags": [
+        "Gameplay",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.9
+    },
+    {
+      "id": "3789320080",
+      "title": "Showtime!",
+      "brief": "This is a super old level I made as a joke, but decided to post. This map is a rough recreation of the level \\\"Showtime!\\\" from the game Police Stories. Sean is taken out of retirement momentarily, when a hostage situation in a movie studio turns sour. Armed",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789320080",
+      "category": "音效音乐",
+      "bucket": "音效音乐/showtime",
+      "subscriptions": 74,
+      "lifetime_subscriptions": 85,
+      "views": 274,
+      "favorited": 4,
+      "file_size_mb": 0.17,
+      "updated_ts": 1787580741,
+      "updated": "2026-08-24",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.8
+    },
+    {
+      "id": "3553502793",
+      "title": "Ruger 1022",
+      "brief": "Adds Ruger 10/22 into the game it has pretty decent amount of attachments. Made by TerriTheTerri-Ble Thank you Avo for helping me with this mod!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3553502793",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ruger1022",
+      "subscriptions": 658,
+      "lifetime_subscriptions": 783,
+      "views": 888,
+      "favorited": 26,
+      "file_size_mb": 0.06,
+      "updated_ts": 1755898633,
+      "updated": "2025-08-23",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.7
+    },
+    {
+      "id": "3414416543",
+      "title": "Hatsune Miku Portrait & Soundtrack",
+      "brief": "I made this for the guide on how to make custom portraits and soundtracks, it was either hatsune or obama, but the womanoid won.... INCLUDES: Hatsune Miku Portrait Hatsune Miku Dialogue Name Track - M@GICAL☆CURE! LOVE ♥ SHOT! (3 gameplay phases) THIS DOES",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3414416543",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hatsunemik",
+      "subscriptions": 593,
+      "lifetime_subscriptions": 749,
+      "views": 4198,
+      "favorited": 104,
+      "file_size_mb": 3.6,
+      "updated_ts": 1737829618,
+      "updated": "2025-01-26",
+      "tags": [
+        "Audio",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.3
+    },
+    {
+      "id": "3501287101",
+      "title": "22 Colibri",
+      "brief": "This mod now works with all 22lr guns and the ruger can 2 shot an unaware enemy from behind, This also works with Kojis customization+ 22lr conversion for the mp5sd and one shots unaware enemies when its used in the mp5, and its able to be used in the Walt",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3501287101",
+      "category": "玩法机制",
+      "bucket": "玩法机制/22colibri",
+      "subscriptions": 406,
+      "lifetime_subscriptions": 492,
+      "views": 1066,
+      "favorited": 21,
+      "file_size_mb": 0.0,
+      "updated_ts": 1750167622,
+      "updated": "2025-06-17",
+      "tags": [
+        "Weapons",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 68.1
+    },
+    {
+      "id": "3573571976",
+      "title": "Shooting Range",
+      "brief": "Some time after killing the 'Accomplice' Steve decides to visit a new shooting range to test his skills, due to the one he used to go giving him 'Bad memories' of his late brother. \\\"Shooting Range\\\" is primarily a simple test map for modders to try their we",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3573571976",
+      "category": "玩法机制",
+      "bucket": "玩法机制/shootingra",
+      "subscriptions": 248,
+      "lifetime_subscriptions": 323,
+      "views": 925,
+      "favorited": 10,
+      "file_size_mb": 0.75,
+      "updated_ts": 1758721760,
+      "updated": "2025-09-24",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.9
+    },
+    {
+      "id": "3400571633",
+      "title": "The Plaza Remastered",
+      "brief": "A remastr form IV1 Workshop map by Zen Advent. What is in the remaster? -Loudout menu before start. -2 New Rooms. -Goons will have different models , experience and , Gun,s (with attachments) -Level music is now Recon. Enjoy Orginal you can find here: http",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3400571633",
+      "category": "玩法机制",
+      "bucket": "玩法机制/theplazare",
+      "subscriptions": 723,
+      "lifetime_subscriptions": 924,
+      "views": 1401,
+      "favorited": 24,
+      "file_size_mb": 9.71,
+      "updated_ts": 1737729856,
+      "updated": "2025-01-24",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.7
+    },
+    {
+      "id": "3799772774",
+      "title": "Retaliation - IV2 Music Addon",
+      "brief": "This mod features original heavy-hitting music for modders to have variety in their projects. At the moment there is only one playlist as a proof of concept, but I may expand it later. Have fun and let me know you think! Background Art on Logo: Tama66 on P",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3799772774",
+      "category": "玩法机制",
+      "bucket": "玩法机制/retaliatio",
+      "subscriptions": 54,
+      "lifetime_subscriptions": 66,
+      "views": 272,
+      "favorited": 7,
+      "file_size_mb": 55.24,
+      "updated_ts": 1789152092,
+      "updated": "2026-09-12",
+      "tags": [
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.3
+    },
+    {
+      "id": "3847195262",
+      "title": "无限money",
+      "brief": "顾名思义，很多很多的钱钱（如果现实我也有这么多钱就好了）",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847195262",
+      "category": "玩法机制",
+      "bucket": "玩法机制/无限money",
+      "subscriptions": 165,
+      "lifetime_subscriptions": 184,
+      "views": 172,
+      "favorited": 3,
+      "file_size_mb": 0.0,
+      "updated_ts": 1795853757,
+      "updated": "2026-11-28",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 67.3
+    },
+    {
+      "id": "3505408117",
+      "title": "950JDJ At Home",
+      "brief": "WARNING: MIGHT BE BROKEN, I CANT UPDATE IT. Uses 7.62x51 because im too lazy to make 950jdj a caliber ingame, also has the ability to use r700 attachments but they mess up the model so use them at your on discretion as it makes the immersion of the game go",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3505408117",
+      "category": "玩法机制",
+      "bucket": "玩法机制/950jdjatho",
+      "subscriptions": 325,
+      "lifetime_subscriptions": 492,
+      "views": 968,
+      "favorited": 9,
+      "file_size_mb": 0.01,
+      "updated_ts": 1750537556,
+      "updated": "2025-06-22",
+      "tags": [
+        "Miscellaneous",
+        "Weapons",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.6
+    },
+    {
+      "id": "3473394001",
+      "title": "Ruger Mk4 .22lr Belt Feed Conversion",
+      "brief": "Ever wondered how many .22lr rounds the average drug addled human can take? Now you can find out for science with a belt feed conversion for the Ruger MkIV.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3473394001",
+      "category": "玩法机制",
+      "bucket": "玩法机制/rugermk422",
+      "subscriptions": 686,
+      "lifetime_subscriptions": 860,
+      "views": 1394,
+      "favorited": 33,
+      "file_size_mb": 0.0,
+      "updated_ts": 1746037449,
+      "updated": "2025-05-01",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.5
+    },
+    {
+      "id": "3623712637",
+      "title": "20Gauge beanbag buff",
+      "brief": "Doubles the damage of 20Gause beanbag. Thats all :P Check out my other mods :)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3623712637",
+      "category": "玩法机制",
+      "bucket": "玩法机制/20gaugebea",
+      "subscriptions": 407,
+      "lifetime_subscriptions": 466,
+      "views": 840,
+      "favorited": 21,
+      "file_size_mb": 0.0,
+      "updated_ts": 1765713488,
+      "updated": "2025-12-14",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.5
+    },
+    {
+      "id": "3854317073",
+      "title": "Extra slots",
+      "brief": "额外增加两个道具槽",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854317073",
+      "category": "玩法机制",
+      "bucket": "玩法机制/extraslots",
+      "subscriptions": 148,
+      "lifetime_subscriptions": 154,
+      "views": 196,
+      "favorited": 12,
+      "file_size_mb": 0.0,
+      "updated_ts": 1796991259,
+      "updated": "2026-12-11",
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.4
+    },
+    {
+      "id": "3645260342",
+      "title": "Initiatory Revamped",
+      "brief": "original from TheWind: https://steamcommunity.com/sharedfiles/filedetails/?id=3397093211\\u0026searchtext=",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3645260342",
+      "category": "玩法机制",
+      "bucket": "玩法机制/initiatory",
+      "subscriptions": 164,
+      "lifetime_subscriptions": 220,
+      "views": 1282,
+      "favorited": 6,
+      "file_size_mb": 1.82,
+      "updated_ts": 1776107400,
+      "updated": "2026-04-14",
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.3
+    },
+    {
+      "id": "3823567937",
+      "title": "2-player LAN co-op for Intravenous 2",
+      "brief": "***This description was partly generated by AI*** ***If there is any other bugs, please tell me through the comments *** Turn the campaign into a two-man operation. Host-authoritative multiplayer built as a pure Lua mod — no game files are modified. FEATUR",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823567937",
+      "category": "音效音乐",
+      "bucket": "音效音乐/2playerlan",
+      "subscriptions": 36,
+      "lifetime_subscriptions": 45,
+      "views": 279,
+      "favorited": 3,
+      "file_size_mb": 0.09,
+      "updated_ts": 1793447223,
+      "updated": "2026-10-31",
+      "tags": [
+        "Gameplay",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.3
+    },
+    {
+      "id": "3413193305",
+      "title": "Election Day",
+      "brief": "!!!MAP HAS BEEN TRANSLATED TO ENGLISH, OLD CROATIAN VERSION ON NEXUS!!! Map was made to test functions of certain features in the editor and just so i can get back into mapmaking without feeling so lost. I hope you enjoy it! STORY: You, Andrej Plenkovic, h",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3413193305",
+      "category": "音效音乐",
+      "bucket": "音效音乐/electionda",
+      "subscriptions": 341,
+      "lifetime_subscriptions": 512,
+      "views": 1519,
+      "favorited": 19,
+      "file_size_mb": 17.48,
+      "updated_ts": 1745858617,
+      "updated": "2025-04-29",
+      "tags": [
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.9
+    },
+    {
+      "id": "3462027744",
+      "title": "Gideon's Steamdeck Shenanigans - Gas Station",
+      "brief": "Gideon's quest of finding his precious Steamdeck continues, this time the clues have lead him to a remote gas station in the middle of nowhere. Will he find what he is looking for there or will he leave emptyhanded? (Also please don't skip cutscenes by hol",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3462027744",
+      "category": "玩法机制",
+      "bucket": "玩法机制/gideon'sst",
+      "subscriptions": 373,
+      "lifetime_subscriptions": 505,
+      "views": 1353,
+      "favorited": 25,
+      "file_size_mb": 2.61,
+      "updated_ts": 1744389336,
+      "updated": "2025-04-12",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.8
+    },
+    {
+      "id": "3797481528",
+      "title": "WhatsApp Factory",
+      "brief": "OST+, OBJ+, Extra NPC Visuals and Whatsapp Gun are required in order to play. The map can be found under \\\"Load Map\\\" with the name WhatsApp Factory it was playtested multiple times and its possible on every difficulty, even with fog of war",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797481528",
+      "category": "音效音乐",
+      "bucket": "音效音乐/whatsappfa",
+      "subscriptions": 45,
+      "lifetime_subscriptions": 58,
+      "views": 360,
+      "favorited": 3,
+      "file_size_mb": 0.77,
+      "updated_ts": 1788792824,
+      "updated": "2026-09-07",
+      "tags": [
+        "Levels",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.8
+    },
+    {
+      "id": "3861172851",
+      "title": "HK USP Compact Tactical",
+      "brief": "Зачем нужен вообще этот МК23?? Скукота полнейшая! Да и все вроде обожают CSS, так что почему бы и нет. Превосходный и восхитительнейший, всеми любимый ЮСПик! Я сделал возможность конвертации его в .45 и 9мм (так как в реале вроде тоже можно делать такие фо",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861172851",
+      "category": "玩法机制",
+      "bucket": "玩法机制/hkuspcompa",
+      "subscriptions": 36,
+      "lifetime_subscriptions": 38,
+      "views": 67,
+      "favorited": 2,
+      "file_size_mb": 0.04,
+      "updated_ts": 1798021574,
+      "updated": "2026-12-23",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.6
+    },
+    {
+      "id": "3857473722",
+      "title": "Body Looting (for version 1.5.0. testing Beta)",
+      "brief": "Adds a \\\"Search\\\" interaction to knocked-out or eliminated enemies, allowing you to scavenge useful supplies from bodies. V1.02 • Better compatibility with other mods: Fixed conflicts with mods that spawn non-interactable NPCs or infinite waves. • Clearer fe",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857473722",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/bodylootin",
+      "subscriptions": 28,
+      "lifetime_subscriptions": 34,
+      "views": 138,
+      "favorited": 4,
+      "file_size_mb": 0.04,
+      "updated_ts": 1797806818,
+      "updated": "2026-12-21",
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "conflict"
+        ],
+        "depends": [],
+        "resource": [
+          "config"
+        ]
+      },
+      "score": 65.2
+    },
+    {
+      "id": "3448115012",
+      "title": "Gideon's Steamdeck Shenanigans - Gideon's House",
+      "brief": "In this level you will take the role of Gideon on the quest to find out who stole his precious Steamdeck and try to return it. So far it's only the beggining of the story and it's only 1 level, not to mention that it's my first time using the map editor. I",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3448115012",
+      "category": "玩法机制",
+      "bucket": "玩法机制/gideon'sst",
+      "subscriptions": 388,
+      "lifetime_subscriptions": 527,
+      "views": 1181,
+      "favorited": 30,
+      "file_size_mb": 1.48,
+      "updated_ts": 1742674642,
+      "updated": "2025-03-23",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.1
+    },
+    {
+      "id": "3558330466",
+      "title": "Permadeath Difficulty",
+      "brief": "As the name suggests, there is only one save file that's wiped on death. Suitable for players wanting a challenge. It's also compatible with the Ironman difficulty mod. Alternatively, this mod is available as a gameplay mutator if you'd prefer. https://ste",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3558330466",
+      "category": "玩法机制",
+      "bucket": "玩法机制/permadeath",
+      "subscriptions": 188,
+      "lifetime_subscriptions": 266,
+      "views": 623,
+      "favorited": 17,
+      "file_size_mb": 0.02,
+      "updated_ts": 1756891555,
+      "updated": "2025-09-03",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.6
+    },
+    {
+      "id": "3847192330",
+      "title": "无限技能点",
+      "brief": "",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847192330",
+      "category": "玩法机制",
+      "bucket": "玩法机制/无限技能点",
+      "subscriptions": 135,
+      "lifetime_subscriptions": 144,
+      "views": 134,
+      "favorited": 5,
+      "file_size_mb": 0.0,
+      "updated_ts": 1795853437,
+      "updated": "2026-11-28",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.4
+    },
+    {
+      "id": "3561788503",
+      "title": "Permadeath Mutator",
+      "brief": "A version of the permadeath mod as a mutator, for compatibility with other difficulty presets. Non-Steam downloads: https://drive.google.com/drive/folders/1MM8sN5UIMiXG-yUJlHc-EV-6Ett7tycJ",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3561788503",
+      "category": "玩法机制",
+      "bucket": "玩法机制/permadeath",
+      "subscriptions": 235,
+      "lifetime_subscriptions": 296,
+      "views": 982,
+      "favorited": 23,
+      "file_size_mb": 0.0,
+      "updated_ts": 1757068054,
+      "updated": "2025-09-05",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.3
+    },
+    {
+      "id": "3539821436",
+      "title": "NVG Variations - Orange",
+      "brief": "Ever wanted to change the greenish color of the NVG ? Here you go ! This mod adds : - A change of the nvg color. From green to orange.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3539821436",
+      "category": "玩法机制",
+      "bucket": "玩法机制/nvgvariati",
+      "subscriptions": 136,
+      "lifetime_subscriptions": 239,
+      "views": 923,
+      "favorited": 29,
+      "file_size_mb": 0.01,
+      "updated_ts": 1772203180,
+      "updated": "2026-02-27",
+      "tags": [
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 64.1
+    },
+    {
+      "id": "3431110003",
+      "title": "The warehouse of Shevardnadze",
+      "brief": "Regular day of mercenary. Find some information about the weapon shipments to the warehouses of a local arms dealer - Shevardnadze. The level is quite small and does not represent anything majestic. This is my first experience creating a level for the Stea",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3431110003",
+      "category": "玩法机制",
+      "bucket": "玩法机制/thewarehou",
+      "subscriptions": 391,
+      "lifetime_subscriptions": 511,
+      "views": 900,
+      "favorited": 18,
+      "file_size_mb": 1.07,
+      "updated_ts": 1740079768,
+      "updated": "2025-02-21",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.7
+    },
+    {
+      "id": "3748663896",
+      "title": "Bad day: Revelations",
+      "brief": "Welcome! This is my first campaign, might be bugs but there shouldnt be any so a little about it 2 maps 1 narrative map cool mini story cool maps also any feedback good! ALSO BIG THANKS TO M1CH43L, without his help this mod wouldn't have been released!!!!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3748663896",
+      "category": "修复优化",
+      "bucket": "修复优化/baddayreve",
+      "subscriptions": 48,
+      "lifetime_subscriptions": 56,
+      "views": 92,
+      "favorited": 2,
+      "file_size_mb": 0.49,
+      "updated_ts": 1786913321,
+      "updated": "2026-08-17",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.7
+    },
+    {
+      "id": "3384980971",
+      "title": "Sean wants meth (getto4 inside the game)",
+      "brief": "THANK YOU SSETH FOR HAVING MY MOD IN YOUR VIDEO Sean consumed too much of the inhaler and now he wants meth. Go get meth. (social stealth is possible on daytime)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3384980971",
+      "category": "玩法机制",
+      "bucket": "玩法机制/seanwantsm",
+      "subscriptions": 552,
+      "lifetime_subscriptions": 736,
+      "views": 2430,
+      "favorited": 36,
+      "file_size_mb": 16.94,
+      "updated_ts": 1739116624,
+      "updated": "2025-02-09",
+      "tags": [
+        "Levels",
+        "Gameplay",
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.6
+    },
+    {
+      "id": "3503690307",
+      "title": "Solo House Raid",
+      "brief": "You are a police officer, And these criminals killed the family occupying this home and took it over as a base of operations, Kill them, And get the laptop containing crucial information about the entire criminal ring.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3503690307",
+      "category": "玩法机制",
+      "bucket": "玩法机制/solohouser",
+      "subscriptions": 279,
+      "lifetime_subscriptions": 381,
+      "views": 595,
+      "favorited": 12,
+      "file_size_mb": 0.04,
+      "updated_ts": 1750362506,
+      "updated": "2025-06-20",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 63.2
+    },
+    {
+      "id": "3557467055",
+      "title": "Ironman Difficulty",
+      "brief": "Adds a new difficulty with no quicksaves or slow-mo stims allowed. Intended for those who've beaten the game on True. Good luck! Non-Steam downloads: https://drive.google.com/drive/folders/1MM8sN5UIMiXG-yUJlHc-EV-6Ett7tycJ",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3557467055",
+      "category": "玩法机制",
+      "bucket": "玩法机制/ironmandif",
+      "subscriptions": 183,
+      "lifetime_subscriptions": 266,
+      "views": 589,
+      "favorited": 18,
+      "file_size_mb": 0.02,
+      "updated_ts": 1756494508,
+      "updated": "2025-08-30",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.9
+    },
+    {
+      "id": "3417639254",
+      "title": "Lost laptop",
+      "brief": "Quick story: Some guy stole your laptop with $200 000 on it. After finding the location of that laptop you decide to vist the thieves and get it at all cost About the map: it my first map and it took me 10 hours, maybe there are a few things I could have d",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3417639254",
+      "category": "音效音乐",
+      "bucket": "音效音乐/lostlaptop",
+      "subscriptions": 385,
+      "lifetime_subscriptions": 509,
+      "views": 726,
+      "favorited": 9,
+      "file_size_mb": 0.75,
+      "updated_ts": 1738262725,
+      "updated": "2025-01-31",
+      "tags": [
+        "Levels",
+        "Gameplay",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.6
+    },
+    {
+      "id": "3847194364",
+      "title": "枪械完全静音",
+      "brief": "所有枪声传播改为0",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847194364",
+      "category": "玩法机制",
+      "bucket": "玩法机制/枪械完全静音",
+      "subscriptions": 77,
+      "lifetime_subscriptions": 94,
+      "views": 205,
+      "favorited": 6,
+      "file_size_mb": 0.0,
+      "updated_ts": 1796210336,
+      "updated": "2026-12-02",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.9
+    },
+    {
+      "id": "3574073294",
+      "title": "Constant Music Script",
+      "brief": "THIS SCRIPT WAS WRITTEN BY AVO BUT HES A NERDY NERD SO HE AINT UPLOADING IT HIMSELF Constant Music Script mod is a mod that adds 2 scripts into the game for the map makers. This script allows the music to never stop, no matter if the phases changed, if you",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3574073294",
+      "category": "玩法机制",
+      "bucket": "玩法机制/constantmu",
+      "subscriptions": 114,
+      "lifetime_subscriptions": 145,
+      "views": 550,
+      "favorited": 9,
+      "file_size_mb": 0.0,
+      "updated_ts": 1758735636,
+      "updated": "2025-09-25",
+      "tags": [
+        "Gameplay",
+        "Audio",
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.8
+    },
+    {
+      "id": "3803304282",
+      "title": "Abandoned docks {BETA}",
+      "brief": "A map from a (for now) abandoned custom campaign. Uploaded to the Workshop for testing the map and the other levels as a whole. Enjoy it!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803304282",
+      "category": "玩法机制",
+      "bucket": "玩法机制/abandonedd",
+      "subscriptions": 44,
+      "lifetime_subscriptions": 55,
+      "views": 269,
+      "favorited": 5,
+      "file_size_mb": 4.66,
+      "updated_ts": 1789669094,
+      "updated": "2026-09-18",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 61.3
+    },
+    {
+      "id": "3847191769",
+      "title": "20000HP",
+      "brief": "你已经无敌了孩子",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847191769",
+      "category": "玩法机制",
+      "bucket": "玩法机制/20000hp",
+      "subscriptions": 74,
+      "lifetime_subscriptions": 82,
+      "views": 138,
+      "favorited": 6,
+      "file_size_mb": 0.0,
+      "updated_ts": 1795853067,
+      "updated": "2026-11-28",
+      "tags": [
+        "Objects"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.8
+    },
+    {
+      "id": "3854593400",
+      "title": "Become a Green Lantern",
+      "brief": "!!! CAUTION! TERRIBLE, NASTY, DISGUSTING AI-GENERATED SLOP !!! (Translated into English using Google) What is this mod about? This mod allows you to become a Green Lantern by granting access to his abilities. How do you become one? While playing, press the",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854593400",
+      "category": "玩法机制",
+      "bucket": "玩法机制/becomeagre",
+      "subscriptions": 16,
+      "lifetime_subscriptions": 23,
+      "views": 89,
+      "favorited": 3,
+      "file_size_mb": 39.73,
+      "updated_ts": 1797029572,
+      "updated": "2026-12-12",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.5
+    },
+    {
+      "id": "3417089234",
+      "title": "Slums Chopshop",
+      "brief": "Slums Chopshop is my first effort at making a level for Intravenous. From start to finish it has taken me about 5-6 days to learn how to use the map editor. It has been a fun challenge, so now I'd like all who try this level to destroy it with brutal criti",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3417089234",
+      "category": "玩法机制",
+      "bucket": "玩法机制/slumschops",
+      "subscriptions": 269,
+      "lifetime_subscriptions": 379,
+      "views": 661,
+      "favorited": 7,
+      "file_size_mb": 0.2,
+      "updated_ts": 1738179659,
+      "updated": "2025-01-30",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.0
+    },
+    {
+      "id": "3554827110",
+      "title": "Gun Trafficking Site",
+      "brief": "Sean has been hired by a client to kill the leader of a gun trafficking operation.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3554827110",
+      "category": "玩法机制",
+      "bucket": "玩法机制/guntraffic",
+      "subscriptions": 227,
+      "lifetime_subscriptions": 294,
+      "views": 787,
+      "favorited": 10,
+      "file_size_mb": 0.13,
+      "updated_ts": 1756028388,
+      "updated": "2025-08-24",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 59.0
+    },
+    {
+      "id": "3376316383",
+      "title": "Unexpected Police Assault",
+      "brief": "Your Gangs hideout got Assaulted by the Cops, you need to get the fuck out of there.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3376316383",
+      "category": "玩法机制",
+      "bucket": "玩法机制/unexpected",
+      "subscriptions": 520,
+      "lifetime_subscriptions": 723,
+      "views": 2106,
+      "favorited": 22,
+      "file_size_mb": 0.13,
+      "updated_ts": 1733220888,
+      "updated": "2024-12-03",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.3
+    },
+    {
+      "id": "3459595925",
+      "title": "Wide Range",
+      "brief": "About An testing zone and shooting range for yall to goof around. It's still WIP (Work In Progress) It will be updated slowly due to real life problems and etc. Expect an update every 2 - 3 weeks Current version: 0.2.1 (It's stuck like this forever) (expla",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3459595925",
+      "category": "玩法机制",
+      "bucket": "玩法机制/widerange",
+      "subscriptions": 150,
+      "lifetime_subscriptions": 218,
+      "views": 631,
+      "favorited": 7,
+      "file_size_mb": 0.09,
+      "updated_ts": 1744063658,
+      "updated": "2025-04-08",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.3
+    },
+    {
+      "id": "3827992880",
+      "title": "No Swearing Clean Language",
+      "brief": "This mod replaces foul language with milder alternatives, without sounding too cheesy. Examples: - \\\"Keep talking, asshole!\\\" becomes \\\"Keep talking, scumbag!\\\" - \\\"Worthless fucking thing!\\\" becomes \\\"Worthless piece of junk!\\\" - \\\"Stop right fucking now!\\\" b",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827992880",
+      "category": "玩法机制",
+      "bucket": "玩法机制/noswearing",
+      "subscriptions": 10,
+      "lifetime_subscriptions": 16,
+      "views": 219,
+      "favorited": 4,
+      "file_size_mb": 0.13,
+      "updated_ts": 1793057021,
+      "updated": "2026-10-27",
+      "tags": [
+        "Miscellaneous",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 58.1
+    },
+    {
+      "id": "3480587365",
+      "title": "Apartment I",
+      "brief": "A simple kill house style apartment level.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3480587365",
+      "category": "玩法机制",
+      "bucket": "玩法机制/apartmenti",
+      "subscriptions": 414,
+      "lifetime_subscriptions": 514,
+      "views": 697,
+      "favorited": 13,
+      "file_size_mb": 0.62,
+      "updated_ts": 1747256629,
+      "updated": "2025-05-15",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.8
+    },
+    {
+      "id": "3383721336",
+      "title": "Compound",
+      "brief": "MINOR UPDATE (in the change logs) The Compound Level in 3 steps -kill Pablo -Get documents (optionally pallets of cash as well) -Gtfo Sounds like a piece of cake, right? :)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3383721336",
+      "category": "玩法机制",
+      "bucket": "玩法机制/compound",
+      "subscriptions": 338,
+      "lifetime_subscriptions": 474,
+      "views": 914,
+      "favorited": 9,
+      "file_size_mb": 7.47,
+      "updated_ts": 1734279297,
+      "updated": "2024-12-16",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.5
+    },
+    {
+      "id": "3854816854",
+      "title": "math.random() Gun",
+      "brief": "Inspired by this mod for Garrys mod Most of the time will be the most unusable gun in the game Each time you open game, each time you load your savefile - this gun receives random stats between max/min from all vanilla guns in game Example: damage is minim",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854816854",
+      "category": "音效音乐",
+      "bucket": "音效音乐/mathrandom",
+      "subscriptions": 10,
+      "lifetime_subscriptions": 14,
+      "views": 76,
+      "favorited": 2,
+      "file_size_mb": 0.01,
+      "updated_ts": 1797067516,
+      "updated": "2026-12-12",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 57.4
+    },
+    {
+      "id": "3374660387",
+      "title": "Low Wage Revenge",
+      "brief": "You came to this compound to kill your previous employeers Mannager and Big Boss. The site is very secure so be careful if shit goes south",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3374660387",
+      "category": "玩法机制",
+      "bucket": "玩法机制/lowwagerev",
+      "subscriptions": 358,
+      "lifetime_subscriptions": 493,
+      "views": 896,
+      "favorited": 8,
+      "file_size_mb": 0.17,
+      "updated_ts": 1733086027,
+      "updated": "2024-12-02",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.5
+    },
+    {
+      "id": "3385194359",
+      "title": "Coldline Nowhere | 1.1",
+      "brief": "Kill everyone in this hotline miami styled level!!! Disclaimer: I recommend playing on throwback difficulty. The AK-12 and AK-13 mod is optional, might cause crashes if not subscribed cuz i made the map with it.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3385194359",
+      "category": "玩法机制",
+      "bucket": "玩法机制/coldlineno",
+      "subscriptions": 249,
+      "lifetime_subscriptions": 365,
+      "views": 651,
+      "favorited": 5,
+      "file_size_mb": 1.44,
+      "updated_ts": 1734536180,
+      "updated": "2024-12-18",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.5
+    },
+    {
+      "id": "3557831895",
+      "title": "Gang Base",
+      "brief": "Steve sets out to eliminate a savage gang.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3557831895",
+      "category": "玩法机制",
+      "bucket": "玩法机制/gangbase",
+      "subscriptions": 221,
+      "lifetime_subscriptions": 285,
+      "views": 439,
+      "favorited": 10,
+      "file_size_mb": 0.21,
+      "updated_ts": 1756423043,
+      "updated": "2025-08-29",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 56.4
+    },
+    {
+      "id": "3859565589",
+      "title": "become Spider-Man",
+      "brief": "!!! WARNING! TERRIBLE, EVIL, DISGUSTING AI SLOP !!! What is this mod about? This mod allows you to put on a Spider-Man suit, granting you his abilities. How do you put on the suit? While playing, press the ESC key. A mask icon will appear at the bottom of",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859565589",
+      "category": "玩法机制",
+      "bucket": "玩法机制/becomespid",
+      "subscriptions": 8,
+      "lifetime_subscriptions": 9,
+      "views": 52,
+      "favorited": 1,
+      "file_size_mb": 17.26,
+      "updated_ts": 1797760662,
+      "updated": "2026-12-20",
+      "tags": [
+        "Gameplay",
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 55.6
+    },
+    {
+      "id": "3374690949",
+      "title": "Streets Of Streets",
+      "brief": "You cAME to take revenge on Jank and Tommy for hurting your 52 yr grandpa who loves pizza. There is no place for mercy for such disrespect!",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3374690949",
+      "category": "玩法机制",
+      "bucket": "玩法机制/streetsofs",
+      "subscriptions": 285,
+      "lifetime_subscriptions": 408,
+      "views": 778,
+      "favorited": 4,
+      "file_size_mb": 1.38,
+      "updated_ts": 1733086005,
+      "updated": "2024-12-02",
+      "tags": [
+        "Levels",
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.8
+    },
+    {
+      "id": "3857572897",
+      "title": "Bullet Time/子弹时间",
+      "brief": "本 mod 由 DeepSeek V4.1 flash 生成。 《Intravenous 2》的子弹时间与跳扑 mod。它把原版的吸入器慢动作改成《马克思·佩恩》式子弹时间，并加入可以边跳扑边开枪的 Shootdodge。 子弹时间 慢动作计量改为 0–100 的计量条，不再使用吸入器次数。 有计量时按子弹时间键立即进入并持续消耗，可随时主动取消；计量耗尽自动退出；计量为 0 时无法启动。默认键 Caps Lock，可在原版「键位设置」里改成其它键。 回能：只有在完全回到正常速度（不在慢动作、也不在恢复过程",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857572897",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bullettime",
+      "subscriptions": 7,
+      "lifetime_subscriptions": 10,
+      "views": 49,
+      "favorited": 4,
+      "file_size_mb": 0.04,
+      "updated_ts": 1797582573,
+      "updated": "2026-12-18",
+      "tags": [
+        "Miscellaneous"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 54.7
+    },
+    {
+      "id": "3392382024",
+      "title": "Elimination of competitors",
+      "brief": "My first map in intravenous 2 !!! Description level : You , an ordinary mercenary Dave who took the order . P.s. Map not perfect and may be bugged",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3392382024",
+      "category": "修复优化",
+      "bucket": "修复优化/eliminatio",
+      "subscriptions": 243,
+      "lifetime_subscriptions": 355,
+      "views": 795,
+      "favorited": 4,
+      "file_size_mb": 0.06,
+      "updated_ts": 1735226708,
+      "updated": "2024-12-26",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 54.1
+    },
+    {
+      "id": "3459949953",
+      "title": "Coldline Nowhere Expanded",
+      "brief": "New version with the DLC stuff This is will be my last update to CN (Coldline Nowhere) Unless spy fucks up an update and breaks the map. (which probably wont happen)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3459949953",
+      "category": "玩法机制",
+      "bucket": "玩法机制/coldlineno",
+      "subscriptions": 132,
+      "lifetime_subscriptions": 202,
+      "views": 507,
+      "favorited": 9,
+      "file_size_mb": 1.44,
+      "updated_ts": 1744047457,
+      "updated": "2025-04-08",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 53.4
+    },
+    {
+      "id": "3404694645",
+      "title": "Jhorn Wilck",
+      "brief": "Updaiting version",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3404694645",
+      "category": "玩法机制",
+      "bucket": "玩法机制/jhornwilck",
+      "subscriptions": 275,
+      "lifetime_subscriptions": 409,
+      "views": 3000,
+      "favorited": 7,
+      "file_size_mb": 0.09,
+      "updated_ts": 1736535326,
+      "updated": "2025-01-11",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 52.6
+    },
+    {
+      "id": "3397093211",
+      "title": "Initiatory (UNFIXABLE)",
+      "brief": "the map is broken, due to spy not allowing saving maps on existing IV2 maps (at the time of the making of this map) i cant fix it, later i might remake it Original: https://steamcommunity.com/sharedfiles/filedetails/?id=3396356171",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3397093211",
+      "category": "玩法机制",
+      "bucket": "玩法机制/initiatory",
+      "subscriptions": 93,
+      "lifetime_subscriptions": 174,
+      "views": 865,
+      "favorited": 1,
+      "file_size_mb": 2.07,
+      "updated_ts": 1735658276,
+      "updated": "2024-12-31",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 51.4
+    },
+    {
+      "id": "3462174291",
+      "title": "Roadside Survival",
+      "brief": "Survive against waves of enemies for a few minutes until backup arrives.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3462174291",
+      "category": "玩法机制",
+      "bucket": "玩法机制/roadsidesu",
+      "subscriptions": 136,
+      "lifetime_subscriptions": 215,
+      "views": 491,
+      "favorited": 3,
+      "file_size_mb": 0.51,
+      "updated_ts": 1744406350,
+      "updated": "2025-04-12",
+      "tags": [
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 50.0
+    },
+    {
+      "id": "3636165555",
+      "title": "ХОТЛАЙН НЬЮЙОРК БЛТЬ",
+      "brief": "",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3636165555",
+      "category": "玩法机制",
+      "bucket": "玩法机制/хотлайннью",
+      "subscriptions": 34,
+      "lifetime_subscriptions": 57,
+      "views": 623,
+      "favorited": 4,
+      "file_size_mb": 0.09,
+      "updated_ts": 1768067222,
+      "updated": "2026-01-11",
+      "tags": [
+        "Gameplay",
+        "Miscellaneous",
+        "Graphics"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 47.4
+    },
+    {
+      "id": "3780791072",
+      "title": "Become Blind",
+      "brief": "This is how you would play the game if you were blind :O",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780791072",
+      "category": "玩法机制",
+      "bucket": "玩法机制/becomeblin",
+      "subscriptions": 5,
+      "lifetime_subscriptions": 49,
+      "views": 1236,
+      "favorited": 8,
+      "file_size_mb": 0.0,
+      "updated_ts": 1786318237,
+      "updated": "2026-08-10",
+      "tags": [
+        "Gameplay"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 46.1
+    },
+    {
+      "id": "3471264819",
+      "title": "More Knifes",
+      "brief": "Doesnt work rn, first mod ever, and been really hoping someone would make one before me, someone please take over and make it work im so tried",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3471264819",
+      "category": "玩法机制",
+      "bucket": "玩法机制/moreknifes",
+      "subscriptions": 35,
+      "lifetime_subscriptions": 189,
+      "views": 1303,
+      "favorited": 3,
+      "file_size_mb": 0.01,
+      "updated_ts": 1745734583,
+      "updated": "2025-04-27",
+      "tags": [
+        "Weapons"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 46.1
+    },
+    {
+      "id": "3814503697",
+      "title": "Unfortunate Snort - Pinkly Smooth ost",
+      "brief": "jeje lo hice de prueba por si lo quieren usar en su campaña o algo asi jejeje (ya se que nadie lo va a usar)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3814503697",
+      "category": "音效音乐",
+      "bucket": "音效音乐/unfortunat",
+      "subscriptions": 4,
+      "lifetime_subscriptions": 6,
+      "views": 73,
+      "favorited": 0,
+      "file_size_mb": 0.93,
+      "updated_ts": 1791269014,
+      "updated": "2026-10-06",
+      "tags": [
+        "Audio"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 43.9
+    },
+    {
+      "id": "3855446962",
+      "title": "我的模组",
+      "brief": "锁血开关 KP1 F1 全图秒杀 KP2 F2 持续秒杀 KP3 F3 隐藏面板 KP4 F4 目标过滤 KP5 F6 我自己最坏结局漏了对话，就让ai写了个秒杀mod速通一下，自己试过了没什么问题",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855446962",
+      "category": "剧情扩展",
+      "bucket": "剧情扩展/我的模组",
+      "subscriptions": 2,
+      "lifetime_subscriptions": 4,
+      "views": 62,
+      "favorited": 1,
+      "file_size_mb": 0.01,
+      "updated_ts": 1797152050,
+      "updated": "2026-12-13",
+      "tags": [
+        "Objects",
+        "Gameplay",
+        "Levels"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 42.1
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "game": {
+    "name": "统一指挥2",
+    "appid": 809230
+  },
+  "generated_by": "filter_by_ids.py",
+  "source": "统一指挥2_全量快照.json",
+  "keep_ids": [
+    "3742542328",
+    "2874016049",
+    "2649594364",
+    "2835507721",
+    "3853229515",
+    "3828750308",
+    "3765781906",
+    "3370482835",
+    "3844310557",
+    "3696265273",
+    "1913960647",
+    "2426163101",
+    "2094812669",
+    "3835382157",
+    "3025149104"
+  ],
+  "drop_ids": null,
+  "note": "剔除：日/法/波三语翻译(仅留简中)、Operation Konrad(outdated不工作)、Tali-Ihantala(not working)、Add 80 turns(More Turns重复)、GER3Specialists与AllDivisions(完全体德军覆盖)、Recruit Difficulty(改难度)、Arsenal of Destruction(大型overhaul)",
+  "total": 15,
+  "mods": [
+    {
+      "id": "3742542328",
+      "title": "简体中文翻译（优化版）",
+      "brief": "Unity of Command 2 简体中文翻译优化版 欢迎各位玩家订阅我的物品！！ 由于原版简中翻译是机翻，所以有些地方出现了翻译问题。目前还没有出过简中优化，所以我来改正这些问题，以帮助各位简中玩家拥有更好游戏体验。 这个新的简中翻译解决了我目前遇到的绝大部分问题。但是在游戏体验过程中会有越来越多的问题浮现，所以我希望各位玩家能够继续指点问题，我来修改。 这个物品是我的第一个也是目前唯一一个项目，所以我会格外关注并且持续更新。如果遇到问题或者是有新的建议的话，可以直接在下方评论区或者讨论回复，我会积极",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3742542328",
+      "category": "本地化",
+      "bucket": "本地化/简体中文翻译",
+      "subscriptions": 2072,
+      "lifetime_subscriptions": 2209,
+      "views": 3164,
+      "favorited": 62,
+      "file_size_mb": 2.84,
+      "updated_ts": 1795089971,
+      "updated": "2026-11-19",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 98.0
+    },
+    {
+      "id": "2874016049",
+      "title": "AMD Fix",
+      "brief": "Workaround for AMD driver issues",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2874016049",
+      "category": "玩法机制",
+      "bucket": "玩法机制/amdfix",
+      "subscriptions": 868,
+      "lifetime_subscriptions": 1022,
+      "views": 2523,
+      "favorited": 36,
+      "file_size_mb": 0.03,
+      "updated_ts": 1665577711,
+      "updated": "2022-10-12",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 60.0
+    },
+    {
+      "id": "2649594364",
+      "title": "Status Icons",
+      "brief": "If you like me, always have to click through every unit to figure out if it has moved/attacked, then look no further! This simple little mod changes the vanilla white status icons to: * green arrow: unit has all MPs left * yellow arrow: unit has partial MP",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2649594364",
+      "category": "玩法机制",
+      "bucket": "玩法机制/statusicon",
+      "subscriptions": 714,
+      "lifetime_subscriptions": 817,
+      "views": 1618,
+      "favorited": 60,
+      "file_size_mb": 0.03,
+      "updated_ts": 1636576968,
+      "updated": "2021-11-11",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.8
+    },
+    {
+      "id": "2835507721",
+      "title": "Zoom Mod",
+      "brief": "Gives you 1 extra level for zooming in and 6 more levels for zooming out. The performance is possibly not great when fully zoomed out, lower your video settings if needed.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2835507721",
+      "category": "玩法机制",
+      "bucket": "玩法机制/zoommod",
+      "subscriptions": 560,
+      "lifetime_subscriptions": 664,
+      "views": 1966,
+      "favorited": 33,
+      "file_size_mb": 0.02,
+      "updated_ts": 1657889531,
+      "updated": "2022-07-15",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 62.2
+    },
+    {
+      "id": "3853229515",
+      "title": "Undo Everything",
+      "brief": "回合内的每一步都能撤销 版本 0.4.0 本 Mod 让你在回合内做的任何操作都能撤销。 需手动安装 订阅只下载文件，不会自动安装；取消订阅也不会还原安装。 打开下载目录，双击 安装.bat。 详细步骤见包内 安装说明.txt。 无限SL 随机数不还原：撤销后重新执行同一条命令会重新掷骰，这就是允许重来一次的意义。 读档之后不能撤销：这是原版就有的限制。 撤销的边界 回合边界（结束回合、部署开始与结束、投降、结束游戏）之后不能撤销。 进程外的东西收不回，例如 Steam 成就。 与另外两个 Mod 同装 本",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853229515",
+      "category": "玩法机制",
+      "bucket": "玩法机制/undoeveryt",
+      "subscriptions": 106,
+      "lifetime_subscriptions": 123,
+      "views": 201,
+      "favorited": 9,
+      "file_size_mb": 0.84,
+      "updated_ts": 1797650608,
+      "updated": "2026-12-19",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 74.4
+    },
+    {
+      "id": "3828750308",
+      "title": "Actual Outcome Preview",
+      "brief": "版本 3.0.0 | 需手动安装 下令之前，先看清这一仗 准备进攻时，你想知道的不只是“预计损失”，而是这一次究竟会怎样。本 Mod 在预览里直接显示这次交战的实际结果：原版战斗公式原样保留，不改低随机，只是把结果提前告诉你。 两种预览，一个选项 原版预览：游戏原本的概率与期望值。 所见即所得预览：这一次交战的实际结果。 选项在语言选择框右侧，支持英／中／德／俄四种语言。 对结果不满意，就换一个随机数 既然预览显示的就是真实结果，不满意时按游戏原有的 L 键（隐藏地图标签）：它会消耗一个随机值并清掉当前预览",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3828750308",
+      "category": "美术立绘",
+      "bucket": "美术立绘/actualoutc",
+      "subscriptions": 170,
+      "lifetime_subscriptions": 194,
+      "views": 564,
+      "favorited": 13,
+      "file_size_mb": 2.44,
+      "updated_ts": 1797848503,
+      "updated": "2026-12-21",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 79.4
+    },
+    {
+      "id": "3765781906",
+      "title": "UOC2 Save System Overhaul（自动存档与关卡内读档增强）",
+      "brief": "每个玩家回合开始时自动存档，回合内的行动不会覆盖这份存档。 使用方法 关卡内读档 打开关卡菜单，点击「读取存档」，按战役和关卡选择回合，再点「读取此存档」。若关卡已折叠，点击关卡名展开。 自动存档开关 在关卡菜单「选项」下方点击「自动存档」切换。默认开启，重启后保留设置。关闭后仍可读取已有存档。 首次安装或从 2.0.x 升级 订阅并等下载完成，退出游戏。在 Steam 库目录中打开以下文件夹 steamapps\\\\workshop\\\\content\\\\809230\\\\3765781906 双击 install_f",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3765781906",
+      "category": "工具修改器",
+      "bucket": "工具修改器/uoc2savesy",
+      "subscriptions": 195,
+      "lifetime_subscriptions": 259,
+      "views": 787,
+      "favorited": 13,
+      "file_size_mb": 0.21,
+      "updated_ts": 1797413478,
+      "updated": "2026-12-16",
+      "tags": [],
+      "signals": {
+        "hard_conflict": [
+          "会覆盖"
+        ],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 80.9
+    },
+    {
+      "id": "3370482835",
+      "title": "More Turns",
+      "brief": "【适用于存档，需要重新开始当前战斗】 在所有难度下，主要目标和次要目标都提供了额外的10个回合的完成时间，自由发挥策略吧指挥官。 如果订阅了无效的话，可以进我的Q群咨询：218473376 目前猜测到的订阅无效原因之一是, mod检查需要访问steam服务, 所以请打开加速器, 这样MOD才能生效 或者尝试这个方法：可以试试把MOD文件夹，就是那个一串数字名字（3369662531）的那个文件夹，一般位于你的steam目录旁边的创意工坊目录下面（我的电脑是D:\\\\SteamLibrary\\\\steamapps\\\\",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3370482835",
+      "category": "工具修改器",
+      "bucket": "工具修改器/moreturns",
+      "subscriptions": 2201,
+      "lifetime_subscriptions": 2629,
+      "views": 4310,
+      "favorited": 123,
+      "file_size_mb": 0.23,
+      "updated_ts": 1732553298,
+      "updated": "2024-11-26",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 76.2
+    },
+    {
+      "id": "3844310557",
+      "title": "升级 / 降级单位 Unit Upgrade & Downgrade（通用补丁）",
+      "brief": "【功能】把玩家方部队在 步兵 / 机械化 / 装甲 之间改装：能升级，也能降级。 入口：HQ 兵库(force pool)栏的「单位管理」是本 Mod 新增的按钮（官方原版没有），装齐三件套并完全重启后出现；选中部队点开，点「升级单位 / 降级单位」。 · 升级：步兵 → 机械化 → 装甲，不能跨级；扣装备差价声望，额外 +20 威望、+1 指挥点，损失 100 经验。 · 降级：装甲 → 机械化 → 步兵；人员立刻补满，按补充的每点战力 +5 威望、+1 指挥点。 · 同一部队每场景只能改装一次（升级降级",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3844310557",
+      "category": "修复优化",
+      "bucket": "修复优化/升级降级单位unit",
+      "subscriptions": 55,
+      "lifetime_subscriptions": 61,
+      "views": 184,
+      "favorited": 4,
+      "file_size_mb": 37.32,
+      "updated_ts": 1796291721,
+      "updated": "2026-12-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 69.4
+    },
+    {
+      "id": "3696265273",
+      "title": "完全体德军",
+      "brief": "全部德军改为7最大人数3专家槽位，因为原mod已经不更新，而且缺失对党卫军的修改，因此我只好自己更新。 与原mod有什么不同？ 更新到dlc10，并且添加了对党卫军的修改。 兼容？ 不兼容任何修改了德军数值的mod，因为文件会互相覆盖，因此，也不兼容原mod。 更新？ 出现bug或者官方更新dlc时可能会更新，取决于我还有没有在玩这个游戏。",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3696265273",
+      "category": "修复优化",
+      "bucket": "修复优化/完全体德军",
+      "subscriptions": 449,
+      "lifetime_subscriptions": 552,
+      "views": 1190,
+      "favorited": 31,
+      "file_size_mb": 0.19,
+      "updated_ts": 1774942559,
+      "updated": "2026-03-31",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [
+          "不兼容"
+        ],
+        "depends": [],
+        "resource": []
+      },
+      "score": 75.0
+    },
+    {
+      "id": "1913960647",
+      "title": "Invasion Of France (1940) Scenario",
+      "brief": "Probably needs some balancing, but the order of battle for both sides is represented and it is fully playable from the german perspective (probably allied too if you set player 1 as allies but I haven't tested it)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1913960647",
+      "category": "玩法机制",
+      "bucket": "玩法机制/invasionof",
+      "subscriptions": 1023,
+      "lifetime_subscriptions": 1374,
+      "views": 6039,
+      "favorited": 25,
+      "file_size_mb": 0.47,
+      "updated_ts": 1573901953,
+      "updated": "2019-11-16",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.8
+    },
+    {
+      "id": "2426163101",
+      "title": "Bravado! - A Greco-Italian War Micro Campaign",
+      "brief": "A Micro Campaign starring a lesser known front of the Second World War. Lead the Italian Army during its ill fated invasions of Albania and Greece. Start with the initial invasion through the conclusion of Marita. Please provide feedback here or on the UOC",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2426163101",
+      "category": "玩法机制",
+      "bucket": "玩法机制/bravadoagr",
+      "subscriptions": 835,
+      "lifetime_subscriptions": 1247,
+      "views": 3893,
+      "favorited": 65,
+      "file_size_mb": 0.38,
+      "updated_ts": 1628455118,
+      "updated": "2021-08-09",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 69.4
+    },
+    {
+      "id": "2094812669",
+      "title": "Berlin Offensive- Soviet Union scenario",
+      "brief": "Scenario where you play as a newly added soviets. For challenge play on classic difficulty. I was not able to add scenario briefing, if anyone knows how to do it in editor, help me out! Feedback is appreciated.",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2094812669",
+      "category": "玩法机制",
+      "bucket": "玩法机制/berlinoffe",
+      "subscriptions": 702,
+      "lifetime_subscriptions": 978,
+      "views": 2889,
+      "favorited": 24,
+      "file_size_mb": 0.43,
+      "updated_ts": 1589964875,
+      "updated": "2020-05-20",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 65.9
+    },
+    {
+      "id": "3835382157",
+      "title": "长津湖战役 Chosin Reservoir 1950",
+      "brief": "抗美援朝·长津湖战役——1950 年冬，中国人民志愿军第九兵团临危受命。这支部队原是准备解放台湾的预备主力，却因战局骤变紧急北上，在零下三十余度的极寒绝境中开赴长津湖，对美军陆战一师等“联合国军”精锐实施分割包围。长津湖不是一场轻松的胜利，而是一场钢铁与意志的较量：装备悬殊、天寒地冻，九兵团以难以想象的牺牲，在新兴里全歼“北极熊团”，于柳潭里、下碣隅里层层突破，并在水门桥截击、追歼突围之敌，五场战役惨烈而坚韧。本 MOD 以真实 DEM 数据重建雪原地形，配以专属作战卡牌、全中文本地化与详尽的 HQ 指挥官",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835382157",
+      "category": "本地化",
+      "bucket": "本地化/长津湖战役chosi",
+      "subscriptions": 39,
+      "lifetime_subscriptions": 75,
+      "views": 188,
+      "favorited": 3,
+      "file_size_mb": 134.04,
+      "updated_ts": 1796291577,
+      "updated": "2026-12-03",
+      "tags": [
+        "mod"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [
+          "必须先装"
+        ],
+        "resource": [
+          "存档"
+        ]
+      },
+      "score": 67.2
+    },
+    {
+      "id": "3025149104",
+      "title": "Dnieper 43",
+      "brief": "Dnieper 43 This campaign covers the offensive actions taken by the Soviet Union in the winter of 1943/44. Features 13 scenarios and 4 persistent HQs. Please comment with any bugs or other issues and I'll try to remedy them. Credits: 2x2 Games for making Un",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3025149104",
+      "category": "修复优化",
+      "bucket": "修复优化/dnieper43",
+      "subscriptions": 619,
+      "lifetime_subscriptions": 885,
+      "views": 2843,
+      "favorited": 47,
+      "file_size_mb": 2.22,
+      "updated_ts": 1693070679,
+      "updated": "2023-08-27",
+      "tags": [
+        "scenario"
+      ],
+      "signals": {
+        "hard_conflict": [],
+        "depends": [],
+        "resource": []
+      },
+      "score": 66.9
+    }
+  ]
+}
